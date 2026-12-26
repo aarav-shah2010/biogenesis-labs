@@ -1,0 +1,53 @@
+{
+  "id": "histaguard",
+  "title": "HistaGuard fish-histamine enzyme optical (inert demo, synthetic)",
+  "task": "binary",
+  "target_name": "synthetic_high_surrogate_flag",
+  "feature_names": [
+    "enzyme_color",
+    "control_color",
+    "background",
+    "time_s"
+  ],
+  "feature_ranges": {
+    "enzyme_color": [
+      0.05,
+      1.0
+    ],
+    "control_color": [
+      0.3,
+      1.0
+    ],
+    "background": [
+      0.02,
+      0.3
+    ],
+    "time_s": [
+      60.0,
+      600.0
+    ]
+  },
+  "coefs": [
+    4.5,
+    -1.5,
+    -1.0,
+    0.0015
+  ],
+  "intercept": -1.6,
+  "noise_std": 0.1,
+  "group_std": 0.15,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 606,
+  "l2": 1.0,
+  "shift_delta": 0.1,
+  "label_flip": 0.02,
+  "surrogate": "Inert food-dye demo card only; no fish, no allergens, no histamine.",
+  "notes": "Exploratory synthetic classifier starter. No food-safety claim.",
+  "physics": {
+    "kind": "threshold",
+    "signal": "enzyme_color - background",
+    "formula": "label = 1 iff t >= thr (thr maximises train accuracy)",
+    "desc": "Signal-quality threshold on background-corrected enzyme colour; the standard pass/fail strip rule."
+  }
+}

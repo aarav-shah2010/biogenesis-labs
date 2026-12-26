@@ -1,0 +1,52 @@
+{
+  "id": "nephroratio",
+  "title": "NephroRatio albumin-creatinine paired optical (synthetic ratio surrogate)",
+  "task": "regression",
+  "target_name": "synthetic_log_ratio_surrogate",
+  "feature_names": [
+    "albumin_spot",
+    "creatinine_spot",
+    "albumin_bg",
+    "creatinine_bg"
+  ],
+  "feature_ranges": {
+    "albumin_spot": [
+      0.05,
+      1.0
+    ],
+    "creatinine_spot": [
+      0.05,
+      1.0
+    ],
+    "albumin_bg": [
+      0.02,
+      0.25
+    ],
+    "creatinine_bg": [
+      0.02,
+      0.25
+    ]
+  },
+  "coefs": [
+    2.0,
+    -2.0,
+    -0.6,
+    0.6
+  ],
+  "intercept": 0.1,
+  "noise_std": 0.12,
+  "group_std": 0.07,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 303,
+  "l2": 1.0,
+  "shift_delta": 0.08,
+  "surrogate": "Two-spot printed card + dye blanks; no urine or protein reagents.",
+  "notes": "Exploratory synthetic ratio starter. No kidney-function claim.",
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "ln((albumin_spot - albumin_bg) / (creatinine_spot - creatinine_bg))",
+    "formula": "s = ln((alb-alb_bg)/(cre-cre_bg)); y = a*s + b",
+    "desc": "Log-ratio of background-corrected pair spots; the classic ratiometric normalisation for paired-spot readouts."
+  }
+}

@@ -1,0 +1,858 @@
+{
+  "glucotrace": {
+    "cost": [
+      35,
+      68
+    ],
+    "weeks": [
+      6,
+      7
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "106 × 64 × 39 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 35 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "25 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: signal, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Dry grayscale card series. Compare the variance of uncorrected counts and white-normalized readings, including repositioning and light leakage.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "ferriscope": {
+    "cost": [
+      39,
+      77
+    ],
+    "weeks": [
+      6,
+      8
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "122 × 57 × 36 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 30 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "22 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: test, control, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Dry test/control stripes. Include blank, faint stripe, missing control and high background. Record control/test contrast separately.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "nephroratio": {
+    "cost": [
+      46,
+      89
+    ],
+    "weeks": [
+      7,
+      8
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "132 × 74 × 41 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 35 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "30 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: albumin, creatinine, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Pair independently printed optical zones. Replicate each and include a weak denominator case. Track cross-zone leakage and ratio errors against reference labels.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "lactapatch": {
+    "cost": [
+      45,
+      86
+    ],
+    "weeks": [
+      7,
+      8
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "96 × 58 × 35 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 30 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "25 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      },
+      {
+        "part": "Benchtop fixture",
+        "model": "PLA fixture with removable mounting tabs",
+        "quantity": 1,
+        "price": 3,
+        "url": null,
+        "dimensions": "See fixture STL",
+        "role": "Holds the wearable-form housing on a stable fixture"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: kinetics, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Use the bench fixture and numbered gradient cards. Record delays between known card swaps, perturb fixture position and compare with fixed runs.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "triagearray": {
+    "cost": [
+      51,
+      103
+    ],
+    "weeks": [
+      7,
+      9
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "144 × 78 × 40 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 35 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "32 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: crp, pct, blank, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Use four independent indexed zones. Include discordant patterns and a missing blank, and verify controls are attached to the correct identity.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "histaguard": {
+    "cost": [
+      37,
+      74
+    ],
+    "weeks": [
+      6,
+      8
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 8.5,
+        "url": null,
+        "dimensions": "112 × 65 × 41 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 35 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "27 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: kinetics, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Use a printed kinetic sequence and shuffled steps. Compare endpoint and fixed-slope optical features without testing fish, histamine or allergens.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  },
+  "tearprism": {
+    "cost": [
+      57,
+      117
+    ],
+    "weeks": [
+      8,
+      10
+    ],
+    "bom": [
+      {
+        "part": "Microcontroller",
+        "model": "Raspberry Pi Pico SC0915",
+        "quantity": 1,
+        "price": 4,
+        "url": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "dimensions": "51 × 21 mm PCB, 1 mm thick",
+        "role": "USB CDC acquisition and I²C control"
+      },
+      {
+        "part": "Optical sensor",
+        "model": "Adafruit 1334 TCS34725",
+        "quantity": 1,
+        "price": 7.95,
+        "url": "https://www.adafruit.com/product/1334",
+        "dimensions": "20.44 × 20.28 mm PCB",
+        "role": "RGBC detector with white LED and IR filter"
+      },
+      {
+        "part": "Capture input",
+        "model": "Normally-open momentary button or insulated bench switch",
+        "quantity": 1,
+        "price": 1.5,
+        "url": null,
+        "dimensions": "Optional tethered input, choose after wiring layout",
+        "role": "Selects the next indexed capture on GP5"
+      },
+      {
+        "part": "Wiring",
+        "model": "Insulated low-profile hookup wires",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Measure available height and bend radius on first build",
+        "role": "Power, control and local data"
+      },
+      {
+        "part": "Data and power cable",
+        "model": "USB A or C to micro-B data cable",
+        "quantity": 1,
+        "price": 5,
+        "url": null,
+        "dimensions": "Connector overmold must fit actual cutout",
+        "role": "5 V USB source for bench and serial transport"
+      },
+      {
+        "part": "Fabrication",
+        "model": "Matte PLA and opaque index card",
+        "quantity": 1,
+        "price": 10,
+        "url": null,
+        "dimensions": "124 × 69 × 41 mm enclosure",
+        "role": "Light exclusion, alignment and detachable dry standards"
+      },
+      {
+        "part": "Fasteners",
+        "model": "M3 × 35 mm button-head screws + matching M3 captive nuts",
+        "quantity": 4,
+        "price": 0.75,
+        "url": null,
+        "dimensions": "Verify screw engagement and no protrusion",
+        "role": "Removable shell assembly"
+      },
+      {
+        "part": "Mounting",
+        "model": "Thin insulated removable mounting tape",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "Fit and trim using the actual mounting recess",
+        "role": "Secure electronics and plaque without piercing PCBs"
+      },
+      {
+        "part": "Reference set",
+        "model": "Matte white, black and numbered gray or colored card stock",
+        "quantity": 1,
+        "price": 2.5,
+        "url": null,
+        "dimensions": "28 mm holder envelope",
+        "role": "Blank, illumination reference and repeatable challenge pattern"
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Index the dry reference",
+        "text": "Carrier positions in order: left, center, right, white. Center the first printed target under the aperture and move one station between captures."
+      },
+      {
+        "title": "Acquire dark and illuminated RGBC",
+        "text": "The #1334 sensor uses its white LED at fixed gain and integration. It is interrogated over I²C at address 0x29."
+      },
+      {
+        "title": "Stream local frames",
+        "text": "The Pico captures one paired read per button press and streams schema biogenesis/v1 JSONL over the micro-USB CDC connection."
+      },
+      {
+        "title": "Normalize and evaluate",
+        "text": "The browser subtracts the dark read, checks clipping and compares to the matching white reference. Missing calibration withholds normalized outputs."
+      }
+    ],
+    "power": "Bench estimate 30–90 mA from 5 V USB (0.15–0.45 W). Instrument current and LED duty cycle require measurement. Use only low-voltage USB at the bench. Consult the current event guide for venue power rules.",
+    "compatibility": "Pico GP0 SDA / GP1 SCL at 3.3 V logic, GP2 low or high-impedance for LED control, GP5 pull-up pushbutton. VIN uses 3V3(OUT). The sensor and Pico cavities use published PCB dimensions with fit allowances; loose wiring and connector envelopes need a first-build check.",
+    "firmware": "MicroPython config.py chooses the device profile. main.py reads dark/illuminated channels and serializes timestamps, device ID, station, gain, raw units and ADC limit; the browser adds calibration and quality outputs.",
+    "bench": [
+      "Check the actual Pico and optics envelopes, wire strain relief and USB connector clearance before mounting.",
+      "Test fixed white and black cards repeatedly with the same spacing and gain.",
+      "Scan registered left, center and right regions. Include scratch, offset and edge-glare patterns and check whether spatial contrast survives reseating.",
+      "Collect repeat trials and save both the raw capture file and the session notes."
+    ],
+    "limitations": "Physical measurements, connector fit, cross-zone leakage and region-dependent color calibration remain open. The prototype design uses only dry optical references. Cost includes spares and uncertainty; printer access, laptop, shipping and clinical components are outside the estimate."
+  }
+}

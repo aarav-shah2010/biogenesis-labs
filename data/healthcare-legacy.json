@@ -1,0 +1,301 @@
+{
+  "glucotrace": {
+    "user": "Students and school teams learning low-cost optical readout for diabetes-monitoring education.",
+    "problem": "Useful glucose monitoring needs a color signal that stays interpretable despite lighting drift, background, and device variation. Classroom work needs to isolate the readout problem without blood, reagents, or skin contact.",
+    "impact": "Teaches reference-corrected optical measurement for metabolic-monitoring education. A reusable Pico reader with dry cards lowers per-demo consumable cost. Educational model only, not for diagnosis or monitoring.",
+    "prior": "FreeStyle Libre 3 by Abbott, a worn prescription continuous glucose sensor with app alerts.",
+    "difference": "GlucoTrace is a benchtop educational reader only: Raspberry Pi Pico plus TCS34725 in a fixed-geometry light-sealed hood reads dry matte printed ladders with dark subtraction and white normalization. No blood, no enzyme chemistry, and no wearables at the table. Published phone-coupled paper glucose systems are comparators only.",
+    "school": "Teacher-supervised dry test only. Blind numbered dry ladder across 2 independent print batches under 2 lighting conditions (lid closed versus defined leak). Compare raw-count variance versus white-normalized index with reseat repeats. Report ranking error and withhold one clipped or ambient-contaminated read. Follows docs/EXPERIMENTS.md E1 template.",
+    "verdict": "KEEP as first build. Matches data/judge-cases.json position Strongest first build and docs/CRITICAL-REVIEW.md economical-first order. Advance if correction reduces optical error on held-out cards after reseating.",
+    "sources": [
+      {
+        "label": "Martinez et al. 2007 patterned paper platform with glucose demo",
+        "url": "https://doi.org/10.1002/anie.200603817"
+      },
+      {
+        "label": "Chun et al. 2014 phone-coupled paper glucose system, comparator only",
+        "url": "https://doi.org/10.1007/s13206-014-8308-7"
+      },
+      {
+        "label": "Adafruit TCS34725 breakout 1334 specs",
+        "url": "https://www.adafruit.com/product/1334"
+      }
+    ]
+  },
+  "ferriscope": {
+    "user": "School health programs and learners studying iron-deficiency screening workflows.",
+    "problem": "A faint test stripe with a valid control is interpretable, while a dark stripe with a missing control is invalid. Learners need a safe way to study that valid-versus-invalid distinction.",
+    "impact": "Teaches control-line logic that prevents misreading screening strips. Dry cards make the lesson repeatable with no biohazard. Educational model only, no diagnosis.",
+    "prior": "Bloom Diagnostics Ferritin Test, a regulated capillary-blood ferritin system.",
+    "difference": "FerriScope is an inert dry-strip reader lesson: Pico plus TCS34725 reads printed test, control, and white zones and applies a control-first gate before estimating contrast. No serum, no blood, no antibodies, and no clinical strips. Bloom measures blood ferritin; FerriScope teaches only the reader layer.",
+    "school": "Teacher-supervised dry test only. Blind present, absent, and shifted-control dry cards across 2 print batches plus blank and high-background cards. Compare test-only rule versus control-first rule. Report valid-control rate, false accepts of missing-control cards, and false withholds. Follows docs/EXPERIMENTS.md E2 template.",
+    "verdict": "KEEP for clearest invalid-test interaction. Matches data/judge-cases.json Clearest invalid-test interaction. Advance if faint-with-valid-control patterns are distinguished from missing-control patterns across batches with every wrong call logged.",
+    "sources": [
+      {
+        "label": "Srinivasan et al. 2018 ironPhone serum ferritin, comparator only",
+        "url": "https://doi.org/10.1016/j.bios.2017.07.038"
+      },
+      {
+        "label": "Lu et al. 2017 TIDBIT multiplex ferritin plus CRP platform",
+        "url": "https://doi.org/10.1073/pnas.1711464114"
+      },
+      {
+        "label": "Bloom Diagnostics ferritin system homepage",
+        "url": "https://www.bloomdiagnostics.com/"
+      }
+    ]
+  },
+  "nephroratio": {
+    "user": "Learners and community screening-education audiences studying kidney-health testing logic.",
+    "problem": "Single-analyte dipsticks miss dilution effects. Albumin relative to creatinine corrects for concentration, but the ratio becomes unstable when the denominator signal is weak.",
+    "impact": "Teaches paired-marker dilution correction and uncertainty handling for chronic kidney disease screening education. Shows when withholding a number is safer than reporting it. Educational model only with no clinical units.",
+    "prior": "Siemens Clinitek Status, a regulated urine analyzer with albumin-creatinine ratio strips.",
+    "difference": "NephroRatio is a dry two-zone optical model: two independent printed levels plus white share one Pico plus TCS34725 detector, with per-channel calibration, propagated uncertainty, and an explicit weak-denominator guard. No urine, no reagents, no analyzer. Clinitek reports clinical ACR; NephroRatio reports a dry reference index and guard status.",
+    "school": "Teacher-supervised dry test only. Blind two-zone matrix with independently varied levels including weak-denominator cards, plus matched common-mode offset cards. Keep per-channel calibration plots separate, report dry-ratio error and invalid-denominator recall, grouped by print batch with one batch held out. Follows docs/EXPERIMENTS.md NephroRatio row.",
+    "verdict": "KEEP as highest competitive upside if both channels prove repeatable. Matches data/judge-cases.json Highest competitive upside and docs/CRITICAL-REVIEW.md denominator-failure gate. Advance ahead of GlucoTrace only if both channels reproduce across batches and the guard retains ordinary pairs.",
+    "sources": [
+      {
+        "label": "Muhamad et al. 2024 MyACR point-of-care uACR device",
+        "url": "https://doi.org/10.3390/diagnostics14161702"
+      },
+      {
+        "label": "Lewinska et al. 2021 smartphone protein-to-creatinine paper device",
+        "url": "https://doi.org/10.3390/molecules26206282"
+      },
+      {
+        "label": "Talalak et al. 2015 low-cost enzymatic paper creatinine assay",
+        "url": "https://doi.org/10.1016/j.talanta.2015.07.040"
+      }
+    ]
+  },
+  "lactapatch": {
+    "user": "Students and coaches studying wearable sweat-signal handling without wearing a device.",
+    "problem": "Sweat-lactate signals depend on fluid transport, evaporation, timing, and motion. Learners need a controlled bench model to separate a delayed change from a movement artifact.",
+    "impact": "Teaches lag estimation and motion-noise checks for exertion-education contexts. Prevents over-interpretation of wearable curves. Benchtop educational model only, never worn, not for training or medical decisions.",
+    "prior": "Nix Biosensors sweat patch, a single-use athletic sweat-rate and electrolyte patch worn on skin.",
+    "difference": "LactaPatch is fixture-mounted and never contacts skin: a wearable-shaped enclosure stays bolted to the bench while indexed dry timepoint cards model trajectories. No sweat collection, no body contact, no physiological inference. Nix targets athletes; LactaPatch models only bench timing with surrogates.",
+    "school": "Teacher-supervised dry test only with reader fixed to bench. Index numbered dry timepoint cards at logged times, including a static control and a deliberate-offset series. Compare endpoint versus slope or lag estimate against known dry order and quantify position-only noise. Follows docs/EXPERIMENTS.md LactaPatch row.",
+    "verdict": "WEAK KEEP as time-response demo, REJECT as primary disease-detection entry. Exploratory disease link and lower theme fit per data/assessment.mjs. Keep only alongside a stronger disease-linked reader.",
+    "sources": [
+      {
+        "label": "Gao et al. 2016 fully integrated wearable perspiration sensor arrays",
+        "url": "https://doi.org/10.1038/nature16521"
+      },
+      {
+        "label": "Xuan et al. 2021 lactate biosensing for on-body sweat analysis, comparator only",
+        "url": "https://doi.org/10.1021/acssensors.1c01009"
+      },
+      {
+        "label": "Nix Biosensors sweat patch homepage",
+        "url": "https://www.nixbiosensors.com/"
+      }
+    ]
+  },
+  "triagearray": {
+    "user": "Biology learners and community antibiotic-stewardship education audiences.",
+    "problem": "Respiratory complaints are hard to triage by symptoms alone, and unnecessary antibiotics carry harms. Learners need a concrete model of how two paired inflammation markers plus an indeterminate zone are combined with clinical judgment.",
+    "impact": "Teaches paired-threshold logic and explicit abstention: why one marker alone is insufficient and why a middle zone means wait and recheck rather than guess. Educational model only, no triage or antibiotic decisions.",
+    "prior": "QuidelOrtho Triage system and Afinion CRP, commercial quantitative CRP and panel readers using certified analyzers and regulated reagents.",
+    "difference": "TriageArray is an inert dry two-spot array: Pico plus TCS34725 reflection readout of numbered sealed dry gradient cards with blank, control, and discordant patterns. No human blood, serum, saliva, antibodies, or liquids in the default demonstrator. Commercial systems report venous-blood concentrations; TriageArray models only threshold-combination pedagogy.",
+    "school": "Teacher-supervised dry test only. Index CRP, PCT, blank, and white zones in order on cards 1 to 6, plus discordant, single-zone, and missing-blank cards, each indexed twice. Compare one-number summary versus per-zone display plus quality flag on label preservation. Check optical crosstalk and swapped-order detection via station IDs. Follows docs/EXPERIMENTS.md TriageArray row.",
+    "verdict": "KEEP as interview story, not as infection classifier. Matches docs/IDEA-SCREEN.md strongest paired-marker pedagogy and data/judge-cases.json multi-channel quality-fusion gate. Advance if discordant dry cards are preserved as discordant without claiming sensitivity or specificity.",
+    "sources": [
+      {
+        "label": "Cao et al. 2022 duplex CRP plus PCT serum platform",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35149284/"
+      },
+      {
+        "label": "Iles et al. 2022 laser-patterned multiplex inflammatory-marker device",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34736671/"
+      },
+      {
+        "label": "Assicot et al. 1993 high serum procalcitonin in sepsis and infection",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8094770/"
+      }
+    ]
+  },
+  "histaguard": {
+    "user": "Food-safety classes, market audiences, and visitors learning cold-chain reasoning.",
+    "problem": "Scombroid poisoning comes from preformed histamine that cooking does not destroy, yet learners rarely see why time and temperature matter. Schools cannot safely use fish, extracts, or amine standards.",
+    "impact": "Teaches kinetic-slope versus endpoint reading and cool-chain versus abused-storage contrast with zero allergen risk. Certifies nothing about food. Educational model only, not for consumption decisions.",
+    "prior": "Lerke et al. 1983 coupled-enzyme screening test for histamine in fish, and Xu et al. 2022 magnetic diamine-oxidase plus gold-nanorod optical freshness sensor.",
+    "difference": "HistaGuard is fish-free: numbered dry printed and sealed kinetic card sets with cool-chain versus abused printed time series, read on Pico plus TCS34725. No fish, no fish water, no histamine standards, no dye baths, no tasting. Published assays used wet fish or solution chemistry in labs; HistaGuard teaches only slope-versus-endpoint optics.",
+    "school": "Teacher-supervised dry test only. Capture randomized numbered dry color cards with known encoded times, plus constant-color ramp and reversed-order controls. Compare endpoint-rule error versus slope-feature error on the optical proxy only, with duplicate indexing for slope spread. Follows docs/EXPERIMENTS.md HistaGuard row.",
+    "verdict": "WEAK for the TSA Biosensors for Disease Detection topic despite a buildable demo. Matches docs/CRITICAL-REVIEW.md prioritize-other-concepts direction and data/assessment.mjs lower theme fit. Keep only as a second-table kinetics demo, not the primary disease-detection entry.",
+    "sources": [
+      {
+        "label": "Xu et al. 2022 colorimetric diamine-oxidase fish-freshness sensor",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35200395/"
+      },
+      {
+        "label": "Lerke et al. 1983 screening test for histamine in fish",
+        "url": "https://doi.org/10.1111/j.1365-2621.1983.tb14812.x"
+      },
+      {
+        "label": "Sanz-Vicente et al. 2023 portable enzymatic histamine biosensor, comparator",
+        "url": "https://link.springer.com/article/10.1007/s00216-023-04583-0"
+      }
+    ]
+  },
+  "tearprism": {
+    "user": "Students and field-reader researchers studying ocular-surface inflammation measurement.",
+    "problem": "A dark spot from a scratch, edge mark, or shift can look like a strong line. Single-point readers cannot separate true center contrast from spatial artifacts.",
+    "impact": "Teaches spatial artifact detection and repeat-versus-report decisions for tear MMP-9 readout research. Fixture stays away from eyes with no human samples and no eye contact. Educational bench model only.",
+    "prior": "InflammaDry lateral-flow immunoassay for MMP-9, qualitative point-of-care test cleared under FDA 510(k) K132066.",
+    "difference": "TearPrism is a dry spatial reader: one TCS34725 indexed across left, center, right, and white with center-minus-background contrast and edge-asymmetry checks. Uses matte opaque printed patterns only. InflammaDry binds real MMP-9 with control capture; TearPrism tests only registration and contrast on dry patterns.",
+    "school": "Teacher-supervised dry test only with no eye contact. Read centered, edge-marked, blank, and 2-mm-shifted dry cards across 3 positions plus white, with duplicate prints and reseats. Compare center-only metric versus neighbor-aware contrast and asymmetry on grouped sheets, reporting spatial overlap and defect-detection repeats. Follows docs/EXPERIMENTS.md TearPrism row.",
+    "verdict": "KEEP as high-risk high-originality integration. Matches data/judge-cases.json most-distinctive-readout framing and docs/CRITICAL-REVIEW.md registration gate. Advance only if dry asymmetric controls show the aperture resolves edge from center repeatably.",
+    "sources": [
+      {
+        "label": "Sambursky et al. 2014 multicenter InflammaDry clinical evaluation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24977985/"
+      },
+      {
+        "label": "Bang et al. 2020 in vitro validation of tear MMP-9 immunoassay",
+        "url": "https://www.nature.com/articles/s41598-020-71977-w"
+      },
+      {
+        "label": "InflammaDry FDA 510(k) summary K132066",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/K132066.pdf"
+      }
+    ]
+  },
+  "ratiolock": {
+    "user": "Kidney-health education audiences and judges who need to see when a ratio should not be reported.",
+    "problem": "A weak second signal makes a simple ratio look dramatic and unreliable. A reader that always reports the number risks false reassurance or false alarm from dry optical noise alone.",
+    "impact": "Teaches reliability gating for paired kidney markers: retain ordinary dry pairs, catch weak-denominator pairs, and show why withholding can be the correct engineering decision. Educational model only with no clinical units.",
+    "prior": "Healthy.io Minuteful Kidney, an FDA-cleared home albumin-creatinine ratio kit with phone guidance.",
+    "difference": "RatioLock reuses the NephroRatio two-zone Pico reader but adds a result window that withholds the dry ratio when the denominator channel fails a declared check, showing both dry readings and the reason. The plain dry-ratio wheel is the baseline. Healthy.io reports clinical ACR from urine; RatioLock reports only dry reference behavior. Priority per docs/BOLDER-IDEAS.md Shortlist first choice if both channels repeat.",
+    "school": "Teacher-supervised dry test only. Blind matching pairs, fainter clean pairs, and nearly-missing-denominator dry cards across 2 independent print batches. Compare plain ratio versus ratio-plus-reliability-check on ordinary pairs retained, weak pairs caught, and good readings wrongly withheld. Show channel repeatability and one failure. Follows docs/BOLDER-IDEAS.md RatioLock prove row and docs/EXPERIMENTS.md NephroRatio row.",
+    "verdict": "PICK TO PURSUE if the dry channels repeat. Matches docs/BOLDER-IDEAS.md build decision First choice and data/judge-cases.json nephroratio gate. Do not advance on a single batch; require held-out-batch evidence.",
+    "sources": [
+      {
+        "label": "Healthy.io Minuteful Kidney ACR program",
+        "url": "https://healthy.io/"
+      },
+      {
+        "label": "Muhamad et al. 2024 MyACR point-of-care uACR device",
+        "url": "https://doi.org/10.3390/diagnostics14161702"
+      },
+      {
+        "label": "TSA Biotechnology Design official rating form, comparison context",
+        "url": "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf"
+      }
+    ]
+  },
+  "false-twins": {
+    "user": "Measurement-science learners and ocular-reader audiences studying spatial disambiguation.",
+    "problem": "Two dry cards can give the same single-number summary while having clearly different spatial patterns. A one-number reader throws away the information needed to tell them apart.",
+    "impact": "Shows why three-position sampling beats a single summary for artifact-prone patterns. Makes alignment and background effects visible in seconds. Educational model only with no tear chemistry.",
+    "prior": "Lu et al. 2022 silicon nanowire quantitative tear MMP-9 biosensor with ELISA comparison, an electrical laboratory comparator.",
+    "difference": "False Twins reuses the TearPrism indexed tray and one Pico detector with centered versus edge-marked dry patterns hidden under identical covers. The display reveals three traces side by side instead of one number. The nanowire sensor quantifies real MMP-9 electrically; False Twins tests only whether dry spatial patterns overlap under a plain read. Priority per docs/BOLDER-IDEAS.md Best visual reveal.",
+    "school": "Teacher-supervised dry test only. Blind centered, edge-marked, and deliberately shifted dry cards, including pairs that overlap under a one-number read. Compare one-number rule versus three-position rule with per-method error tables, including cards that fool both methods. Report alignment spread. Follows docs/BOLDER-IDEAS.md False Twins prove row.",
+    "verdict": "KEEP as best visual reveal if tray registration is stable and overlap is demonstrated. Matches docs/BOLDER-IDEAS.md build decision. Reject the visual claim if the simple read already separates the chosen cards.",
+    "sources": [
+      {
+        "label": "Lu et al. 2022 silicon nanowire tear MMP-9 biosensor, comparator only",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35779410/"
+      },
+      {
+        "label": "Bang et al. 2020 in vitro validation of tear MMP-9 immunoassay",
+        "url": "https://www.nature.com/articles/s41598-020-71977-w"
+      },
+      {
+        "label": "InflammaDry FDA 510(k) summary K132066",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/K132066.pdf"
+      }
+    ]
+  },
+  "nightshift": {
+    "user": "Metabolic-reader learners and skeptics who want to change the room light without changing the card.",
+    "problem": "Room-light changes can masquerade as signal changes. A correction that only works on calibrated lighting gives false confidence at a bright or leaky venue.",
+    "impact": "Teaches disturbance rejection: the corrected dry read should move less than the raw read when light changes, while still distinguishing unseen dry cards. Educational model only.",
+    "prior": "Accu-Chek Active by Roche, a commercial electrochemical glucose system with an established form factor.",
+    "difference": "Night Shift reuses the GlucoTrace Pico reader, matte strip, and white reference under an adjustable tabletop hood with a teacher-controlled low-voltage lamp. Two live traces show uncorrected versus corrected reads; a physical dial adds controlled leakage. Roche measures blood electrochemistry; Night Shift measures only dry optical response to light. Priority per docs/BOLDER-IDEAS.md Best fallback.",
+    "school": "Teacher-supervised dry test only with low-voltage bench lighting. Hold card, detector, and position fixed while changing one lighting condition at a time, then flip to unseen dry cards from a held-out batch. Compare lighting-induced shift amplitude versus card-separation preservation, and show one condition where correction fails with its label, such as glare. Follows docs/BOLDER-IDEAS.md Night Shift prove row.",
+    "verdict": "KEEP as best lower-risk entry with a direct disease link. Matches docs/BOLDER-IDEAS.md build decision and data/judge-cases.json glucotrace lighting gate. Unknowns include untested venue spectra; describe the tested lamp conditions explicitly.",
+    "sources": [
+      {
+        "label": "Martinez et al. 2007 patterned paper platform with glucose demo",
+        "url": "https://doi.org/10.1002/anie.200603817"
+      },
+      {
+        "label": "Roche Accu-Chek Active glucose system homepage",
+        "url": "https://www.roche.com/"
+      },
+      {
+        "label": "Adafruit TCS34725 breakout 1334 specs",
+        "url": "https://www.adafruit.com/product/1334"
+      }
+    ]
+  },
+  "strip-detective": {
+    "user": "Anemia-education audiences and hands-on game players learning strip quality checks.",
+    "problem": "A stronger test line can still be the wrong answer when its control failed. Visual estimation alone does not teach when to repeat a strip.",
+    "impact": "Teaches control-first decisions through a judge-playable dry game: faint-with-control beats dark-without-control. Reduces invalid-read acceptance in lessons. Educational model only.",
+    "prior": "Siemens Atellica ferritin assay, a central-laboratory immunoassay with full validation.",
+    "difference": "Strip Detective reuses the FerriScope dry tray with printed test, control, and white patterns plus an enlarged test-control diagram and oversized indicators. The reader must distinguish a shifted control from a missing one. Atellica quantifies serum ferritin; Strip Detective quantifies only dry stripe resolvability. Priority per docs/BOLDER-IDEAS.md Best simple hands-on game.",
+    "school": "Teacher-supervised dry test only. Blind mystery dry cards including faint-with-control, dark-without-control, and shifted-control patterns across stripe widths and 2 print batches. Compare test-intensity rule versus control-first rule on valid reads withheld and invalid reads accepted. Follows docs/BOLDER-IDEAS.md Strip Detective prove row.",
+    "verdict": "KEEP as simplest finishable build if narrow printed stripes resolve on the Pico aperture. Matches docs/BOLDER-IDEAS.md build decision. Log every valid withheld and invalid accepted; do not claim binding specificity.",
+    "sources": [
+      {
+        "label": "Srinivasan et al. 2018 ironPhone serum ferritin, comparator only",
+        "url": "https://doi.org/10.1016/j.bios.2017.07.038"
+      },
+      {
+        "label": "Fiddler et al. 2023 capillary-blood ferritin validation trial IronScan",
+        "url": "https://doi.org/10.3390/nu15061305"
+      },
+      {
+        "label": "Siemens Healthineers laboratory diagnostics homepage",
+        "url": "https://www.siemens-healthineers.com/"
+      }
+    ]
+  },
+  "conflicting-evidence": {
+    "user": "Stewardship-education audiences and judges weighing a single score against two clues.",
+    "problem": "Two dry marker patterns can collapse to a similar combined score while telling different stories: two moderate zones versus one strong plus one weak zone. A single score hides the disagreement.",
+    "impact": "Teaches evidence preservation: keep both dry readings visible plus a quality flag instead of collapsing to one number. Clarifies why panels need discordance handling. Educational model only, not an infection classifier.",
+    "prior": "LumiraDx point-of-care procalcitonin assays, regulated venous-blood PCT systems on calibrated instruments.",
+    "difference": "Conflicting Evidence reuses the TriageArray sequential tray with independently readable dry zones and a removable control panel, plus a flip window showing single score versus both readings. LumiraDx reports blood concentrations; this demo shows only dry optical agreement and disagreement with spillover checks. Priority per docs/BOLDER-IDEAS.md Best scientific discussion.",
+    "school": "Teacher-supervised dry test only. Blind balanced, discordant, shifted, and missing-control dry cards. Compare one-number summary versus per-zone display plus quality check on known-condition label preservation. Test whether a strong first zone lifts the second zone optically. Follows docs/BOLDER-IDEAS.md Conflicting Evidence prove row and docs/EXPERIMENTS.md TriageArray row.",
+    "verdict": "KEEP as discussion entry, REJECT any infection-triage claim. Matches docs/BOLDER-IDEAS.md trap note that the demo shows optical agreement, not infection status. Advance only with measured spillover and explicit biomarker limits.",
+    "sources": [
+      {
+        "label": "Cao et al. 2022 duplex CRP plus PCT serum platform",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35149284/"
+      },
+      {
+        "label": "Iles et al. 2022 laser-patterned multiplex inflammatory-marker device",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34736671/"
+      },
+      {
+        "label": "LumiraDx point-of-care testing homepage",
+        "url": "https://www.lumiradx.com/"
+      }
+    ]
+  },
+  "sugarbloom": {
+    "user": "Nutrition-education audiences learning how added-sugar content is estimated in sweet drinks, without tasting or testing drinks.",
+    "problem": "Added sugars are hard to visualize from labels alone, and schools cannot run liquid refractometry or taste tests at a competition table. A dry visual ladder is needed to teach estimation error.",
+    "impact": "Teaches concentration-estimation logic and calibration limits for nutrition education. Uses only dry printed bloom cards, supporting low-cost reuse. Educational model only, not a food assay and not for dietary decisions.",
+    "prior": "Atago PAL digital handheld refractometer for Brix, a commercial optical instrument for dissolved-solids estimation in liquids.",
+    "difference": "SugarBloom is a dry printed bloom ladder read on the shared Pico plus TCS34725 hood: numbered matte cards model increasing bloom spread with a white reference and dark subtraction. No beverages, no liquids, no refractometry, and no tasting at any step. Atago measures liquids; SugarBloom models only dry optical estimation error. Honest overlap: the optical stage duplicates GlucoTrace, so it adds no new transduction.",
+    "school": "Teacher-supervised dry test only. Blind numbered dry bloom ladder across 2 print batches with reseat repeats and one defined lighting change. Compare raw versus normalized rank error and report the largest deviating step with its suspected cause. Retire the concept if rank error is no better than the GlucoTrace ladder on the same reader.",
+    "verdict": "REJECT as a TSA Biosensors for Disease Detection entry. Distinct nutrition-education use but duplicates the GlucoTrace enzyme-optical lesson, has a weaker disease-detection link than HistaGuard, and offers no new readout. Keep only as a spare dry-print exercise, not a judged concept.",
+    "sources": [
+      {
+        "label": "Atago PAL refractometer product line",
+        "url": "https://www.atago.net/en/"
+      },
+      {
+        "label": "Martinez et al. 2007 patterned paper platform, optical-readout background",
+        "url": "https://doi.org/10.1002/anie.200603817"
+      },
+      {
+        "label": "TSA competitions themes and problems page",
+        "url": "https://tsaweb.org/competitions/themes-and-problems"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "triagearray",
+  "title": "TriageArray CRP+PCT optical array (synthetic dual-output)",
+  "task": "multi",
+  "target_name": [
+    "synthetic_crp_surrogate",
+    "synthetic_pct_surrogate"
+  ],
+  "feature_names": [
+    "spot_a",
+    "spot_b",
+    "spot_c",
+    "spot_d",
+    "background"
+  ],
+  "feature_ranges": {
+    "spot_a": [
+      0.05,
+      1.0
+    ],
+    "spot_b": [
+      0.05,
+      1.0
+    ],
+    "spot_c": [
+      0.05,
+      1.0
+    ],
+    "spot_d": [
+      0.05,
+      1.0
+    ],
+    "background": [
+      0.02,
+      0.3
+    ]
+  },
+  "coefs": [
+    [
+      2.2,
+      0.6,
+      -0.4,
+      0.3,
+      -0.8
+    ],
+    [
+      0.5,
+      1.9,
+      0.7,
+      -0.3,
+      -0.6
+    ]
+  ],
+  "intercept": [
+    0.2,
+    -0.1
+  ],
+  "noise_std": 0.13,
+  "group_std": 0.08,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 505,
+  "l2": 1.0,
+  "shift_delta": 0.1,
+  "surrogate": "Printed multi-spot card + dye blanks; no blood, CRP, PCT, or pathogens.",
+  "notes": "Exploratory synthetic multi-output starter. No triage or diagnostic claim.",
+  "physics": {
+    "kind": "multi_1d",
+    "signal": "s0 = spot_a - background; s1 = spot_b - background",
+    "formula": "yk = ak*sk + bk per output",
+    "desc": "Per-output background-subtracted spot lines: output 0 from spot A, output 1 from spot B."
+  }
+}

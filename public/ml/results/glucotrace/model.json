@@ -1,0 +1,33 @@
+{
+  "id": "glucotrace",
+  "task": "regression",
+  "weights": [
+    0.8315979764789252,
+    2.3508079923542806,
+    -0.8201548342170271,
+    1.4834200009634393,
+    0.016442734012033677,
+    0.4408923611924129
+  ],
+  "dummy": 4.447279547339044,
+  "feature_names": [
+    "abs_630nm",
+    "abs_540nm",
+    "kinetic_slope",
+    "temperature_c",
+    "lot_gain"
+  ],
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "abs_630nm",
+    "formula": "y = a*abs_630nm + b",
+    "desc": "Single-wavelength Beer-Lambert style calibration on the 630 nm channel; slope a is sensitivity, intercept b is the blank.",
+    "params": {
+      "a": 2.3763063009172236,
+      "b": 2.9869805769255198
+    }
+  },
+  "target": "synthetic_glucose_surrogate",
+  "seed": 101,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

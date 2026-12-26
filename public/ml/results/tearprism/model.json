@@ -1,0 +1,31 @@
+{
+  "id": "tearprism",
+  "task": "regression",
+  "weights": [
+    0.04812100805169123,
+    2.4805619111719373,
+    1.03804294515688,
+    1.304502036108365,
+    -0.44479837710013564
+  ],
+  "dummy": 3.0339207166394284,
+  "feature_names": [
+    "center_intensity",
+    "edge_gradient",
+    "kinetic_rate",
+    "background"
+  ],
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "center_intensity - background",
+    "formula": "s = center - bg; y = a*s + b",
+    "desc": "Background-subtracted centre-intensity calibration; edge gradient and kinetic rate are ignored by this baseline.",
+    "params": {
+      "a": 2.362126809378726,
+      "b": 2.1814221049719986
+    }
+  },
+  "target": "synthetic_mmp9_surrogate",
+  "seed": 707,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

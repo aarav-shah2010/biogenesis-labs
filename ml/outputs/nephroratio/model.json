@@ -1,0 +1,31 @@
+{
+  "id": "nephroratio",
+  "task": "regression",
+  "weights": [
+    0.1224092971806264,
+    1.8750811566967565,
+    -1.8538547430368109,
+    -0.29506212261028936,
+    0.32377874492688496
+  ],
+  "dummy": 0.08759624728366543,
+  "feature_names": [
+    "albumin_spot",
+    "creatinine_spot",
+    "albumin_bg",
+    "creatinine_bg"
+  ],
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "ln((albumin_spot - albumin_bg) / (creatinine_spot - creatinine_bg))",
+    "formula": "s = ln((alb-alb_bg)/(cre-cre_bg)); y = a*s + b",
+    "desc": "Log-ratio of background-corrected pair spots; the classic ratiometric normalisation for paired-spot readouts.",
+    "params": {
+      "a": 0.10043733867892372,
+      "b": 0.08561793388878966
+    }
+  },
+  "target": "synthetic_log_ratio_surrogate",
+  "seed": 303,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

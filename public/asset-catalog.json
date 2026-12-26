@@ -1,0 +1,2648 @@
+[
+  {
+    "name": "engineering-package.zip",
+    "label": "AfterDark · Complete engineering package",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "zip",
+    "url": "/cad/afterdark/engineering-package.zip",
+    "bytes": 159201
+  },
+  {
+    "name": "PRINT.md",
+    "label": "AfterDark · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "md",
+    "url": "/cad/afterdark/PRINT.md",
+    "bytes": 473
+  },
+  {
+    "name": "assembly.glb",
+    "label": "AfterDark · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "glb",
+    "url": "/cad/afterdark/assembly.glb",
+    "bytes": 157372
+  },
+  {
+    "name": "assembly.step",
+    "label": "AfterDark · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "step",
+    "url": "/cad/afterdark/assembly.step",
+    "bytes": 119699
+  },
+  {
+    "name": "manifest.json",
+    "label": "AfterDark · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "json",
+    "url": "/cad/afterdark/manifest.json",
+    "bytes": 6462
+  },
+  {
+    "name": "base.step",
+    "label": "AfterDark · base.step",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "step",
+    "url": "/cad/afterdark/base.step",
+    "bytes": 13998
+  },
+  {
+    "name": "base.stl",
+    "label": "AfterDark · base.stl",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "stl",
+    "url": "/cad/afterdark/base.stl",
+    "bytes": 62884
+  },
+  {
+    "name": "hood.step",
+    "label": "AfterDark · hood.step",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "step",
+    "url": "/cad/afterdark/hood.step",
+    "bytes": 27500
+  },
+  {
+    "name": "hood.stl",
+    "label": "AfterDark · hood.stl",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "stl",
+    "url": "/cad/afterdark/hood.stl",
+    "bytes": 22084
+  },
+  {
+    "name": "rotor.step",
+    "label": "AfterDark · rotor.step",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "step",
+    "url": "/cad/afterdark/rotor.step",
+    "bytes": 33251
+  },
+  {
+    "name": "rotor.stl",
+    "label": "AfterDark · rotor.stl",
+    "category": "CAD",
+    "concept": "afterdark",
+    "extension": "stl",
+    "url": "/cad/afterdark/rotor.stl",
+    "bytes": 168684
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "FerriScope · Complete engineering package",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "zip",
+    "url": "/cad/ferriscope/engineering-package.zip",
+    "bytes": 577547
+  },
+  {
+    "name": "PRINT.md",
+    "label": "FerriScope · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "md",
+    "url": "/cad/ferriscope/PRINT.md",
+    "bytes": 3555
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "FerriScope · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "svg",
+    "url": "/cad/ferriscope/engineering-drawing.svg",
+    "bytes": 5180
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "FerriScope · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "svg",
+    "url": "/cad/ferriscope/reference-cards.svg",
+    "bytes": 2325
+  },
+  {
+    "name": "assembly.glb",
+    "label": "FerriScope · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "glb",
+    "url": "/cad/ferriscope/assembly.glb",
+    "bytes": 331404
+  },
+  {
+    "name": "assembly.step",
+    "label": "FerriScope · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/assembly.step",
+    "bytes": 890570
+  },
+  {
+    "name": "manifest.json",
+    "label": "FerriScope · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "json",
+    "url": "/cad/ferriscope/manifest.json",
+    "bytes": 9517
+  },
+  {
+    "name": "badge.step",
+    "label": "FerriScope · badge.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/badge.step",
+    "bytes": 32944
+  },
+  {
+    "name": "badge.stl",
+    "label": "FerriScope · badge.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "FerriScope · base.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/base.step",
+    "bytes": 252335
+  },
+  {
+    "name": "base.stl",
+    "label": "FerriScope · base.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/base.stl",
+    "bytes": 221684
+  },
+  {
+    "name": "bridge.step",
+    "label": "FerriScope · bridge.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/bridge.step",
+    "bytes": 66076
+  },
+  {
+    "name": "bridge.stl",
+    "label": "FerriScope · bridge.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "FerriScope · carrier.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/carrier.step",
+    "bytes": 94881
+  },
+  {
+    "name": "carrier.stl",
+    "label": "FerriScope · carrier.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/carrier.stl",
+    "bytes": 65284
+  },
+  {
+    "name": "designs.json",
+    "label": "FerriScope · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "json",
+    "url": "/cad/ferriscope/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "FerriScope · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "py",
+    "url": "/cad/ferriscope/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "FerriScope · hood.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/hood.step",
+    "bytes": 155163
+  },
+  {
+    "name": "hood.stl",
+    "label": "FerriScope · hood.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/hood.stl",
+    "bytes": 320684
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "FerriScope · rail-deck.step",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "step",
+    "url": "/cad/ferriscope/rail-deck.step",
+    "bytes": 94164
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "FerriScope · rail-deck.stl",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "stl",
+    "url": "/cad/ferriscope/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "FerriScope · CAD dependencies",
+    "category": "CAD",
+    "concept": "ferriscope",
+    "extension": "txt",
+    "url": "/cad/ferriscope/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "GlucoTrace · Complete engineering package",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "zip",
+    "url": "/cad/glucotrace/engineering-package.zip",
+    "bytes": 569352
+  },
+  {
+    "name": "PRINT.md",
+    "label": "GlucoTrace · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "md",
+    "url": "/cad/glucotrace/PRINT.md",
+    "bytes": 3548
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "GlucoTrace · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "svg",
+    "url": "/cad/glucotrace/engineering-drawing.svg",
+    "bytes": 4941
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "GlucoTrace · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "svg",
+    "url": "/cad/glucotrace/reference-cards.svg",
+    "bytes": 1986
+  },
+  {
+    "name": "assembly.glb",
+    "label": "GlucoTrace · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "glb",
+    "url": "/cad/glucotrace/assembly.glb",
+    "bytes": 327780
+  },
+  {
+    "name": "assembly.step",
+    "label": "GlucoTrace · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/assembly.step",
+    "bytes": 882629
+  },
+  {
+    "name": "manifest.json",
+    "label": "GlucoTrace · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "json",
+    "url": "/cad/glucotrace/manifest.json",
+    "bytes": 9513
+  },
+  {
+    "name": "badge.step",
+    "label": "GlucoTrace · badge.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/badge.step",
+    "bytes": 32944
+  },
+  {
+    "name": "badge.stl",
+    "label": "GlucoTrace · badge.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "GlucoTrace · base.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/base.step",
+    "bytes": 252856
+  },
+  {
+    "name": "base.stl",
+    "label": "GlucoTrace · base.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/base.stl",
+    "bytes": 221884
+  },
+  {
+    "name": "bridge.step",
+    "label": "GlucoTrace · bridge.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/bridge.step",
+    "bytes": 66088
+  },
+  {
+    "name": "bridge.stl",
+    "label": "GlucoTrace · bridge.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "GlucoTrace · carrier.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/carrier.step",
+    "bytes": 87135
+  },
+  {
+    "name": "carrier.stl",
+    "label": "GlucoTrace · carrier.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/carrier.stl",
+    "bytes": 55084
+  },
+  {
+    "name": "designs.json",
+    "label": "GlucoTrace · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "json",
+    "url": "/cad/glucotrace/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "GlucoTrace · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "py",
+    "url": "/cad/glucotrace/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "GlucoTrace · hood.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/hood.step",
+    "bytes": 154999
+  },
+  {
+    "name": "hood.stl",
+    "label": "GlucoTrace · hood.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/hood.stl",
+    "bytes": 320684
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "GlucoTrace · rail-deck.step",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "step",
+    "url": "/cad/glucotrace/rail-deck.step",
+    "bytes": 94640
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "GlucoTrace · rail-deck.stl",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "stl",
+    "url": "/cad/glucotrace/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "GlucoTrace · CAD dependencies",
+    "category": "CAD",
+    "concept": "glucotrace",
+    "extension": "txt",
+    "url": "/cad/glucotrace/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "HistaGuard · Complete engineering package",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "zip",
+    "url": "/cad/histaguard/engineering-package.zip",
+    "bytes": 569651
+  },
+  {
+    "name": "PRINT.md",
+    "label": "HistaGuard · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "md",
+    "url": "/cad/histaguard/PRINT.md",
+    "bytes": 3550
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "HistaGuard · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "svg",
+    "url": "/cad/histaguard/engineering-drawing.svg",
+    "bytes": 5168
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "HistaGuard · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "svg",
+    "url": "/cad/histaguard/reference-cards.svg",
+    "bytes": 2002
+  },
+  {
+    "name": "assembly.glb",
+    "label": "HistaGuard · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "glb",
+    "url": "/cad/histaguard/assembly.glb",
+    "bytes": 327780
+  },
+  {
+    "name": "assembly.step",
+    "label": "HistaGuard · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/assembly.step",
+    "bytes": 882827
+  },
+  {
+    "name": "manifest.json",
+    "label": "HistaGuard · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "json",
+    "url": "/cad/histaguard/manifest.json",
+    "bytes": 9508
+  },
+  {
+    "name": "badge.step",
+    "label": "HistaGuard · badge.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/badge.step",
+    "bytes": 32946
+  },
+  {
+    "name": "badge.stl",
+    "label": "HistaGuard · badge.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "HistaGuard · base.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/base.step",
+    "bytes": 252909
+  },
+  {
+    "name": "base.stl",
+    "label": "HistaGuard · base.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/base.stl",
+    "bytes": 221884
+  },
+  {
+    "name": "bridge.step",
+    "label": "HistaGuard · bridge.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/bridge.step",
+    "bytes": 66090
+  },
+  {
+    "name": "bridge.stl",
+    "label": "HistaGuard · bridge.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "HistaGuard · carrier.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/carrier.step",
+    "bytes": 87119
+  },
+  {
+    "name": "carrier.stl",
+    "label": "HistaGuard · carrier.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/carrier.stl",
+    "bytes": 55084
+  },
+  {
+    "name": "designs.json",
+    "label": "HistaGuard · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "json",
+    "url": "/cad/histaguard/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "HistaGuard · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "py",
+    "url": "/cad/histaguard/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "HistaGuard · hood.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/hood.step",
+    "bytes": 155038
+  },
+  {
+    "name": "hood.stl",
+    "label": "HistaGuard · hood.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/hood.stl",
+    "bytes": 320684
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "HistaGuard · rail-deck.step",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "step",
+    "url": "/cad/histaguard/rail-deck.step",
+    "bytes": 94188
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "HistaGuard · rail-deck.stl",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "stl",
+    "url": "/cad/histaguard/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "HistaGuard · CAD dependencies",
+    "category": "CAD",
+    "concept": "histaguard",
+    "extension": "txt",
+    "url": "/cad/histaguard/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "LactaPatch · Complete engineering package",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "zip",
+    "url": "/cad/lactapatch/engineering-package.zip",
+    "bytes": 627053
+  },
+  {
+    "name": "PRINT.md",
+    "label": "LactaPatch · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "md",
+    "url": "/cad/lactapatch/PRINT.md",
+    "bytes": 3619
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "LactaPatch · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "svg",
+    "url": "/cad/lactapatch/engineering-drawing.svg",
+    "bytes": 5318
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "LactaPatch · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "svg",
+    "url": "/cad/lactapatch/reference-cards.svg",
+    "bytes": 1988
+  },
+  {
+    "name": "assembly.glb",
+    "label": "LactaPatch · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "glb",
+    "url": "/cad/lactapatch/assembly.glb",
+    "bytes": 339772
+  },
+  {
+    "name": "assembly.step",
+    "label": "LactaPatch · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/assembly.step",
+    "bytes": 1003004
+  },
+  {
+    "name": "manifest.json",
+    "label": "LactaPatch · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "json",
+    "url": "/cad/lactapatch/manifest.json",
+    "bytes": 10374
+  },
+  {
+    "name": "badge.step",
+    "label": "LactaPatch · badge.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/badge.step",
+    "bytes": 32946
+  },
+  {
+    "name": "badge.stl",
+    "label": "LactaPatch · badge.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "LactaPatch · base.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/base.step",
+    "bytes": 301158
+  },
+  {
+    "name": "base.stl",
+    "label": "LactaPatch · base.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/base.stl",
+    "bytes": 186284
+  },
+  {
+    "name": "bridge.step",
+    "label": "LactaPatch · bridge.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/bridge.step",
+    "bytes": 66090
+  },
+  {
+    "name": "bridge.stl",
+    "label": "LactaPatch · bridge.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "LactaPatch · carrier.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/carrier.step",
+    "bytes": 87208
+  },
+  {
+    "name": "carrier.stl",
+    "label": "LactaPatch · carrier.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/carrier.stl",
+    "bytes": 55084
+  },
+  {
+    "name": "designs.json",
+    "label": "LactaPatch · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "json",
+    "url": "/cad/lactapatch/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "fixture.step",
+    "label": "LactaPatch · fixture.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/fixture.step",
+    "bytes": 48408
+  },
+  {
+    "name": "fixture.stl",
+    "label": "LactaPatch · fixture.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/fixture.stl",
+    "bytes": 107084
+  },
+  {
+    "name": "generate.py",
+    "label": "LactaPatch · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "py",
+    "url": "/cad/lactapatch/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "LactaPatch · hood.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/hood.step",
+    "bytes": 172278
+  },
+  {
+    "name": "hood.stl",
+    "label": "LactaPatch · hood.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/hood.stl",
+    "bytes": 280684
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "LactaPatch · rail-deck.step",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "step",
+    "url": "/cad/lactapatch/rail-deck.step",
+    "bytes": 94586
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "LactaPatch · rail-deck.stl",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "stl",
+    "url": "/cad/lactapatch/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "LactaPatch · CAD dependencies",
+    "category": "CAD",
+    "concept": "lactapatch",
+    "extension": "txt",
+    "url": "/cad/lactapatch/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "NephroRatio · Complete engineering package",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "zip",
+    "url": "/cad/nephroratio/engineering-package.zip",
+    "bytes": 580095
+  },
+  {
+    "name": "PRINT.md",
+    "label": "NephroRatio · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "md",
+    "url": "/cad/nephroratio/PRINT.md",
+    "bytes": 3562
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "NephroRatio · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "svg",
+    "url": "/cad/nephroratio/engineering-drawing.svg",
+    "bytes": 5194
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "NephroRatio · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "svg",
+    "url": "/cad/nephroratio/reference-cards.svg",
+    "bytes": 2349
+  },
+  {
+    "name": "assembly.glb",
+    "label": "NephroRatio · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "glb",
+    "url": "/cad/nephroratio/assembly.glb",
+    "bytes": 315896
+  },
+  {
+    "name": "assembly.step",
+    "label": "NephroRatio · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/assembly.step",
+    "bytes": 929099
+  },
+  {
+    "name": "manifest.json",
+    "label": "NephroRatio · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "json",
+    "url": "/cad/nephroratio/manifest.json",
+    "bytes": 9525
+  },
+  {
+    "name": "badge.step",
+    "label": "NephroRatio · badge.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/badge.step",
+    "bytes": 32946
+  },
+  {
+    "name": "badge.stl",
+    "label": "NephroRatio · badge.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "NephroRatio · base.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/base.step",
+    "bytes": 270146
+  },
+  {
+    "name": "base.stl",
+    "label": "NephroRatio · base.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/base.stl",
+    "bytes": 198684
+  },
+  {
+    "name": "bridge.step",
+    "label": "NephroRatio · bridge.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/bridge.step",
+    "bytes": 66090
+  },
+  {
+    "name": "bridge.stl",
+    "label": "NephroRatio · bridge.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "NephroRatio · carrier.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/carrier.step",
+    "bytes": 94792
+  },
+  {
+    "name": "carrier.stl",
+    "label": "NephroRatio · carrier.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/carrier.stl",
+    "bytes": 65284
+  },
+  {
+    "name": "designs.json",
+    "label": "NephroRatio · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "json",
+    "url": "/cad/nephroratio/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "NephroRatio · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "py",
+    "url": "/cad/nephroratio/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "NephroRatio · hood.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/hood.step",
+    "bytes": 173412
+  },
+  {
+    "name": "hood.stl",
+    "label": "NephroRatio · hood.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/hood.stl",
+    "bytes": 300684
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "NephroRatio · rail-deck.step",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "step",
+    "url": "/cad/nephroratio/rail-deck.step",
+    "bytes": 94557
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "NephroRatio · rail-deck.stl",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "stl",
+    "url": "/cad/nephroratio/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "NephroRatio · CAD dependencies",
+    "category": "CAD",
+    "concept": "nephroratio",
+    "extension": "txt",
+    "url": "/cad/nephroratio/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "SipSense · Complete engineering package",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "zip",
+    "url": "/cad/sipsense/engineering-package.zip",
+    "bytes": 606699
+  },
+  {
+    "name": "PRINT.md",
+    "label": "SipSense · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "md",
+    "url": "/cad/sipsense/PRINT.md",
+    "bytes": 558
+  },
+  {
+    "name": "assembly.glb",
+    "label": "SipSense · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "glb",
+    "url": "/cad/sipsense/assembly.glb",
+    "bytes": 257884
+  },
+  {
+    "name": "assembly.step",
+    "label": "SipSense · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/assembly.step",
+    "bytes": 1100953
+  },
+  {
+    "name": "manifest.json",
+    "label": "SipSense · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "json",
+    "url": "/cad/sipsense/manifest.json",
+    "bytes": 9250
+  },
+  {
+    "name": "carrier-grip.step",
+    "label": "SipSense · carrier-grip.step",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/carrier-grip.step",
+    "bytes": 161918
+  },
+  {
+    "name": "carrier-grip.stl",
+    "label": "SipSense · carrier-grip.stl",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "stl",
+    "url": "/cad/sipsense/carrier-grip.stl",
+    "bytes": 50284
+  },
+  {
+    "name": "dock-base.step",
+    "label": "SipSense · dock-base.step",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/dock-base.step",
+    "bytes": 501625
+  },
+  {
+    "name": "dock-base.stl",
+    "label": "SipSense · dock-base.stl",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "stl",
+    "url": "/cad/sipsense/dock-base.stl",
+    "bytes": 323584
+  },
+  {
+    "name": "dock-bridge.step",
+    "label": "SipSense · dock-bridge.step",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/dock-bridge.step",
+    "bytes": 174452
+  },
+  {
+    "name": "dock-bridge.stl",
+    "label": "SipSense · dock-bridge.stl",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "stl",
+    "url": "/cad/sipsense/dock-bridge.stl",
+    "bytes": 217084
+  },
+  {
+    "name": "light-baffle.step",
+    "label": "SipSense · light-baffle.step",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/light-baffle.step",
+    "bytes": 61648
+  },
+  {
+    "name": "light-baffle.stl",
+    "label": "SipSense · light-baffle.stl",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "stl",
+    "url": "/cad/sipsense/light-baffle.stl",
+    "bytes": 23884
+  },
+  {
+    "name": "paddle.step",
+    "label": "SipSense · paddle.step",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "step",
+    "url": "/cad/sipsense/paddle.step",
+    "bytes": 85979
+  },
+  {
+    "name": "paddle.stl",
+    "label": "SipSense · paddle.stl",
+    "category": "CAD",
+    "concept": "sipsense",
+    "extension": "stl",
+    "url": "/cad/sipsense/paddle.stl",
+    "bytes": 35484
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "TearPrism · Complete engineering package",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "zip",
+    "url": "/cad/tearprism/engineering-package.zip",
+    "bytes": 576817
+  },
+  {
+    "name": "PRINT.md",
+    "label": "TearPrism · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "md",
+    "url": "/cad/tearprism/PRINT.md",
+    "bytes": 3560
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "TearPrism · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "svg",
+    "url": "/cad/tearprism/engineering-drawing.svg",
+    "bytes": 5204
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "TearPrism · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "svg",
+    "url": "/cad/tearprism/reference-cards.svg",
+    "bytes": 2681
+  },
+  {
+    "name": "assembly.glb",
+    "label": "TearPrism · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "glb",
+    "url": "/cad/tearprism/assembly.glb",
+    "bytes": 308028
+  },
+  {
+    "name": "assembly.step",
+    "label": "TearPrism · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/assembly.step",
+    "bytes": 935956
+  },
+  {
+    "name": "manifest.json",
+    "label": "TearPrism · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "json",
+    "url": "/cad/tearprism/manifest.json",
+    "bytes": 9531
+  },
+  {
+    "name": "badge.step",
+    "label": "TearPrism · badge.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/badge.step",
+    "bytes": 32946
+  },
+  {
+    "name": "badge.stl",
+    "label": "TearPrism · badge.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "TearPrism · base.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/base.step",
+    "bytes": 269291
+  },
+  {
+    "name": "base.stl",
+    "label": "TearPrism · base.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/base.stl",
+    "bytes": 184284
+  },
+  {
+    "name": "bridge.step",
+    "label": "TearPrism · bridge.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/bridge.step",
+    "bytes": 66090
+  },
+  {
+    "name": "bridge.stl",
+    "label": "TearPrism · bridge.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "TearPrism · carrier.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/carrier.step",
+    "bytes": 102561
+  },
+  {
+    "name": "carrier.stl",
+    "label": "TearPrism · carrier.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/carrier.stl",
+    "bytes": 75484
+  },
+  {
+    "name": "designs.json",
+    "label": "TearPrism · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "json",
+    "url": "/cad/tearprism/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "TearPrism · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "py",
+    "url": "/cad/tearprism/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "TearPrism · hood.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/hood.step",
+    "bytes": 171869
+  },
+  {
+    "name": "hood.stl",
+    "label": "TearPrism · hood.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/hood.stl",
+    "bytes": 283084
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "TearPrism · rail-deck.step",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "step",
+    "url": "/cad/tearprism/rail-deck.step",
+    "bytes": 94574
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "TearPrism · rail-deck.stl",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "stl",
+    "url": "/cad/tearprism/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "TearPrism · CAD dependencies",
+    "category": "CAD",
+    "concept": "tearprism",
+    "extension": "txt",
+    "url": "/cad/tearprism/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "TearScan · Complete engineering package",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "zip",
+    "url": "/cad/tearscan/engineering-package.zip",
+    "bytes": 160309
+  },
+  {
+    "name": "PRINT.md",
+    "label": "TearScan · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "md",
+    "url": "/cad/tearscan/PRINT.md",
+    "bytes": 549
+  },
+  {
+    "name": "assembly.glb",
+    "label": "TearScan · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "glb",
+    "url": "/cad/tearscan/assembly.glb",
+    "bytes": 48936
+  },
+  {
+    "name": "assembly.step",
+    "label": "TearScan · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/assembly.step",
+    "bytes": 315450
+  },
+  {
+    "name": "manifest.json",
+    "label": "TearScan · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "json",
+    "url": "/cad/tearscan/manifest.json",
+    "bytes": 6926
+  },
+  {
+    "name": "camera-head.step",
+    "label": "TearScan · camera-head.step",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/camera-head.step",
+    "bytes": 50761
+  },
+  {
+    "name": "camera-head.stl",
+    "label": "TearScan · camera-head.stl",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "stl",
+    "url": "/cad/tearscan/camera-head.stl",
+    "bytes": 2684
+  },
+  {
+    "name": "slide-cassette.step",
+    "label": "TearScan · slide-cassette.step",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/slide-cassette.step",
+    "bytes": 99297
+  },
+  {
+    "name": "slide-cassette.stl",
+    "label": "TearScan · slide-cassette.stl",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "stl",
+    "url": "/cad/tearscan/slide-cassette.stl",
+    "bytes": 46484
+  },
+  {
+    "name": "slide-stage.step",
+    "label": "TearScan · slide-stage.step",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/slide-stage.step",
+    "bytes": 30652
+  },
+  {
+    "name": "slide-stage.stl",
+    "label": "TearScan · slide-stage.stl",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "stl",
+    "url": "/cad/tearscan/slide-stage.stl",
+    "bytes": 1484
+  },
+  {
+    "name": "tower-base.step",
+    "label": "TearScan · tower-base.step",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/tower-base.step",
+    "bytes": 63790
+  },
+  {
+    "name": "tower-base.stl",
+    "label": "TearScan · tower-base.stl",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "stl",
+    "url": "/cad/tearscan/tower-base.stl",
+    "bytes": 44684
+  },
+  {
+    "name": "tower-column.step",
+    "label": "TearScan · tower-column.step",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "step",
+    "url": "/cad/tearscan/tower-column.step",
+    "bytes": 16520
+  },
+  {
+    "name": "tower-column.stl",
+    "label": "TearScan · tower-column.stl",
+    "category": "CAD",
+    "concept": "tearscan",
+    "extension": "stl",
+    "url": "/cad/tearscan/tower-column.stl",
+    "bytes": 684
+  },
+  {
+    "name": "engineering-package.zip",
+    "label": "TriageArray · Complete engineering package",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "zip",
+    "url": "/cad/triagearray/engineering-package.zip",
+    "bytes": 579271
+  },
+  {
+    "name": "PRINT.md",
+    "label": "TriageArray · Print and assembly manifest",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "md",
+    "url": "/cad/triagearray/PRINT.md",
+    "bytes": 3558
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "TriageArray · Dimensioned engineering drawing",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "svg",
+    "url": "/cad/triagearray/engineering-drawing.svg",
+    "bytes": 5205
+  },
+  {
+    "name": "reference-cards.svg",
+    "label": "TriageArray · Print-scale dry reference cards",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "svg",
+    "url": "/cad/triagearray/reference-cards.svg",
+    "bytes": 2390
+  },
+  {
+    "name": "assembly.glb",
+    "label": "TriageArray · Placed GLB assembly",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "glb",
+    "url": "/cad/triagearray/assembly.glb",
+    "bytes": 312080
+  },
+  {
+    "name": "assembly.step",
+    "label": "TriageArray · Placed STEP assembly",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/assembly.step",
+    "bytes": 935551
+  },
+  {
+    "name": "manifest.json",
+    "label": "TriageArray · Geometry and validation manifest",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "json",
+    "url": "/cad/triagearray/manifest.json",
+    "bytes": 9536
+  },
+  {
+    "name": "badge.step",
+    "label": "TriageArray · badge.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/badge.step",
+    "bytes": 32946
+  },
+  {
+    "name": "badge.stl",
+    "label": "TriageArray · badge.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/badge.stl",
+    "bytes": 22284
+  },
+  {
+    "name": "base.step",
+    "label": "TriageArray · base.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/base.step",
+    "bytes": 269471
+  },
+  {
+    "name": "base.stl",
+    "label": "TriageArray · base.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/base.stl",
+    "bytes": 189084
+  },
+  {
+    "name": "bridge.step",
+    "label": "TriageArray · bridge.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/bridge.step",
+    "bytes": 66090
+  },
+  {
+    "name": "bridge.stl",
+    "label": "TriageArray · bridge.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/bridge.stl",
+    "bytes": 45084
+  },
+  {
+    "name": "carrier.step",
+    "label": "TriageArray · carrier.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/carrier.step",
+    "bytes": 102524
+  },
+  {
+    "name": "carrier.stl",
+    "label": "TriageArray · carrier.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/carrier.stl",
+    "bytes": 75484
+  },
+  {
+    "name": "designs.json",
+    "label": "TriageArray · CAD dimensions and configuration",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "json",
+    "url": "/cad/triagearray/designs.json",
+    "bytes": 1646
+  },
+  {
+    "name": "generate.py",
+    "label": "TriageArray · Parametric CadQuery source",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "py",
+    "url": "/cad/triagearray/generate.py",
+    "bytes": 28475
+  },
+  {
+    "name": "hood.step",
+    "label": "TriageArray · hood.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/hood.step",
+    "bytes": 171773
+  },
+  {
+    "name": "hood.stl",
+    "label": "TriageArray · hood.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/hood.stl",
+    "bytes": 289484
+  },
+  {
+    "name": "rail-deck.step",
+    "label": "TriageArray · rail-deck.step",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "step",
+    "url": "/cad/triagearray/rail-deck.step",
+    "bytes": 94610
+  },
+  {
+    "name": "rail-deck.stl",
+    "label": "TriageArray · rail-deck.stl",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "stl",
+    "url": "/cad/triagearray/rail-deck.stl",
+    "bytes": 109684
+  },
+  {
+    "name": "requirements.txt",
+    "label": "TriageArray · CAD dependencies",
+    "category": "CAD",
+    "concept": "triagearray",
+    "extension": "txt",
+    "url": "/cad/triagearray/requirements.txt",
+    "bytes": 44
+  },
+  {
+    "name": "exhibition-package.zip",
+    "label": "GlucoTrace exhibit · Scaled exhibit package",
+    "category": "Exhibit",
+    "concept": "display-glucotrace",
+    "extension": "zip",
+    "url": "/cad/display-glucotrace/exhibition-package.zip",
+    "bytes": 312900
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "GlucoTrace exhibit · Dimensioned engineering drawing",
+    "category": "Exhibit",
+    "concept": "display-glucotrace",
+    "extension": "svg",
+    "url": "/cad/display-glucotrace/engineering-drawing.svg",
+    "bytes": 6322
+  },
+  {
+    "name": "assembly.glb",
+    "label": "GlucoTrace exhibit · Placed GLB assembly",
+    "category": "Exhibit",
+    "concept": "display-glucotrace",
+    "extension": "glb",
+    "url": "/cad/display-glucotrace/assembly.glb",
+    "bytes": 359116
+  },
+  {
+    "name": "assembly.step",
+    "label": "GlucoTrace exhibit · Placed STEP assembly",
+    "category": "Exhibit",
+    "concept": "display-glucotrace",
+    "extension": "step",
+    "url": "/cad/display-glucotrace/assembly.step",
+    "bytes": 1081099
+  },
+  {
+    "name": "manifest.json",
+    "label": "GlucoTrace exhibit · Geometry and validation manifest",
+    "category": "Exhibit",
+    "concept": "display-glucotrace",
+    "extension": "json",
+    "url": "/cad/display-glucotrace/manifest.json",
+    "bytes": 12653
+  },
+  {
+    "name": "exhibition-package.zip",
+    "label": "NephroRatio exhibit · Scaled exhibit package",
+    "category": "Exhibit",
+    "concept": "display-nephroratio",
+    "extension": "zip",
+    "url": "/cad/display-nephroratio/exhibition-package.zip",
+    "bytes": 316926
+  },
+  {
+    "name": "engineering-drawing.svg",
+    "label": "NephroRatio exhibit · Dimensioned engineering drawing",
+    "category": "Exhibit",
+    "concept": "display-nephroratio",
+    "extension": "svg",
+    "url": "/cad/display-nephroratio/engineering-drawing.svg",
+    "bytes": 6325
+  },
+  {
+    "name": "assembly.glb",
+    "label": "NephroRatio exhibit · Placed GLB assembly",
+    "category": "Exhibit",
+    "concept": "display-nephroratio",
+    "extension": "glb",
+    "url": "/cad/display-nephroratio/assembly.glb",
+    "bytes": 347228
+  },
+  {
+    "name": "assembly.step",
+    "label": "NephroRatio exhibit · Placed STEP assembly",
+    "category": "Exhibit",
+    "concept": "display-nephroratio",
+    "extension": "step",
+    "url": "/cad/display-nephroratio/assembly.step",
+    "bytes": 1124635
+  },
+  {
+    "name": "manifest.json",
+    "label": "NephroRatio exhibit · Geometry and validation manifest",
+    "category": "Exhibit",
+    "concept": "display-nephroratio",
+    "extension": "json",
+    "url": "/cad/display-nephroratio/manifest.json",
+    "bytes": 12674
+  },
+  {
+    "name": "METHODS.md",
+    "label": "METHODS.md",
+    "category": "Machine learning",
+    "concept": null,
+    "extension": "md",
+    "url": "/ml/METHODS.md",
+    "bytes": 3180
+  },
+  {
+    "name": "README.md",
+    "label": "README.md",
+    "category": "Machine learning",
+    "concept": null,
+    "extension": "md",
+    "url": "/ml/README.md",
+    "bytes": 1032
+  },
+  {
+    "name": "SCHEMA.md",
+    "label": "SCHEMA.md",
+    "category": "Machine learning",
+    "concept": null,
+    "extension": "md",
+    "url": "/ml/SCHEMA.md",
+    "bytes": 3763
+  },
+  {
+    "name": "summary.json",
+    "label": "summary.json",
+    "category": "Machine learning",
+    "concept": null,
+    "extension": "json",
+    "url": "/ml/summary.json",
+    "bytes": 17916
+  },
+  {
+    "name": "config.json",
+    "label": "FerriScope · config.json",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "json",
+    "url": "/ml/results/ferriscope/config.json",
+    "bytes": 1165
+  },
+  {
+    "name": "ferriscope.csv",
+    "label": "FerriScope · ferriscope.csv",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "csv",
+    "url": "/ml/ferriscope.csv",
+    "bytes": 61609
+  },
+  {
+    "name": "ferriscope.zip",
+    "label": "FerriScope · ferriscope.zip",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "zip",
+    "url": "/ml/ferriscope.zip",
+    "bytes": 37376
+  },
+  {
+    "name": "metrics.json",
+    "label": "FerriScope · metrics.json",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "json",
+    "url": "/ml/results/ferriscope/metrics.json",
+    "bytes": 2668
+  },
+  {
+    "name": "model.json",
+    "label": "FerriScope · model.json",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "json",
+    "url": "/ml/results/ferriscope/model.json",
+    "bytes": 994
+  },
+  {
+    "name": "parity.svg",
+    "label": "FerriScope · parity.svg",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "svg",
+    "url": "/ml/results/ferriscope/parity.svg",
+    "bytes": 9043
+  },
+  {
+    "name": "shift.svg",
+    "label": "FerriScope · shift.svg",
+    "category": "Machine learning",
+    "concept": "ferriscope",
+    "extension": "svg",
+    "url": "/ml/results/ferriscope/shift.svg",
+    "bytes": 1426
+  },
+  {
+    "name": "config.json",
+    "label": "GlucoTrace · config.json",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "json",
+    "url": "/ml/results/glucotrace/config.json",
+    "bytes": 1210
+  },
+  {
+    "name": "glucotrace.csv",
+    "label": "GlucoTrace · glucotrace.csv",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "csv",
+    "url": "/ml/glucotrace.csv",
+    "bytes": 72600
+  },
+  {
+    "name": "glucotrace.zip",
+    "label": "GlucoTrace · glucotrace.zip",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "zip",
+    "url": "/ml/glucotrace.zip",
+    "bytes": 42337
+  },
+  {
+    "name": "metrics.json",
+    "label": "GlucoTrace · metrics.json",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "json",
+    "url": "/ml/results/glucotrace/metrics.json",
+    "bytes": 2621
+  },
+  {
+    "name": "model.json",
+    "label": "GlucoTrace · model.json",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "json",
+    "url": "/ml/results/glucotrace/model.json",
+    "bytes": 980
+  },
+  {
+    "name": "parity.svg",
+    "label": "GlucoTrace · parity.svg",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "svg",
+    "url": "/ml/results/glucotrace/parity.svg",
+    "bytes": 9045
+  },
+  {
+    "name": "shift.svg",
+    "label": "GlucoTrace · shift.svg",
+    "category": "Machine learning",
+    "concept": "glucotrace",
+    "extension": "svg",
+    "url": "/ml/results/glucotrace/shift.svg",
+    "bytes": 1426
+  },
+  {
+    "name": "config.json",
+    "label": "HistaGuard · config.json",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "json",
+    "url": "/ml/results/histaguard/config.json",
+    "bytes": 1163
+  },
+  {
+    "name": "histaguard.csv",
+    "label": "HistaGuard · histaguard.csv",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "csv",
+    "url": "/ml/histaguard.csv",
+    "bytes": 51637
+  },
+  {
+    "name": "histaguard.zip",
+    "label": "HistaGuard · histaguard.zip",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "zip",
+    "url": "/ml/histaguard.zip",
+    "bytes": 31636
+  },
+  {
+    "name": "metrics.json",
+    "label": "HistaGuard · metrics.json",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "json",
+    "url": "/ml/results/histaguard/metrics.json",
+    "bytes": 3302
+  },
+  {
+    "name": "model.json",
+    "label": "HistaGuard · model.json",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "json",
+    "url": "/ml/results/histaguard/model.json",
+    "bytes": 949
+  },
+  {
+    "name": "parity.svg",
+    "label": "HistaGuard · parity.svg",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "svg",
+    "url": "/ml/results/histaguard/parity.svg",
+    "bytes": 8994
+  },
+  {
+    "name": "shift.svg",
+    "label": "HistaGuard · shift.svg",
+    "category": "Machine learning",
+    "concept": "histaguard",
+    "extension": "svg",
+    "url": "/ml/results/histaguard/shift.svg",
+    "bytes": 1420
+  },
+  {
+    "name": "config.json",
+    "label": "LactaPatch · config.json",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "json",
+    "url": "/ml/results/lactapatch/config.json",
+    "bytes": 1152
+  },
+  {
+    "name": "lactapatch.csv",
+    "label": "LactaPatch · lactapatch.csv",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "csv",
+    "url": "/ml/lactapatch.csv",
+    "bytes": 52372
+  },
+  {
+    "name": "lactapatch.zip",
+    "label": "LactaPatch · lactapatch.zip",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "zip",
+    "url": "/ml/lactapatch.zip",
+    "bytes": 32720
+  },
+  {
+    "name": "metrics.json",
+    "label": "LactaPatch · metrics.json",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "json",
+    "url": "/ml/results/lactapatch/metrics.json",
+    "bytes": 2561
+  },
+  {
+    "name": "model.json",
+    "label": "LactaPatch · model.json",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "json",
+    "url": "/ml/results/lactapatch/model.json",
+    "bytes": 943
+  },
+  {
+    "name": "parity.svg",
+    "label": "LactaPatch · parity.svg",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "svg",
+    "url": "/ml/results/lactapatch/parity.svg",
+    "bytes": 6247
+  },
+  {
+    "name": "shift.svg",
+    "label": "LactaPatch · shift.svg",
+    "category": "Machine learning",
+    "concept": "lactapatch",
+    "extension": "svg",
+    "url": "/ml/results/lactapatch/shift.svg",
+    "bytes": 1426
+  },
+  {
+    "name": "config.json",
+    "label": "NephroRatio · config.json",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "json",
+    "url": "/ml/results/nephroratio/config.json",
+    "bytes": 1215
+  },
+  {
+    "name": "metrics.json",
+    "label": "NephroRatio · metrics.json",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "json",
+    "url": "/ml/results/nephroratio/metrics.json",
+    "bytes": 2732
+  },
+  {
+    "name": "model.json",
+    "label": "NephroRatio · model.json",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "json",
+    "url": "/ml/results/nephroratio/model.json",
+    "bytes": 1027
+  },
+  {
+    "name": "nephroratio.csv",
+    "label": "NephroRatio · nephroratio.csv",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "csv",
+    "url": "/ml/nephroratio.csv",
+    "bytes": 63314
+  },
+  {
+    "name": "nephroratio.zip",
+    "label": "NephroRatio · nephroratio.zip",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "zip",
+    "url": "/ml/nephroratio.zip",
+    "bytes": 37259
+  },
+  {
+    "name": "parity.svg",
+    "label": "NephroRatio · parity.svg",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "svg",
+    "url": "/ml/results/nephroratio/parity.svg",
+    "bytes": 9050
+  },
+  {
+    "name": "shift.svg",
+    "label": "NephroRatio · shift.svg",
+    "category": "Machine learning",
+    "concept": "nephroratio",
+    "extension": "svg",
+    "url": "/ml/results/nephroratio/shift.svg",
+    "bytes": 1428
+  },
+  {
+    "name": "config.json",
+    "label": "TearPrism · config.json",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "json",
+    "url": "/ml/results/tearprism/config.json",
+    "bytes": 1130
+  },
+  {
+    "name": "metrics.json",
+    "label": "TearPrism · metrics.json",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "json",
+    "url": "/ml/results/tearprism/metrics.json",
+    "bytes": 2624
+  },
+  {
+    "name": "model.json",
+    "label": "TearPrism · model.json",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "json",
+    "url": "/ml/results/tearprism/model.json",
+    "bytes": 960
+  },
+  {
+    "name": "parity.svg",
+    "label": "TearPrism · parity.svg",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "svg",
+    "url": "/ml/results/tearprism/parity.svg",
+    "bytes": 9053
+  },
+  {
+    "name": "shift.svg",
+    "label": "TearPrism · shift.svg",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "svg",
+    "url": "/ml/results/tearprism/shift.svg",
+    "bytes": 1424
+  },
+  {
+    "name": "tearprism.csv",
+    "label": "TearPrism · tearprism.csv",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "csv",
+    "url": "/ml/tearprism.csv",
+    "bytes": 62059
+  },
+  {
+    "name": "tearprism.zip",
+    "label": "TearPrism · tearprism.zip",
+    "category": "Machine learning",
+    "concept": "tearprism",
+    "extension": "zip",
+    "url": "/ml/tearprism.zip",
+    "bytes": 36916
+  },
+  {
+    "name": "config.json",
+    "label": "TriageArray · config.json",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "json",
+    "url": "/ml/results/triagearray/config.json",
+    "bytes": 1320
+  },
+  {
+    "name": "metrics.json",
+    "label": "TriageArray · metrics.json",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "json",
+    "url": "/ml/results/triagearray/metrics.json",
+    "bytes": 5208
+  },
+  {
+    "name": "model.json",
+    "label": "TriageArray · model.json",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "json",
+    "url": "/ml/results/triagearray/model.json",
+    "bytes": 1385
+  },
+  {
+    "name": "parity.svg",
+    "label": "TriageArray · parity.svg",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "svg",
+    "url": "/ml/results/triagearray/parity.svg",
+    "bytes": 9044
+  },
+  {
+    "name": "shift.svg",
+    "label": "TriageArray · shift.svg",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "svg",
+    "url": "/ml/results/triagearray/shift.svg",
+    "bytes": 1439
+  },
+  {
+    "name": "triagearray.csv",
+    "label": "TriageArray · triagearray.csv",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "csv",
+    "url": "/ml/triagearray.csv",
+    "bytes": 85202
+  },
+  {
+    "name": "triagearray.zip",
+    "label": "TriageArray · triagearray.zip",
+    "category": "Machine learning",
+    "concept": "triagearray",
+    "extension": "zip",
+    "url": "/ml/triagearray.zip",
+    "bytes": 48446
+  },
+  {
+    "name": "config.py",
+    "label": "config.py",
+    "category": "Firmware",
+    "concept": null,
+    "extension": "py",
+    "url": "/firmware/config.py",
+    "bytes": 701
+  },
+  {
+    "name": "generate_examples.py",
+    "label": "generate_examples.py",
+    "category": "Firmware",
+    "concept": null,
+    "extension": "py",
+    "url": "/firmware/generate_examples.py",
+    "bytes": 1750
+  },
+  {
+    "name": "main.py",
+    "label": "main.py",
+    "category": "Firmware",
+    "concept": null,
+    "extension": "py",
+    "url": "/firmware/main.py",
+    "bytes": 3496
+  },
+  {
+    "name": "pico-optical-starter.zip",
+    "label": "Pico optical firmware starter",
+    "category": "Firmware",
+    "concept": null,
+    "extension": "zip",
+    "url": "/firmware/pico-optical-starter.zip",
+    "bytes": 26194
+  },
+  {
+    "name": "README.md",
+    "label": "README.md",
+    "category": "Firmware",
+    "concept": null,
+    "extension": "md",
+    "url": "/firmware/README.md",
+    "bytes": 3093
+  },
+  {
+    "name": "ferriscope_demo.csv",
+    "label": "FerriScope · ferriscope_demo.csv",
+    "category": "Firmware",
+    "concept": "ferriscope",
+    "extension": "csv",
+    "url": "/firmware/examples/ferriscope_demo.csv",
+    "bytes": 6890
+  },
+  {
+    "name": "ferriscope_demo.jsonl",
+    "label": "FerriScope · ferriscope_demo.jsonl",
+    "category": "Firmware",
+    "concept": "ferriscope",
+    "extension": "jsonl",
+    "url": "/firmware/examples/ferriscope_demo.jsonl",
+    "bytes": 16564
+  },
+  {
+    "name": "glucotrace_demo.csv",
+    "label": "GlucoTrace · glucotrace_demo.csv",
+    "category": "Firmware",
+    "concept": "glucotrace",
+    "extension": "csv",
+    "url": "/firmware/examples/glucotrace_demo.csv",
+    "bytes": 6908
+  },
+  {
+    "name": "glucotrace_demo.jsonl",
+    "label": "GlucoTrace · glucotrace_demo.jsonl",
+    "category": "Firmware",
+    "concept": "glucotrace",
+    "extension": "jsonl",
+    "url": "/firmware/examples/glucotrace_demo.jsonl",
+    "bytes": 16582
+  },
+  {
+    "name": "histaguard_demo.csv",
+    "label": "HistaGuard · histaguard_demo.csv",
+    "category": "Firmware",
+    "concept": "histaguard",
+    "extension": "csv",
+    "url": "/firmware/examples/histaguard_demo.csv",
+    "bytes": 6962
+  },
+  {
+    "name": "histaguard_demo.jsonl",
+    "label": "HistaGuard · histaguard_demo.jsonl",
+    "category": "Firmware",
+    "concept": "histaguard",
+    "extension": "jsonl",
+    "url": "/firmware/examples/histaguard_demo.jsonl",
+    "bytes": 16636
+  },
+  {
+    "name": "lactapatch_demo.csv",
+    "label": "LactaPatch · lactapatch_demo.csv",
+    "category": "Firmware",
+    "concept": "lactapatch",
+    "extension": "csv",
+    "url": "/firmware/examples/lactapatch_demo.csv",
+    "bytes": 6962
+  },
+  {
+    "name": "lactapatch_demo.jsonl",
+    "label": "LactaPatch · lactapatch_demo.jsonl",
+    "category": "Firmware",
+    "concept": "lactapatch",
+    "extension": "jsonl",
+    "url": "/firmware/examples/lactapatch_demo.jsonl",
+    "bytes": 16636
+  },
+  {
+    "name": "nephroratio_demo.csv",
+    "label": "NephroRatio · nephroratio_demo.csv",
+    "category": "Firmware",
+    "concept": "nephroratio",
+    "extension": "csv",
+    "url": "/firmware/examples/nephroratio_demo.csv",
+    "bytes": 7106
+  },
+  {
+    "name": "nephroratio_demo.jsonl",
+    "label": "NephroRatio · nephroratio_demo.jsonl",
+    "category": "Firmware",
+    "concept": "nephroratio",
+    "extension": "jsonl",
+    "url": "/firmware/examples/nephroratio_demo.jsonl",
+    "bytes": 16780
+  },
+  {
+    "name": "tearprism_demo.csv",
+    "label": "TearPrism · tearprism_demo.csv",
+    "category": "Firmware",
+    "concept": "tearprism",
+    "extension": "csv",
+    "url": "/firmware/examples/tearprism_demo.csv",
+    "bytes": 6765
+  },
+  {
+    "name": "tearprism_demo.jsonl",
+    "label": "TearPrism · tearprism_demo.jsonl",
+    "category": "Firmware",
+    "concept": "tearprism",
+    "extension": "jsonl",
+    "url": "/firmware/examples/tearprism_demo.jsonl",
+    "bytes": 16439
+  },
+  {
+    "name": "triagearray_demo.csv",
+    "label": "TriageArray · triagearray_demo.csv",
+    "category": "Firmware",
+    "concept": "triagearray",
+    "extension": "csv",
+    "url": "/firmware/examples/triagearray_demo.csv",
+    "bytes": 6925
+  },
+  {
+    "name": "triagearray_demo.jsonl",
+    "label": "TriageArray · triagearray_demo.jsonl",
+    "category": "Firmware",
+    "concept": "triagearray",
+    "extension": "jsonl",
+    "url": "/firmware/examples/triagearray_demo.jsonl",
+    "bytes": 16599
+  },
+  {
+    "name": "AI-LOG.md",
+    "label": "AI-LOG.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/AI-LOG.md",
+    "bytes": 7699
+  },
+  {
+    "name": "BioGenesis-Labs-source.zip",
+    "label": "BioGenesis-Labs-source.zip",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "zip",
+    "url": "/docs/BioGenesis-Labs-source.zip",
+    "bytes": 12237706
+  },
+  {
+    "name": "BOLDER-IDEAS.md",
+    "label": "BOLDER-IDEAS.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/BOLDER-IDEAS.md",
+    "bytes": 4099
+  },
+  {
+    "name": "COMPETITION.md",
+    "label": "COMPETITION.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/COMPETITION.md",
+    "bytes": 7183
+  },
+  {
+    "name": "CRITICAL-REVIEW.md",
+    "label": "CRITICAL-REVIEW.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/CRITICAL-REVIEW.md",
+    "bytes": 5862
+  },
+  {
+    "name": "EXPERIMENTS.md",
+    "label": "EXPERIMENTS.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/EXPERIMENTS.md",
+    "bytes": 4099
+  },
+  {
+    "name": "HARDWARE.md",
+    "label": "HARDWARE.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/HARDWARE.md",
+    "bytes": 2790
+  },
+  {
+    "name": "HEALTHCARE-IMPACT.md",
+    "label": "HEALTHCARE-IMPACT.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/HEALTHCARE-IMPACT.md",
+    "bytes": 3774
+  },
+  {
+    "name": "IDEA-SCREEN.md",
+    "label": "IDEA-SCREEN.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/IDEA-SCREEN.md",
+    "bytes": 8094
+  },
+  {
+    "name": "JUDGING-PORTFOLIO.md",
+    "label": "JUDGING-PORTFOLIO.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/JUDGING-PORTFOLIO.md",
+    "bytes": 7494
+  },
+  {
+    "name": "LOCAL-SETUP.md",
+    "label": "LOCAL-SETUP.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/LOCAL-SETUP.md",
+    "bytes": 4070
+  },
+  {
+    "name": "SipSense-Engineering-Drawings.pdf",
+    "label": "SipSense-Engineering-Drawings.pdf",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "pdf",
+    "url": "/docs/SipSense-Engineering-Drawings.pdf",
+    "bytes": 119046
+  },
+  {
+    "name": "SipSense-TSA-Portfolio.pdf",
+    "label": "SipSense-TSA-Portfolio.pdf",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "pdf",
+    "url": "/docs/SipSense-TSA-Portfolio.pdf",
+    "bytes": 34514
+  },
+  {
+    "name": "SIPSENSE-TSA.md",
+    "label": "SIPSENSE-TSA.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/SIPSENSE-TSA.md",
+    "bytes": 4146
+  },
+  {
+    "name": "WINNING-ANALYSIS.md",
+    "label": "WINNING-ANALYSIS.md",
+    "category": "Documentation",
+    "concept": null,
+    "extension": "md",
+    "url": "/docs/WINNING-ANALYSIS.md",
+    "bytes": 1709
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "id": "nephroratio",
+  "task": "regression",
+  "seed": 303,
+  "groups": {
+    "train": [
+      0,
+      1,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "val": [
+      7,
+      8
+    ],
+    "test": [
+      2,
+      3,
+      6
+    ]
+  },
+  "baselines": [
+    "dummy",
+    "physics",
+    "linear"
+  ],
+  "physics_spec": {
+    "kind": "linear_1d",
+    "signal": "ln((albumin_spot - albumin_bg) / (creatinine_spot - creatinine_bg))",
+    "formula": "s = ln((alb-alb_bg)/(cre-cre_bg)); y = a*s + b",
+    "desc": "Log-ratio of background-corrected pair spots; the classic ratiometric normalisation for paired-spot readouts."
+  },
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim.",
+  "metrics": {
+    "dummy_test": {
+      "n": 120,
+      "mae": 0.603714332413309,
+      "rmse": 0.7329798522644941,
+      "r2": -0.011096162518968944
+    },
+    "physics_test": {
+      "n": 120,
+      "mae": 0.5258228026704136,
+      "rmse": 0.627968682901416,
+      "r2": 0.257862530003649
+    },
+    "physics_val": {
+      "n": 80,
+      "mae": 0.6024445851432203,
+      "rmse": 0.6849606036474859,
+      "r2": 0.2717897164716656
+    },
+    "physics_shift": {
+      "n": 120,
+      "mae": 0.5446458825488795,
+      "rmse": 0.6633301290498725,
+      "r2": 0.33379159516834944
+    },
+    "linear_test": {
+      "n": 120,
+      "mae": 0.1557178321610754,
+      "rmse": 0.1860109528236899,
+      "r2": 0.9348843436430757
+    },
+    "linear_val": {
+      "n": 80,
+      "mae": 0.13850422545040073,
+      "rmse": 0.17372224404807363,
+      "r2": 0.9531578864479209
+    },
+    "linear_shift": {
+      "n": 120,
+      "mae": 0.11758854829046513,
+      "rmse": 0.15139163758919094,
+      "r2": 0.96529800576624
+    }
+  },
+  "model": {
+    "weights": [
+      0.1224092971806264,
+      1.8750811566967565,
+      -1.8538547430368109,
+      -0.29506212261028936,
+      0.32377874492688496
+    ],
+    "dummy": 0.08759624728366543,
+    "feature_names": [
+      "albumin_spot",
+      "creatinine_spot",
+      "albumin_bg",
+      "creatinine_bg"
+    ],
+    "physics": {
+      "kind": "linear_1d",
+      "signal": "ln((albumin_spot - albumin_bg) / (creatinine_spot - creatinine_bg))",
+      "formula": "s = ln((alb-alb_bg)/(cre-cre_bg)); y = a*s + b",
+      "desc": "Log-ratio of background-corrected pair spots; the classic ratiometric normalisation for paired-spot readouts.",
+      "params": {
+        "a": 0.10043733867892372,
+        "b": 0.08561793388878966
+      }
+    }
+  },
+  "counts": {
+    "n_train": 280,
+    "n_val": 80,
+    "n_test": 120,
+    "n_shift": 120
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190mm" height="175.0mm" viewBox="0 0 190 175.0">
+<rect width="190" height="175.0" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#142b31">
+<text x="5" y="7" font-size="4.6" font-weight="bold">LactaPatch dry optical reference strips</text>
+<text x="5" y="13" font-size="2.7">Print at actual size (100%). These cards demonstrate reflectance. Dye values are nominal design levels.</text>
+<text x="5" y="20" font-size="2.6">1  kinetics</text><text x="50" y="20" font-size="2.6">2  white</text>
+<text x="5" y="27.7" font-size="2.7">A • reference</text><rect x="15" y="29.0" width="41" height="17.8" rx="2" fill="white" stroke="#a9b9b9" stroke-width=".25"/><rect x="30" y="30.5" width="10" height="14.8" rx="0.7" fill="#c2bbb6"/><text x="5" y="51.5" font-size="2.7">B • intermediate</text><rect x="15" y="52.8" width="41" height="17.8" rx="2" fill="white" stroke="#a9b9b9" stroke-width=".25"/><rect x="30" y="54.3" width="10" height="14.8" rx="0.7" fill="#94887f"/><text x="5" y="75.3" font-size="2.7">C • strong</text><rect x="15" y="76.6" width="41" height="17.8" rx="2" fill="white" stroke="#a9b9b9" stroke-width=".25"/><rect x="30" y="78.1" width="10" height="14.8" rx="0.7" fill="#6c5a4d"/><text x="5" y="99.10000000000001" font-size="2.7">D • discordant or shifted</text><rect x="15" y="100.4" width="41" height="17.8" rx="2" fill="white" stroke="#a9b9b9" stroke-width=".25"/><rect x="30" y="101.9" width="10" height="14.8" rx="0.7" fill="#91847b"/><text x="5" y="122.9" font-size="2.7">E • white and blank</text><rect x="15" y="124.2" width="41" height="17.8" rx="2" fill="white" stroke="#a9b9b9" stroke-width=".25"/>
+<text x="5" y="163.0" font-size="2.7">Align the strip with the handle side to the right. Read from right to left as the carrier is withdrawn.</text>
+<line x1="5" y1="169.0" x2="55" y2="169.0" stroke="#142b31" stroke-width=".35"/>
+<text x="58" y="170.0" font-size="2.6">50 mm check mark</text>
+</g></svg>

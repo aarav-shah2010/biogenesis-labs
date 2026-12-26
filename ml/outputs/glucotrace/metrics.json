@@ -1,0 +1,115 @@
+{
+  "id": "glucotrace",
+  "task": "regression",
+  "seed": 101,
+  "groups": {
+    "train": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "val": [
+      5,
+      11
+    ],
+    "test": [
+      2,
+      9,
+      10
+    ]
+  },
+  "baselines": [
+    "dummy",
+    "physics",
+    "linear"
+  ],
+  "physics_spec": {
+    "kind": "linear_1d",
+    "signal": "abs_630nm",
+    "formula": "y = a*abs_630nm + b",
+    "desc": "Single-wavelength Beer-Lambert style calibration on the 630 nm channel; slope a is sensitivity, intercept b is the blank."
+  },
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim.",
+  "metrics": {
+    "dummy_test": {
+      "n": 120,
+      "mae": 1.026849947273314,
+      "rmse": 1.2378691988456108,
+      "r2": -0.01040612678558861
+    },
+    "physics_test": {
+      "n": 120,
+      "mae": 0.7156243756177817,
+      "rmse": 0.8397384447835321,
+      "r2": 0.5350197246770878
+    },
+    "physics_val": {
+      "n": 80,
+      "mae": 0.7355312010062487,
+      "rmse": 0.8486067166988732,
+      "r2": 0.5052155774080254
+    },
+    "physics_shift": {
+      "n": 120,
+      "mae": 0.7284424523371988,
+      "rmse": 0.8769400224368562,
+      "r2": 0.32616390807300755
+    },
+    "linear_test": {
+      "n": 120,
+      "mae": 0.17010074916243625,
+      "rmse": 0.2011193185527789,
+      "r2": 0.9733280950326229
+    },
+    "linear_val": {
+      "n": 80,
+      "mae": 0.17167269401445878,
+      "rmse": 0.21514823148636578,
+      "r2": 0.9681962266698073
+    },
+    "linear_shift": {
+      "n": 120,
+      "mae": 0.11510995716961135,
+      "rmse": 0.1418974236859617,
+      "r2": 0.9823573626423951
+    }
+  },
+  "model": {
+    "weights": [
+      0.8315979764789252,
+      2.3508079923542806,
+      -0.8201548342170271,
+      1.4834200009634393,
+      0.016442734012033677,
+      0.4408923611924129
+    ],
+    "dummy": 4.447279547339044,
+    "feature_names": [
+      "abs_630nm",
+      "abs_540nm",
+      "kinetic_slope",
+      "temperature_c",
+      "lot_gain"
+    ],
+    "physics": {
+      "kind": "linear_1d",
+      "signal": "abs_630nm",
+      "formula": "y = a*abs_630nm + b",
+      "desc": "Single-wavelength Beer-Lambert style calibration on the 630 nm channel; slope a is sensitivity, intercept b is the blank.",
+      "params": {
+        "a": 2.3763063009172236,
+        "b": 2.9869805769255198
+      }
+    }
+  },
+  "counts": {
+    "n_train": 280,
+    "n_val": 80,
+    "n_test": 120,
+    "n_shift": 120
+  }
+}

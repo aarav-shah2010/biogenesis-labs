@@ -1,0 +1,510 @@
+{
+  "name": "GlucoTrace exhibition",
+  "description": "Full-scale physical display and portfolio planning model",
+  "revision": "BioGenesis CAD rev A",
+  "units": "mm",
+  "glbUnits": "m",
+  "dimensionsMm": [
+    704.0,
+    347.0,
+    1120.0
+  ],
+  "parts": [
+    {
+      "id": "floor",
+      "name": "Table footprint",
+      "hue": "#324248",
+      "dimensionsMm": [
+        704.0,
+        347.0,
+        18.0
+      ],
+      "layer": "Structure",
+      "material": "Board",
+      "function": "Defines the 704 \u00d7 347 mm footprint.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "back",
+      "name": "Backplane",
+      "hue": "#40676b",
+      "dimensionsMm": [
+        704.0,
+        16.0,
+        1102.0
+      ],
+      "layer": "Structure",
+      "material": "Foam board",
+      "function": "Carries the evidence and recognition panels beneath the height guard.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        0,
+        -0.4
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "recognition",
+      "name": "Biological recognition panel",
+      "hue": "#d9e7df",
+      "dimensionsMm": [
+        312.0,
+        3.0,
+        430.0
+      ],
+      "layer": "Structure",
+      "material": "Printed board",
+      "function": "Biomarker through interpretation with separate mechanism and device claims.",
+      "costUsd": 0,
+      "explode": [
+        -0.45,
+        0.2,
+        0.2
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "calibration",
+      "name": "Calibration and limitations panel",
+      "hue": "#54dabb",
+      "dimensionsMm": [
+        329.0,
+        3.0,
+        430.0
+      ],
+      "layer": "Structure",
+      "material": "Printed board",
+      "function": "Displays blank and repeat measurements, acceptance gates and limits.",
+      "costUsd": 0,
+      "explode": [
+        0.45,
+        0.2,
+        0.2
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "impacts",
+      "name": "Access, waste and budget panel",
+      "hue": "#9ebfc0",
+      "dimensionsMm": [
+        660.0,
+        3.0,
+        282.0
+      ],
+      "layer": "Structure",
+      "material": "Printed board",
+      "function": "Addresses environmental, economic, social and ethical effects.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        0.32,
+        0.3
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "plinth",
+      "name": "Prototype and cutaway plinth",
+      "hue": "#637879",
+      "dimensionsMm": [
+        320.013,
+        186.013,
+        77.013
+      ],
+      "layer": "Structure",
+      "material": "Board",
+      "function": "Positions the reader in reach and anchors the cutaway next to it.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "guide",
+      "name": "Self-guided demo placard",
+      "hue": "#54dabb",
+      "dimensionsMm": [
+        210.0,
+        43.0,
+        30.0
+      ],
+      "layer": "Structure",
+      "material": "Printed board",
+      "function": "Explains how to start the reference-card read and interpret the uncertainty and scope.",
+      "costUsd": 0,
+      "explode": [
+        -0.32,
+        0,
+        0.38
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "portfolio",
+      "name": "Documentation portfolio envelope",
+      "hue": "#cfdfd5",
+      "dimensionsMm": [
+        243.007,
+        290.007,
+        28.007
+      ],
+      "layer": "Structure",
+      "material": "Portfolio",
+      "function": "Shows the portfolio inside the total allowed footprint.",
+      "costUsd": 0,
+      "explode": [
+        0.3,
+        0,
+        0.3
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "cutaway",
+      "name": "Sectioned model envelope",
+      "hue": "#779f9f",
+      "dimensionsMm": [
+        118.008,
+        75.008,
+        48.008
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "Shows the placement of the open cutaway illustrating the sensor bridge.",
+      "costUsd": 0,
+      "explode": [
+        0.35,
+        0.25,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-base",
+      "name": "Lower enclosure",
+      "hue": "#273841",
+      "dimensionsMm": [
+        106.009,
+        64.009,
+        15.009
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "Supports the controller and defines the USB port and four captive nut pockets.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-rail-deck",
+      "name": "Optical guide deck",
+      "hue": "#526972",
+      "dimensionsMm": [
+        105.609,
+        63.609,
+        5.185
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "Registration rails hold the dry card under the detector. The rear opening passes the small wire harness.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        0.62,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-hood",
+      "name": "Light exclusion hood",
+      "hue": "#c3e9df",
+      "dimensionsMm": [
+        106.009,
+        64.009,
+        21.309
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "Reduces ambient light and maintains the relationship between the optical carrier and the indexed card.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        1.45,
+        0
+      ],
+      "printable": false,
+      "orientation": "Roof on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-badge",
+      "name": "Instrument badge",
+      "hue": "#54dabb",
+      "dimensionsMm": [
+        28.502,
+        19.502,
+        0.852
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "Press-fits into the shallow recess with removable double-sided tape.",
+      "costUsd": 0,
+      "explode": [
+        -0.65,
+        1.5,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-carrier",
+      "name": "Indexed card carrier",
+      "hue": "#54dabb",
+      "dimensionsMm": [
+        77.003,
+        33.003,
+        4.303
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "The handle and index nicks let the operator present each dry reference zone to one detector.",
+      "costUsd": 0,
+      "explode": [
+        1.1,
+        0.5,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-bridge",
+      "name": "Optics cradle",
+      "hue": "#425960",
+      "dimensionsMm": [
+        28.003,
+        28.003,
+        9.855
+      ],
+      "layer": "Physical prototype",
+      "material": "PLA",
+      "function": "Seats the #1334 board downward behind the round aperture. Secure to the hood underside using thin, insulated removable tape.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-reference-card",
+      "name": "Dry optical reference",
+      "hue": "#eadcbc",
+      "dimensionsMm": [
+        49.002,
+        17.802,
+        0.352
+      ],
+      "layer": "Physical prototype",
+      "material": "Card stock",
+      "function": "Replaceable printed reference target. Optical density on the paper is the measured surrogate.",
+      "costUsd": 0.35,
+      "explode": [
+        1.4,
+        0.88,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-pico",
+      "name": "Raspberry Pi Pico",
+      "hue": "#2b986c",
+      "dimensionsMm": [
+        51.0,
+        21.0,
+        1.0
+      ],
+      "layer": "Physical prototype",
+      "material": "FR-4",
+      "function": "Reads RGBC over I\u00b2C and emits local measurement records over USB.",
+      "costUsd": 4,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-controller-ic",
+      "name": "RP2040 package",
+      "hue": "#252c39",
+      "dimensionsMm": [
+        9.001,
+        9.001,
+        1.001
+      ],
+      "layer": "Physical prototype",
+      "material": "Packaged IC",
+      "function": "Microcontroller package shown for placement context.",
+      "costUsd": 0,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-usb-port",
+      "name": "Micro USB receptacle",
+      "hue": "#aab9bd",
+      "dimensionsMm": [
+        6.721,
+        8.401,
+        2.601
+      ],
+      "layer": "Physical prototype",
+      "material": "Steel and polymer",
+      "function": "Low-voltage power and serial transport. The actual cable bend radius requires a fit check.",
+      "costUsd": 0,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-tcs34725",
+      "name": "Adafruit #1334 color sensor",
+      "hue": "#3b8299",
+      "dimensionsMm": [
+        20.441,
+        20.281,
+        1.551
+      ],
+      "layer": "Physical prototype",
+      "material": "FR-4",
+      "function": "White LED and RGBC channels acquire the optical response at each index.",
+      "costUsd": 7.95,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "instrument-photodiode-package",
+      "name": "Optical detector package",
+      "hue": "#d9a36d",
+      "dimensionsMm": [
+        5.5,
+        4.6,
+        0.84
+      ],
+      "layer": "Physical prototype",
+      "material": "Packaged IC",
+      "function": "RGB and broadband clear channels capture reflected light from the same spot.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    }
+  ],
+  "stationOrder": [
+    "signal",
+    "white"
+  ],
+  "pairwisePositiveVolumeCollisions": [],
+  "pairwisePairsChecked": 210,
+  "status": "Digitally checked \u00b7 physically untested",
+  "printBedMm": [
+    180,
+    180,
+    180
+  ],
+  "limits": "Under-0.02 mm\u00b3 overlaps are treated as numerical contact. B-rep validity and self-interference, STL manifold/orientation, print scale and modeled-part overlap are checked. An independent tessellated triangle self-intersection audit and cable installation paths need follow-up. Printer and material tolerances need a fit print."
+}

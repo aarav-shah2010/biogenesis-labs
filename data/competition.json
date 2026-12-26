@@ -1,0 +1,1777 @@
+{
+  "rules": [
+    {
+      "title": "Official topic · Biosensors for Disease Detection",
+      "text": "Present the science behind a biosensor and demonstrate one use in detecting or monitoring disease. The most direct entry is a single disease-linked project with a demonstrable readout and a clear explanation of what its dry references establish.",
+      "url": "https://tsaweb.org/competitions/themes-and-problems"
+    },
+    {
+      "title": "Preliminary and semifinal rating form · 200 points",
+      "text": "Tier 1 display (80 points) selects 24 teams. Tier 2 portfolio (60 points) contributes to selecting 12 semifinalists. Semifinal presentation and interview (60 points) use up to two representatives and a student-provided laptop: 1 minute setup, 7 presentation, 2 questions. One team per chapter at nationals. Prototype optional.",
+      "url": "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf"
+    },
+    {
+      "title": "Display envelope and power",
+      "text": "Design within 15 in deep × 30 in wide × 48 in tall including the portfolio. The display layouts here are 704 × 347 × 1120 mm. Use an interactive printed and no-power fallback. Review the approved display power text and current chapter instructions before choosing a powered venue setup.",
+      "url": "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf"
+    },
+    {
+      "title": "Resources and AI Reflection",
+      "text": "The 2027–28 Biotechnology Design event permits GenAI under General Rules. Include the Resources and AI Reflection form and follow the event's formatting, disclosure and Honor Statement requirements. Keep source and prompt logs and document edits, validation and student engineering ownership.",
+      "url": "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf"
+    },
+    {
+      "title": "National updates",
+      "text": "Read the current guide along with national clarifications. No event-specific update was located in the public updates page when checked on November 28, 2026.",
+      "url": "https://tsaweb.org/competitions/competition-updates"
+    },
+    {
+      "title": "Pennsylvania state conference",
+      "text": "PA-TSA says it follows national event rules and may publish conference-specific exceptions. Use the 2027 state Event Matrix and Read Read Read rules when released or updated. Confirm submission logistics, entry caps and dress code with the chapter advisor.",
+      "url": "https://patsa.org/conferences_and_events/state_conference/"
+    },
+    {
+      "title": "Pennsylvania Regions 1 and 6",
+      "text": "The 2027 regional index lists the combined January 30, 2027 conference at Blackhawk High School. South Fayette is associated with Region 6. The public detailed region page still contained 2026 information during review, so confirm 2027 Biotechnology Design handling with the advisor.",
+      "url": "https://patsa.org/conferences_and_events/regional_conferences/"
+    }
+  ],
+  "display": [
+    {
+      "title": "glucotrace",
+      "text": "Teacher-supervised live capture of a numbered dry ladder with repeatable white/dark normalization. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "ferriscope",
+      "text": "Read test and control stripe reflectance in sequence and flag a missed control in a dry-card example. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "nephroratio",
+      "text": "Two dry spots read sequentially, with an explicit invalid-denominator example. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "lactapatch",
+      "text": "Fixture-mounted wearable form reads a dry step sequence on the bench. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "triagearray",
+      "text": "Four indexed positions with separate dry optical channels and documented blank failure. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "histaguard",
+      "text": "Replay and collect normalized signals from numbered dry timepoint cards. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    },
+    {
+      "title": "tearprism",
+      "text": "Read three indexed locations and a white control with a repeatable dry edge-artifact demo. Place the dry reference card and provenance labels beside the closed device. Provide a printed explanation and clearly labeled replay."
+    }
+  ],
+  "concepts": {
+    "glucotrace": {
+      "judge": [
+        {
+          "question": "What transduction principle does the glucotrace mock demonstrate?",
+          "guide": "Describe the real enzyme-color cascade in one sentence (glucose oxidase plus peroxidase driving a chromogen), then state that the table mock substitutes a printed dry ladder card for the color endpoint. Point to the portfolio literature page.",
+          "evidence": [
+            "portfolio",
+            "literature"
+          ]
+        },
+        {
+          "question": "Why is there no real glucose chemistry on the exhibit table?",
+          "guide": "Cite the dry-only policy and venue safety: printed dry references only at the table, with no liquids in any step. Reference EXPERIMENTS.md E1 and the safety card.",
+          "evidence": [
+            "safety",
+            "demo"
+          ]
+        },
+        {
+          "question": "How was the dry calibration ladder fabricated?",
+          "guide": "Printed six-step ladder plus an unprinted blank card at fixed settings, batch-labeled, sealed in laminate. A second print batch is the repeat.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What is your blank and how do you estimate limit of blank?",
+          "guide": "Unprinted blank card read every session; limit of blank as blank mean plus 3 standard deviations across repeats. Show the numbers table.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How repeatable is the readout across days?",
+          "guide": "Report the day-1 versus day-2 ladder agreement and the largest deviating step with its suspected cause. Keep failed runs in the log.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How do you control lighting for the phone readout?",
+          "guide": "Light-controlled chamber on the shared base; the Pico sensor reads sealed cards at fixed integration time. Gray check card in frame for documentation photos; sensor settings fixed for all judged data.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "What interferes with a colorimetric readout?",
+          "guide": "Name three: ambient light leaks, auto-exposure shifts, dye batch differences. For each, state the control used in E1.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "Why does the platform need a dark chamber at all?",
+          "guide": "Explain that the signal is small brightness differences, so uncontrolled room light swamps steps. Offer to lift the lid and show one reading with and without the chamber.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "How do you know the sensor itself is consistent?",
+          "guide": "Fixed integration time and LED level, with reposition-between-reads on the same sealed card. Report the reposition spread.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What does a real enzyme step add that your dye mock omits?",
+          "guide": "Specificity to glucose, temperature and pH dependence, reaction kinetics. State clearly that the mock demonstrates the optical readout only, and name the omitted biology.",
+          "evidence": [
+            "literature",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What happens if the print batch changes mid-season?",
+          "guide": "Reprint the full ladder and blank at fixed settings and re-read the series; never mix batches within a comparison. Show the batch label in the notebook.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "What does one demo cost, and how would cost scale?",
+          "guide": "Give the per-ladder consumable cost in dollars from the parts list, then the per-test reasoning for strips versus reader hardware. No medical cost claims.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Walk me through the 60-second judge demo.",
+          "guide": "Run the scripted demo: blank card, mid-ladder step, and high-ladder step on the sealed card. Invite the judge to pick any two steps to compare.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw data behind the ladder plot?",
+          "guide": "Dated notebook pages plus photo filenames, per the documentation standard. Offer the exact page and file list.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources support the enzyme approach?",
+          "guide": "Name the textbook chapter or review cited in the portfolio references and what was taken from it. No uncited claims.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does glucotrace map to the 2026-2027 Biosensors for Disease Detection topic?",
+          "guide": "Glucose monitoring is a canonical biosensor application; the exhibit shows the optical-reader half of such a sensor with the disease relevance stated on the concept card.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with on glucotrace, and where is it logged?",
+          "guide": "State the S01 contributions (rules research, drafting, drill questions) from docs/AI-LOG.md and the portfolio attribution statement. All data is team-owned.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "What is the MVP versus the stretch goal for this concept?",
+          "guide": "MVP is the sealed dye demo plus printed ladder; stretch is the filmed full-ladder time-lapse. State which is done today.",
+          "evidence": [
+            "portfolio",
+            "demo"
+          ]
+        },
+        {
+          "question": "What is the biggest technical risk and the mitigation?",
+          "guide": "Lighting drift across venues; mitigation is the chamber, gray-card check, and ratio reporting. Name the spare-parts backup.",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "question": "What is the next experiment you would run with advisor approval?",
+          "guide": "Name one concrete run (for example, a third dye batch or a temperature comparison) with its control, and state what decision it would unlock.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 4,
+          "goal": "Trace glucose oxidase recognition through the optical reporter and state the intended monitoring context.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 7,
+          "goal": "Measure Pico, RGBC board and the USB cable; print a rail clearance coupon.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 8,
+          "goal": "Print the enclosure, assemble and fit numbered dry grayscale references.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 7,
+          "goal": "Read a white and a dark at fixed gain and stream pairs to the Live Sensor Lab.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 7,
+          "goal": "Fit a reference-normalized calibration and compare it with a single-feature baseline on held-out cards.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 10,
+          "goal": "Blind dry-card levels by print batch. Quantify repeatability and deliberately introduce ambient light to test the quality gate.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 8,
+          "goal": "Mount the two reference cards and cutaway; rehearse the signal explanation and show real card measurements only after capture.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Venue lighting differs from the lab and shifts readings.",
+          "mitigation": "Chamber plus gray-card check at setup; report blanks taken on site."
+        },
+        {
+          "issue": "Ambient light leaks into the chamber at the venue.",
+          "mitigation": "Chamber check at setup; site blanks read on arrival; reposition repeats in the data set."
+        },
+        {
+          "issue": "Print batch change invalidates the ladder readings.",
+          "mitigation": "Single-batch printing for the season plus a dated reprint and re-read procedure."
+        },
+        {
+          "issue": "Laminate seal peels in transit.",
+          "mitigation": "Spare sealed card in the parts kit; seal check the night before travel."
+        }
+      ],
+      "mvp": "Teacher-supervised live capture of a numbered dry ladder with repeatable white/dark normalization.",
+      "stretch": "Demonstrate repeatability across separately printed lots and show a preplanned stress test."
+    },
+    "ferriscope": {
+      "judge": [
+        {
+          "question": "What does the ferriscope strip mock actually demonstrate?",
+          "guide": "A sealed dried strip in a read window, standing in for a lateral-flow sandwich readout with a printed front-progression frame set. State that no antibody, antigen, or clinical material is used anywhere.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "Why paper strips, and why three widths?",
+          "guide": "Width changes wicking behavior and front uniformity. Template E2 compares a printed 3-width series plus sealed dried endpoints in triplicate; report which width gave the straightest front.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How is the wicking series represented without live liquid?",
+          "guide": "Printed front-progression frames plus sealed dried endpoints; the sensor reads the sealed window and the magnifier serves the judge. Fixed print scale every batch.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What is the water-only control for?",
+          "guide": "It separates paper and handling effects from signal. Any front irregularity on the blank strip is a paper artifact, not signal.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How do you compare strips fairly across days?",
+          "guide": "Same paper batch within a comparison, same print batch, fixed scale, dated batch labels in the notebook.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "What does a real ferritin sandwich assay add that dye omits?",
+          "guide": "Capture and detection binding plus specificity to ferritin. The mock shows fluidics and optics only; name the omitted biochemistry explicitly.",
+          "evidence": [
+            "literature",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Endpoint or kinetic reading: which does the exhibit show?",
+          "guide": "Endpoint photograph at 10 minutes for the table; the portfolio carries the full distance-versus-time curves. Explain when kinetics add value.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What is the magnifier window for?",
+          "guide": "Judges read the strip line by eye through the magnifier, then compare with the phone readout. Two independent reads of the same strip.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "What do failed strips look like, and did you keep any?",
+          "guide": "Show one logged failure (uneven front, overshoot, print banding) with its cause. Failures stay in the log; hiding them is a red flag.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How do you keep strips comparable across batches?",
+          "guide": "Fixed print settings, fixed scale, and batch labels are explicit controls in E2; demonstrate the batch label on a sealed strip.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How does the strip seat in the shared cartridge?",
+          "guide": "Strip lies in the tray under the 3-spot window mask with a labeled finger pull. Swap it in front of the judge to show the standard.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "What interferes with strip readout at a venue?",
+          "guide": "Humidity changes wicking, glare hits the window, handling smudges the strip. Mitigations: sealed window, spare strips, hands-off rule.",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "question": "What does one strip cost?",
+          "guide": "Filter paper plus print per sealed strip in cents from the parts list. Contrast consumable cost with the shared reader hardware.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo for me.",
+          "guide": "Sealed strip under the magnifier, endpoint photo beside it, width-comparison card. Judge picks a strip to inspect.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw wicking data?",
+          "guide": "Distance-versus-time tables by strip ID, with batch labels and photo filenames, per the documentation standard.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources support the strip design?",
+          "guide": "Cite the lateral-flow references in the portfolio and what each contributed (layout, read timing, window masking).",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does ferriscope fit Biosensors for Disease Detection?",
+          "guide": "Iron-status screening is a classic field biosensor use case; the exhibit demonstrates the strip-reader half with disease relevance on the concept card.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here, and where is it logged?",
+          "guide": "S01 drafting and drill questions per docs/AI-LOG.md; all strip data is team-measured.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch: what is on the table today?",
+          "guide": "MVP is the sealed strip plus magnifier; stretch is the filmed wicking time-lapse. State completion honestly.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "Humidity-driven wicking variance across venues; mitigation is sealed exhibit strips plus portfolio curves from controlled runs, with spares on hand.",
+          "evidence": [
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 5,
+          "goal": "Explain ferritin as one marker of iron status and why inflammation changes interpretation.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 6,
+          "goal": "Locate test, control and white zones and compare detector footprint to strip spacing.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 7,
+          "goal": "Print the low-profile reader and assemble indexed dry stripe cards.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 6,
+          "goal": "Check same-strip alignment, capture both line zones and track missing control conditions.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 6,
+          "goal": "Compare a fixed strip-contrast rule with a fitted quality model on grouped printed strips.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 9,
+          "goal": "Withhold the output on absent control or underexposed signal and count repeatability failures.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 7,
+          "goal": "Show a valid and a missing-control card and explain assay and reader evidence independently.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Venue humidity shifts wicking versus lab data.",
+          "mitigation": "Exhibit strips are sealed; judged claims rest on controlled-run curves with spares available."
+        },
+        {
+          "issue": "Strip handling smudges the read area.",
+          "mitigation": "Finger-pull tray and a hands-off rule; judge handles the sealed window only."
+        },
+        {
+          "issue": "Paper batch change alters wicking speed.",
+          "mitigation": "Single-batch stock with dated labels; re-run the comparison if the batch changes."
+        }
+      ],
+      "mvp": "Read test and control stripe reflectance in sequence and flag a missed control in a dry-card example.",
+      "stretch": "Assess variation across more than one paper batch and detector spacer."
+    },
+    "nephroratio": {
+      "judge": [
+        {
+          "question": "Why measure a ratio instead of one absolute brightness?",
+          "guide": "Doubling both normalized surrogate signals leaves the ratio unchanged while absolute brightness shifts. Run the E3 doubling demo verbally and point to the ratio table.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What do albumin and creatinine represent in a real test?",
+          "guide": "One sentence of physiology context from the portfolio literature page, then the boundary: the exhibit uses two independent food dyes and makes no clinical claim.",
+          "evidence": [
+            "literature",
+            "safety"
+          ]
+        },
+        {
+          "question": "How do you prove the two dye channels are independent?",
+          "guide": "Single-dye cards show each channel responds to its own series only. Show the single-dye control cards.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "Walk me through the pair matrix.",
+          "guide": "Three printed levels of channel A crossed with three printed levels of channel B, nine cards, ratio reported per card. Explain what a flat ratio row means.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How does the lighting-change check work?",
+          "guide": "Same card photographed under two room lights; absolutes move, ratios hold. This is the headline robustness result.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What is the printed ratio wheel, and how does a judge use it?",
+          "guide": "Judge reads two spot values, finds the ratio on the wheel, and reads the zone. Invite the judge to try one card.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "What happens if the spots bleed into each other?",
+          "guide": "Show the spacing rule and one rejected bleeding card from the log. Bleed cards are excluded by a written criterion, not by feel.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "How is the two-spot card read by the shared platform?",
+          "guide": "Paired windows in the cartridge mask align to the two spots; the phone reads both sequentially under one detector. Show the mask alignment.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "What is the phone-app ratio mockup, and what is it not?",
+          "guide": "Screenshots demonstrating the ratio interface only. State clearly it is a mockup with no diagnostic function.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "How do print-density errors propagate into the ratio?",
+          "guide": "Fixed print settings are a control in E3; explain that correlated errors cancel in the ratio while independent errors add. Show one batch-sensitivity check.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "Why not just use a brighter dye and a single spot?",
+          "guide": "Brighter absolute signal still drifts with light and exposure; the ratio cancels common-mode drift. Point to the lighting-change numbers.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What does the exhibit cost per card?",
+          "guide": "Paper plus dye per paired card from the parts list. Cards are single-use in testing and sealed reproductions at the table.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo.",
+          "guide": "Judge picks a paired card, reads both spots, uses the wheel, calls the zone. Confirm against the answer key on the back.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw ratio data?",
+          "guide": "Pair matrix tables with lighting conditions and photo filenames, per the documentation standard.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources back the ratiometric design?",
+          "guide": "Cite the portfolio references on ratiometric sensing and what each contributed.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does nephroratio fit the biosensors topic?",
+          "guide": "Kidney-function screening via paired markers is a textbook biosensor application; the card demonstrates the ratiometric readout principle.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here?",
+          "guide": "S01 planning and drill drafting per docs/AI-LOG.md; all card data is team-measured.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch status?",
+          "guide": "MVP is the two-spot card plus ratio wheel; stretch is the phone-app screenshot mockup. State what is done.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "Spot bleed or misalignment under the mask; mitigation is the spacing rule, alignment check, and spare cards.",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "question": "What is the next approved experiment?",
+          "guide": "Name one run such as a third lighting condition or a spacing variant, with its control and the decision it unlocks.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 5,
+          "goal": "Compare published uACR pathways and justify an albumin-affinity channel and a creatinine enzyme channel.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 8,
+          "goal": "Check spacing for independently registered albumin, creatinine and white zones.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 8,
+          "goal": "Use the paired reader and print independently varied inert zone combinations.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 7,
+          "goal": "Record corrected signals separately with explicit order and a valid-white requirement.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 7,
+          "goal": "Compare the plain ratio plus denominator gate with a model on grouped synthetic and later supervised dry data.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 10,
+          "goal": "Use a blinded combination matrix, common-mode offsets and a weak denominator. Record the withheld conditions.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 8,
+          "goal": "Place the ratio wheel, two-state demo and result provenance on the exhibit.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Spot bleed invalidates the ratio on some cards.",
+          "mitigation": "Written spacing and exclusion rule; rejected cards logged; spares printed."
+        },
+        {
+          "issue": "Mask misalignment under the phone window.",
+          "mitigation": "Alignment check at setup plus a printed alignment target on each card."
+        },
+        {
+          "issue": "Judges distrust screenshots as data.",
+          "mitigation": "Screenshots are labeled mockup; all judged numbers come from photographed cards."
+        },
+        {
+          "issue": "Two print batches drift relative to each other.",
+          "mitigation": "Single-batch printing and a dated reprint procedure for the full matrix."
+        }
+      ],
+      "mvp": "Two dry spots read sequentially, with an explicit invalid-denominator example.",
+      "stretch": "Separate optical cross-talk and common-light perturbations experimentally."
+    },
+    "lactapatch": {
+      "judge": [
+        {
+          "question": "What is lactapatch, and what is it not?",
+          "guide": "A wearable-form shell demonstrating sweat-lactate readout concepts on the bench. It is not a tested wearable: no skin contact, no on-body data, per the benchtop-only boundary.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "Why is on-body testing out of scope?",
+          "guide": "Human-subject work needs approvals the project does not seek. The notebook carries an explicit no-human-subject line for every E4 run.",
+          "evidence": [
+            "safety",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What stands in for sweat levels?",
+          "guide": "A printed 3-level pad series with a food-safe tracer on dry pads, sealed. Give the three levels and the print batch.",
+          "evidence": [
+            "data",
+            "safety"
+          ]
+        },
+        {
+          "question": "How does a benchtop run work?",
+          "guide": "Sealed dry pads seated in the shell window, sensor reads at fixed timing, triplicate sessions per level. Show the bench-test photo series.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What are the pad controls?",
+          "guide": "Dry blank pad checks handling artifacts; unprinted substrate separates print effects from pad effects. Both run every session.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How does deposition variation affect the reading?",
+          "guide": "Fixed print settings are a control; show one batch-sensitivity check proving why the protocol fixes them.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What does real lactate chemistry add that salt water omits?",
+          "guide": "Enzymatic specificity to lactate and its interferences. The mock demonstrates fluid handling and optics only; name the omission.",
+          "evidence": [
+            "literature",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How is the shell displayed if nobody wears it?",
+          "guide": "Shell on a stand beside the reader, worn by a mannequin form at most. Bench-test photos carry the evidence the shell cannot.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "What is the longest lead item on this concept?",
+          "guide": "Shell printing and the stand. Printing starts first on the critical path; show the CAD handoff dates.",
+          "evidence": [
+            "design",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How do handling and timing differences confound pad readings?",
+          "guide": "Name both effects and the fixed-timing protocol that contains them. Timed sensor reads, not casual observation.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "What would a cutaway model show?",
+          "guide": "The fluid path from inlet to pad to window, non-functional at the event. Stretch goal: show the design sketch even if the cutaway is unfinished.",
+          "evidence": [
+            "design",
+            "demo"
+          ]
+        },
+        {
+          "question": "What is live at the table during the demo?",
+          "guide": "Nothing is live at the table: sealed dry pads plus pre-run photographs and readings; no timing claims at the table.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "What does the shell cost to print?",
+          "guide": "Filament and print time from the parts list, plus pad consumables per run. Keep numbers to materials, not retail speculation.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo.",
+          "guide": "Shell on stand, three bench-test photos in salt order, pad sample sealed. Judge handles the shell, not the chemistry.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw pad data?",
+          "guide": "Volume, salt level, and time-series tables with photo filenames for every run, per the documentation standard.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources informed the wearable form?",
+          "guide": "Cite portfolio references on wearable sweat sensing for form-factor lessons only, with no performance borrowing.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does lactapatch fit the biosensors topic?",
+          "guide": "Wearable metabolic monitoring is a flagship biosensor direction; the exhibit shows form-factor and bench-readout work with the human-testing boundary explicit.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here?",
+          "guide": "S01 planning and drill drafting per docs/AI-LOG.md; all pad data is team-measured.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch status?",
+          "guide": "MVP is the shell plus bench-test photos; stretch is the cutaway fluid-path model. State what exists today.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "Shell print delays cascade into photos; mitigation is early print start plus a foam-core backup shell so E4 runs never block.",
+          "evidence": [
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 4,
+          "goal": "Review enzyme-based sweat lactate evidence and state the limits of extrapolating to blood lactate.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 7,
+          "goal": "Locate mounting tabs and confirm fixed detector/card distance on a bench fixture.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 8,
+          "goal": "Print the fixture, mount the wearable-form shell and prepare numbered dry gradient cards.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 7,
+          "goal": "Register capture times and known step changes using the Pico, with stable white repeats.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 6,
+          "goal": "Compare an endpoint rule with a lag or slope estimate under grouped sequences.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 8,
+          "goal": "Run timed card swaps on a stationary fixture, then quantify sensitivity to reseating and offset.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 7,
+          "goal": "Show the fixture, recorded sequence, and what a noninvasive clinical claim would require.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Shell print fails or arrives late.",
+          "mitigation": "Start printing first; keep a foam-core backup shell so bench runs never block."
+        },
+        {
+          "issue": "Print drift across pad batches confounds levels.",
+          "mitigation": "Table claims rest on pre-run photos; exhibit pad stays sealed with no live timing."
+        },
+        {
+          "issue": "A judge asks for a worn-device demo.",
+          "mitigation": "Rehearsed refusal script citing the benchtop-only boundary and the mannequin display."
+        },
+        {
+          "issue": "Level differences look subtle in photos.",
+          "mitigation": "Fixed lighting and gray-card checks; re-shoot any ambiguous series before freezing the board."
+        }
+      ],
+      "mvp": "Fixture-mounted wearable form reads a dry step sequence on the bench.",
+      "stretch": "Make a repeatable manual or mechanical timing jig and evaluate lag with more independent runs."
+    },
+    "triagearray": {
+      "judge": [
+        {
+          "question": "What does the triagearray mock demonstrate?",
+          "guide": "Six-spot card with three spots per marker, standing in for a CRP-plus-PCT multiplex readout. Dye standards only; no antibodies or clinical material.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "Why pair CRP with PCT conceptually?",
+          "guide": "One sentence from the portfolio literature on complementary triage information, then the boundary: the card demonstrates multiplex reading logic, not clinical triage.",
+          "evidence": [
+            "literature",
+            "safety"
+          ]
+        },
+        {
+          "question": "How is the 3-by-3 combination matrix built?",
+          "guide": "Low, mid, and high levels of each marker crossed into nine cards. Explain what the matrix is designed to reveal: zone calls under marker disagreement.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What is the decision tree, and who uses it?",
+          "guide": "The judge uses it: read six spots, follow branches, call a zone. Walk one card live and confirm against the answer key.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "What happens when the two markers disagree?",
+          "guide": "Point to a disagreement card in the matrix and the tree rule that resolves it. Disagreement cases are the point of multiplexing.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What are the blank and single-marker controls?",
+          "guide": "All-blank card plus single-marker cards isolate cross-talk between spot groups. Show the control cards.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How do you test reader repeatability on arrays?",
+          "guide": "Reposition-between-reads repeats of the same card; report the per-spot spread and the worst spot.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What is a miscall, and did you log any?",
+          "guide": "A zone call differing from the matrix key, with a reviewed cause. Show one logged miscall and the corrective note.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How does spot printing variation affect calls?",
+          "guide": "Print variation is measured across replicate prints; the tree zones are set wider than the measured print noise. Show one card where a replicate disagrees and the average holds.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        },
+        {
+          "question": "How does the array align to the shared reader?",
+          "guide": "Six-spot mask in the cartridge tray; show the alignment target and the swap-in motion for the judge.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "Why six spots instead of two?",
+          "guide": "Triplicates per marker give within-card averaging and outlier spotting. Show one card where a replicate disagrees and how the average holds.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What does the filmed readout sequence add?",
+          "guide": "Stretch goal: a multi-spot read in one take for the portfolio. The judged numbers still come from still photographs.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What does the array cost per card?",
+          "guide": "Printed card plus dye per 3-by-3 matrix from the parts list. Matrices are rebuilt per batch, not per judge.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo.",
+          "guide": "Judge reads six spots on a fresh card, follows the tree, calls the zone, flips for the key.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw array data?",
+          "guide": "Per-spot readings for all nine matrix cards with lighting notes and photo filenames.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources support the multiplex design?",
+          "guide": "Cite the portfolio references on array biosensors and what each contributed to layout and zone logic.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does triagearray fit the biosensors topic?",
+          "guide": "Multiplexed infection triage is a core biosensor application; the card demonstrates multi-analyte readout and decision logic.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here?",
+          "guide": "S01 planning and drill drafting per docs/AI-LOG.md; all array data is team-measured.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch status?",
+          "guide": "MVP is the printed array plus decision-tree card; stretch is the filmed readout sequence. State completion.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "Spot cross-talk blamed on readout instead of printing; mitigation is single-marker controls plus the spacing rule, with spare matrices.",
+          "evidence": [
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 6,
+          "goal": "Check the published distinction between CRP/PCT association and clinical classification.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 7,
+          "goal": "Index CRP, PCT, blank and white while holding aperture geometry fixed.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 8,
+          "goal": "Print the array reader and prepare isolated and discordant dry spot combinations.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 8,
+          "goal": "Read and log four zones in order with blank and white references.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 8,
+          "goal": "Treat outputs separately and compare a simple control rule with synthetic multisignal regression.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 9,
+          "goal": "Challenge missing controls, swapped position and discordance across blinded cards.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 7,
+          "goal": "Explain why a paired host-response model requires independent clinical evidence and show abstention.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Spot cross-talk mimics signal between marker groups.",
+          "mitigation": "Single-marker controls and spacing rule; suspect matrices rebuilt, not argued over."
+        },
+        {
+          "issue": "Tree zones set tighter than spot noise.",
+          "mitigation": "Zones drawn wider than measured replicate spread; miscall review forces re-examination."
+        },
+        {
+          "issue": "Lab-printed cards vary batch to batch.",
+          "mitigation": "Exhibit uses the best sealed matrix; fabrication rejects stay in the lab notebook."
+        },
+        {
+          "issue": "Filmed sequence tempts judges to trust video over stills.",
+          "mitigation": "Label film as illustration; judged numbers cite still photographs only."
+        }
+      ],
+      "mvp": "Four indexed positions with separate dry optical channels and documented blank failure.",
+      "stretch": "Quantify cross-zone optical effects on separate print batches."
+    },
+    "histaguard": {
+      "judge": [
+        {
+          "question": "What does the histaguard demo show, exactly?",
+          "guide": "A sealed dry endpoint card plus a printed before-and-after pair standing in for an enzyme-color endpoint. Certificate card presented first in every demo.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "Where is the fish in this project?",
+          "guide": "Nowhere. No fish material enters the lab or the exhibit. Point to the certificate card and the advisor-approved wording.",
+          "evidence": [
+            "safety",
+            "demo"
+          ]
+        },
+        {
+          "question": "Why is the certificate card worded the way it is?",
+          "guide": "It states fish-free, allergen-free, and no histamine handled, in wording the advisor approved before printing. Show the approval note.",
+          "evidence": [
+            "safety",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What is the no-change control?",
+          "guide": "Unprinted blank card, documented under the same light. Proves the endpoint colors come from the printed reference, not the substrate.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How do you make the before-and-after pair trustworthy?",
+          "guide": "Fixed volumes, same lighting, same camera position for both endpoints. The pair is printed side by side on the board.",
+          "evidence": [
+            "data",
+            "demo"
+          ]
+        },
+        {
+          "question": "What does a real histamine-enzyme test add that the printed surrogate omits?",
+          "guide": "Specificity to histamine and calibrated quantitation. The mock shows endpoint color logic only; name the omission plainly.",
+          "evidence": [
+            "literature",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Why a printed pair instead of mixed chemistry?",
+          "guide": "Dry prints are unmistakably non-clinical and venue-safe. Judges see at a glance this is a surrogate; no liquids exist in any step.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "How is the exhibit container sealed, and what if it leaks?",
+          "guide": "Show the seal and the spare sealed container in the parts kit. Leak check the night before travel; the board pair carries the result regardless.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "What print settings do you use, and why fixed?",
+          "guide": "Fixed print settings per E6. Fixed settings make the endpoint reproducible and the photos comparable.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How does this concept handle the allergen question from judges?",
+          "guide": "Rehearsed answer: materials are paper, ink, and laminate; certificate on the table; advisor sign-off in the notebook.",
+          "evidence": [
+            "safety"
+          ]
+        },
+        {
+          "question": "What does the demo cost?",
+          "guide": "Paper, ink, and laminate per card from the parts list. Cheapest concept on the table by design.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo.",
+          "guide": "Sealed container, before-and-after pair, certificate card. Judge reads the certificate first, then the colors.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw demo data?",
+          "guide": "Volumes, endpoint photos, sealed-container date, and certificate draft, per the documentation standard.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources support the concept framing?",
+          "guide": "Cite the portfolio references on biogenic-amine testing for context only, with the surrogate boundary explicit.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does histaguard fit the biosensors topic?",
+          "guide": "Food-safety biosensing is a recognized biosensor domain; the exhibit demonstrates the optical-endpoint idea with a fully inert stand-in.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here?",
+          "guide": "S01 planning and drill drafting per docs/AI-LOG.md; all demo runs are team-executed.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch status?",
+          "guide": "MVP is the sealed demo plus certificate; stretch is the printed before-and-after photo pair. State completion.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "A judge reads the demo as a real food-safety test; mitigation is the certificate, the scripted surrogate-first explanation, and zero performance language on the card.",
+          "evidence": [
+            "design",
+            "safety"
+          ]
+        },
+        {
+          "question": "What if the advisor rejects the certificate wording?",
+          "guide": "Rewording loop is budgeted in H4; nothing prints until approval is logged.",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "question": "What is the next approved experiment?",
+          "guide": "A second indicator batch or a volume-sensitivity check with its control, and the decision it unlocks.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 5,
+          "goal": "Verify enzyme recognition, other amine interference, and foodborne illness context without making a food safety claim.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 6,
+          "goal": "Set aperture geometry and make a numbered sequence of dry timepoint cards.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 7,
+          "goal": "Print the carrier and assemble the hood with documented no-food materials.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 7,
+          "goal": "Log one read per level and its intended timestamp along with a white reference.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 6,
+          "goal": "Compare a fixed endpoint rule with an interpretable kinetic/contrast feature on grouped dry sequences.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 9,
+          "goal": "Blind expected pattern tags and compare the measured performance of the two optical readout methods.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 7,
+          "goal": "Show the dry timepoint progression and explain which claims would need a separate validated assay.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "A judge mistakes the demo for a real food-safety assay.",
+          "mitigation": "Certificate card, surrogate-first script, and no performance language anywhere on the display."
+        },
+        {
+          "issue": "Seal fails in transit.",
+          "mitigation": "Spare sealed container; board photo pair carries the result regardless."
+        },
+        {
+          "issue": "Print batch color drifts.",
+          "mitigation": "Single-batch printing per photo set; reprint the pair if the batch changes."
+        }
+      ],
+      "mvp": "Replay and collect normalized signals from numbered dry timepoint cards.",
+      "stretch": "Include decoy-shift cards and test whether timing or positioning explains apparent changes."
+    },
+    "tearprism": {
+      "judge": [
+        {
+          "question": "What does the tearprism mock measure?",
+          "guide": "Printed printed ring frame series plus a sealed dry reference card, standing in for a spatial and kinetic optical readout. No tears collected or tested at any stage.",
+          "evidence": [
+            "demo",
+            "safety"
+          ]
+        },
+        {
+          "question": "Why printed frames, and why a fixed scale?",
+          "guide": "Rate reading depends on scale; E7 fixes print scale so frame series compare fairly. Show the printed ruler in the protocol.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "Walk me through one kinetic series.",
+          "guide": "Printed frames at fixed scale with the sensor read of the sealed dry reference card, diameters logged per frame. Spare card from the same batch.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What is the same-batch second plate for?",
+          "guide": "It separates batch effects from run effects. Both plates logged; the pair is the run, not a single plate.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What replaces the temperature comparison?",
+          "guide": "A print-batch and second-lighting comparison on the same frames; report the direction and size of any shift from the table.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "Why a kinetic strip instead of one endpoint photo?",
+          "guide": "The concept is time-based reading; the strip of timed frames shows the rate story an endpoint hides. Point to the strip on the board.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How do you measure ring diameter consistently?",
+          "guide": "Fixed ruler method and camera position across frames; same reader, same frame sampling. Report the measurement repeat on one frame.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "What does real MMP-9 detection add that dye omits?",
+          "guide": "Molecular specificity to the enzyme target. The mock demonstrates diffusion kinetics and optical tracking only; state the omission.",
+          "evidence": [
+            "literature",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "How does the sealed exhibit card survive transport?",
+          "guide": "Show the seal technique and the transport test result: card traveled, re-read after arrival, values intact. Spare card in the kit.",
+          "evidence": [
+            "demo",
+            "design"
+          ]
+        },
+        {
+          "question": "What if the print registration varies?",
+          "guide": "Fixed print scale is a control; show one batch-sensitivity check and the exclusion rule for misregistered frames.",
+          "evidence": [
+            "data"
+          ]
+        },
+        {
+          "question": "How do cards stay clean without lab technique?",
+          "guide": "Fresh sealed cards per series and a no-touch rule; scuffed cards are logged and excluded by criterion.",
+          "evidence": [
+            "data",
+            "safety"
+          ]
+        },
+        {
+          "question": "What does the kinetic photo strip cost to produce?",
+          "guide": "Card stock plus print per series from the parts list. The strip itself is printing cost.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Run the 60-second judge demo.",
+          "guide": "Sealed dish, kinetic strip in time order, temperature comparison line. Judge traces one ring across three frames.",
+          "evidence": [
+            "demo"
+          ]
+        },
+        {
+          "question": "Where is the raw kinetic data?",
+          "guide": "Diameter tables by frame with card IDs, batch notes, and frame filenames.",
+          "evidence": [
+            "data",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Which sources support the kinetic-readout framing?",
+          "guide": "Cite the portfolio references on diffusion-based and kinetic biosensor readouts and what each contributed.",
+          "evidence": [
+            "literature",
+            "attribution"
+          ]
+        },
+        {
+          "question": "How does tearprism fit the biosensors topic?",
+          "guide": "Noninvasive ocular biomarker sensing is an active biosensor frontier; the exhibit demonstrates kinetic optical tracking with the sampling boundary explicit.",
+          "evidence": [
+            "portfolio"
+          ]
+        },
+        {
+          "question": "What did AI assist with here?",
+          "guide": "S01 planning and drill drafting per docs/AI-LOG.md; all plate data is team-measured.",
+          "evidence": [
+            "attribution"
+          ]
+        },
+        {
+          "question": "MVP versus stretch status?",
+          "guide": "MVP is the sealed dish plus kinetic strip; stretch is the filmed diffusion sequence. State completion.",
+          "evidence": [
+            "demo",
+            "portfolio"
+          ]
+        },
+        {
+          "question": "Biggest risk and mitigation?",
+          "guide": "Dish damage in transit erases the exhibit; mitigation is the transport-tested seal, a spare dish, and the photo strip as backup evidence.",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "question": "What is the next approved experiment?",
+          "guide": "A third temperature or a depth variant with its control, and the decision it unlocks.",
+          "evidence": [
+            "data",
+            "design"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Literature and mechanism",
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "hours": 6,
+          "goal": "Study MMP-9 recognition, agreement limits and the effect of collection volume in the literature.",
+          "depends": []
+        },
+        {
+          "name": "Engineering design",
+          "start": "2026-12-10",
+          "end": "2026-12-20",
+          "hours": 9,
+          "goal": "Set three positions and check aperture field-of-view and alignment on paper.",
+          "depends": [
+            "Literature and mechanism"
+          ]
+        },
+        {
+          "name": "Physical fabrication",
+          "start": "2026-12-21",
+          "end": "2026-12-30",
+          "hours": 9,
+          "goal": "Print the spatial reader and several centered, shifted and edge-marked reference cards.",
+          "depends": [
+            "Engineering design"
+          ]
+        },
+        {
+          "name": "Software integration",
+          "start": "2026-12-26",
+          "end": "2027-01-08",
+          "hours": 8,
+          "goal": "Record left, center, right and white in order. Log the configured spacer and index.",
+          "depends": [
+            "Physical fabrication"
+          ]
+        },
+        {
+          "name": "Model comparison",
+          "start": "2027-01-04",
+          "end": "2027-01-16",
+          "hours": 8,
+          "goal": "Compare center-only metrics with neighbor-aware contrast and asymmetry on grouped samples.",
+          "depends": [
+            "Software integration"
+          ]
+        },
+        {
+          "name": "Validation",
+          "start": "2027-01-12",
+          "end": "2027-01-24",
+          "hours": 10,
+          "goal": "Blind shifted, ambiguous and scratched patterns and report registration repeatability.",
+          "depends": [
+            "Model comparison"
+          ]
+        },
+        {
+          "name": "Competition preparation",
+          "start": "2027-01-21",
+          "end": "2027-01-30",
+          "hours": 7,
+          "goal": "Place the spatial cutaway and explicit artifact challenge in the display and rehearse evidence limits.",
+          "depends": [
+            "Validation"
+          ]
+        }
+      ],
+      "risks": [
+        {
+          "issue": "Card bends or scuffs in transit.",
+          "mitigation": "Transport-tested seal plus a spare card; photo strip carries the result regardless."
+        },
+        {
+          "issue": "Light at the venue differs from both lab conditions.",
+          "mitigation": "Judged claims cite the lab lighting pair; no on-site kinetic claims."
+        },
+        {
+          "issue": "Print registration inconsistency across cards.",
+          "mitigation": "Fixed-scale method with a misregistration exclusion rule logged per run."
+        },
+        {
+          "issue": "Cards scuff before the series is read.",
+          "mitigation": "Fresh sealed cards and a no-touch rule; scuffed cards excluded by criterion."
+        }
+      ],
+      "mvp": "Read three indexed locations and a white control with a repeatable dry edge-artifact demo.",
+      "stretch": "Compare two aperture sizes and establish which resolves the most ambiguous pattern."
+    }
+  }
+}

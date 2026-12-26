@@ -1,0 +1,52 @@
+{
+  "id": "tearprism",
+  "title": "TearPrism tear MMP-9 spatial/kinetic reader (synthetic surrogate)",
+  "task": "regression",
+  "target_name": "synthetic_mmp9_surrogate",
+  "feature_names": [
+    "center_intensity",
+    "edge_gradient",
+    "kinetic_rate",
+    "background"
+  ],
+  "feature_ranges": {
+    "center_intensity": [
+      0.05,
+      1.0
+    ],
+    "edge_gradient": [
+      0.0,
+      1.0
+    ],
+    "kinetic_rate": [
+      0.0,
+      2.0
+    ],
+    "background": [
+      0.02,
+      0.3
+    ]
+  },
+  "coefs": [
+    2.6,
+    1.1,
+    1.3,
+    -0.9
+  ],
+  "intercept": 0.0,
+  "noise_std": 0.13,
+  "group_std": 0.09,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 707,
+  "l2": 1.0,
+  "shift_delta": 0.1,
+  "surrogate": "Printed gradient card + dye blank; no tears or MMP-9 reagents.",
+  "notes": "Exploratory synthetic starter. No eye-disease claim.",
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "center_intensity - background",
+    "formula": "s = center - bg; y = a*s + b",
+    "desc": "Background-subtracted centre-intensity calibration; edge gradient and kinetic rate are ignored by this baseline."
+  }
+}

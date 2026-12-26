@@ -1,0 +1,113 @@
+{
+  "id": "tearprism",
+  "task": "regression",
+  "seed": 707,
+  "groups": {
+    "train": [
+      0,
+      3,
+      6,
+      7,
+      8,
+      9,
+      11
+    ],
+    "val": [
+      2,
+      4
+    ],
+    "test": [
+      1,
+      5,
+      10
+    ]
+  },
+  "baselines": [
+    "dummy",
+    "physics",
+    "linear"
+  ],
+  "physics_spec": {
+    "kind": "linear_1d",
+    "signal": "center_intensity - background",
+    "formula": "s = center - bg; y = a*s + b",
+    "desc": "Background-subtracted centre-intensity calibration; edge gradient and kinetic rate are ignored by this baseline."
+  },
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim.",
+  "metrics": {
+    "dummy_test": {
+      "n": 120,
+      "mae": 0.8126408193713346,
+      "rmse": 1.0359636052644334,
+      "r2": -0.00032853521527731466
+    },
+    "physics_test": {
+      "n": 120,
+      "mae": 0.6970960220038737,
+      "rmse": 0.8323822975436577,
+      "r2": 0.35419808024439003
+    },
+    "physics_val": {
+      "n": 80,
+      "mae": 0.7294540513792932,
+      "rmse": 0.8654474702048673,
+      "r2": 0.46432687368362224
+    },
+    "physics_shift": {
+      "n": 120,
+      "mae": 0.6641981551677113,
+      "rmse": 0.7923027488336637,
+      "r2": 0.3341527354085696
+    },
+    "linear_test": {
+      "n": 120,
+      "mae": 0.11089333301973646,
+      "rmse": 0.1389568573902192,
+      "r2": 0.9820024400769692
+    },
+    "linear_val": {
+      "n": 80,
+      "mae": 0.12955502911346964,
+      "rmse": 0.16159696044108599,
+      "r2": 0.981323959417957
+    },
+    "linear_shift": {
+      "n": 120,
+      "mae": 0.1275630137641578,
+      "rmse": 0.15575219618617578,
+      "r2": 0.9742687637142103
+    }
+  },
+  "model": {
+    "weights": [
+      0.04812100805169123,
+      2.4805619111719373,
+      1.03804294515688,
+      1.304502036108365,
+      -0.44479837710013564
+    ],
+    "dummy": 3.0339207166394284,
+    "feature_names": [
+      "center_intensity",
+      "edge_gradient",
+      "kinetic_rate",
+      "background"
+    ],
+    "physics": {
+      "kind": "linear_1d",
+      "signal": "center_intensity - background",
+      "formula": "s = center - bg; y = a*s + b",
+      "desc": "Background-subtracted centre-intensity calibration; edge gradient and kinetic rate are ignored by this baseline.",
+      "params": {
+        "a": 2.362126809378726,
+        "b": 2.1814221049719986
+      }
+    }
+  },
+  "counts": {
+    "n_train": 280,
+    "n_val": 80,
+    "n_test": 120,
+    "n_shift": 120
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "name": "LactaPatch",
+  "description": "Fixture-mounted kinetics reader",
+  "revision": "BioGenesis CAD rev A",
+  "units": "mm",
+  "glbUnits": "m",
+  "dimensionsMm": [
+    116.01,
+    70.02,
+    39.02
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "Lower enclosure",
+      "hue": "#273841",
+      "dimensionsMm": [
+        96.023,
+        58.014,
+        11.031
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Supports the controller and defines the USB port and four captive nut pockets.",
+      "costUsd": 0.33,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 3724,
+        "stlBoundsMm": [
+          96.0,
+          58.0,
+          11.0
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 12.8
+    },
+    {
+      "id": "rail-deck",
+      "name": "Optical guide deck",
+      "hue": "#526972",
+      "dimensionsMm": [
+        95.615,
+        57.615,
+        5.188
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "Registration rails hold the dry card under the detector. The rear opening passes the small wire harness.",
+      "costUsd": 0.22,
+      "explode": [
+        0,
+        0.62,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 2192,
+        "stlBoundsMm": [
+          95.6,
+          57.6,
+          5.18
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 8.4
+    },
+    {
+      "id": "hood",
+      "name": "Light exclusion hood",
+      "hue": "#bde0e9",
+      "dimensionsMm": [
+        96.015,
+        58.016,
+        21.316
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Reduces ambient light and maintains the relationship between the optical carrier and the indexed card.",
+      "costUsd": 0.44,
+      "explode": [
+        0,
+        1.45,
+        0
+      ],
+      "printable": true,
+      "orientation": "Roof on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 5612,
+        "stlBoundsMm": [
+          96.0,
+          58.0,
+          21.3
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 17.0
+    },
+    {
+      "id": "badge",
+      "name": "Instrument badge",
+      "hue": "#55b6d4",
+      "dimensionsMm": [
+        28.502,
+        19.502,
+        0.852
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Press-fits into the shallow recess with removable double-sided tape.",
+      "costUsd": 0.01,
+      "explode": [
+        -0.65,
+        1.5,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 444,
+        "stlBoundsMm": [
+          28.5,
+          19.5,
+          0.85
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 0.3
+    },
+    {
+      "id": "carrier",
+      "name": "Indexed card carrier",
+      "hue": "#55b6d4",
+      "dimensionsMm": [
+        69.003,
+        33.003,
+        4.303
+      ],
+      "layer": "Cartridge",
+      "material": "PLA",
+      "function": "The handle and index nicks let the operator present each dry reference zone to one detector.",
+      "costUsd": 0.09,
+      "explode": [
+        1.1,
+        0.5,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 1100,
+        "stlBoundsMm": [
+          69.0,
+          33.0,
+          4.3
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 3.3
+    },
+    {
+      "id": "bridge",
+      "name": "Optics cradle",
+      "hue": "#425960",
+      "dimensionsMm": [
+        28.003,
+        28.003,
+        9.855
+      ],
+      "layer": "Optics",
+      "material": "PLA",
+      "function": "Seats the #1334 board downward behind the round aperture. Secure to the hood underside using thin, insulated removable tape.",
+      "costUsd": 0.05,
+      "explode": [
+        0,
+        1,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 900,
+        "stlBoundsMm": [
+          28.0,
+          28.0,
+          9.85
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 1.8
+    },
+    {
+      "id": "reference-card",
+      "name": "Dry optical reference",
+      "hue": "#eadcbc",
+      "dimensionsMm": [
+        41.002,
+        17.802,
+        0.352
+      ],
+      "layer": "Cartridge",
+      "material": "Card stock",
+      "function": "Replaceable printed reference target. Optical density on the paper is the measured surrogate.",
+      "costUsd": 0.35,
+      "explode": [
+        1.4,
+        0.88,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "pico",
+      "name": "Raspberry Pi Pico",
+      "hue": "#2b986c",
+      "dimensionsMm": [
+        51.0,
+        21.0,
+        1.0
+      ],
+      "layer": "Electronics",
+      "material": "FR-4",
+      "function": "Reads RGBC over I\u00b2C and emits local measurement records over USB.",
+      "costUsd": 4,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "controller-ic",
+      "name": "RP2040 package",
+      "hue": "#252c39",
+      "dimensionsMm": [
+        9.001,
+        9.001,
+        1.001
+      ],
+      "layer": "Electronics",
+      "material": "Packaged IC",
+      "function": "Microcontroller package shown for placement context.",
+      "costUsd": 0,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "usb-port",
+      "name": "Micro USB receptacle",
+      "hue": "#aab9bd",
+      "dimensionsMm": [
+        6.721,
+        8.401,
+        2.601
+      ],
+      "layer": "Electronics",
+      "material": "Steel and polymer",
+      "function": "Low-voltage power and serial transport. The actual cable bend radius requires a fit check.",
+      "costUsd": 0,
+      "explode": [
+        -0.62,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "tcs34725",
+      "name": "Adafruit #1334 color sensor",
+      "hue": "#3b8299",
+      "dimensionsMm": [
+        20.441,
+        20.281,
+        1.551
+      ],
+      "layer": "Optics",
+      "material": "FR-4",
+      "function": "White LED and RGBC channels acquire the optical response at each index.",
+      "costUsd": 7.95,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "photodiode-package",
+      "name": "Optical detector package",
+      "hue": "#d9a36d",
+      "dimensionsMm": [
+        5.5,
+        4.6,
+        0.84
+      ],
+      "layer": "Optics",
+      "material": "Packaged IC",
+      "function": "RGB and broadband clear channels capture reflected light from the same spot.",
+      "costUsd": 0,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "fixture",
+      "name": "Benchtop mounting plate",
+      "hue": "#528397",
+      "dimensionsMm": [
+        104.016,
+        70.016,
+        4.016
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "Bolts to a benchtop motion fixture. The demonstrator is never worn.",
+      "costUsd": 0.43,
+      "explode": [
+        0,
+        -0.65,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 2140,
+        "stlBoundsMm": [
+          104.0,
+          70.0,
+          4.0
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 16.5
+    }
+  ],
+  "stationOrder": [
+    "kinetics",
+    "white"
+  ],
+  "pairwisePositiveVolumeCollisions": [],
+  "pairwisePairsChecked": 78,
+  "status": "Digitally checked \u00b7 physically untested",
+  "printBedMm": [
+    180,
+    180,
+    180
+  ],
+  "limits": "Under-0.02 mm\u00b3 overlaps are treated as numerical contact. B-rep validity and self-interference, STL manifold/orientation, print scale and modeled-part overlap are checked. An independent tessellated triangle self-intersection audit and cable installation paths need follow-up. Printer and material tolerances need a fit print.",
+  "cardPitchMm": 13,
+  "opticsGapMm": 6.989999999999999
+}

@@ -1,0 +1,624 @@
+[
+  {
+    "id": "glucotrace",
+    "name": "GlucoTrace",
+    "tagline": "A reference-normalized reader for enzyme color changes",
+    "application": "Glucose measurement research and diabetes-monitoring education",
+    "marker": "glucose",
+    "method": "Glucose oxidase-peroxidase colorimetric paper assay read by Raspberry Pi Pico + TCS34725 colour sensor in a fixed-geometry light-sealed hood; published smartphone readers are comparators only",
+    "problem": "Useful glucose monitoring requires a signal that remains interpretable despite drift, background and device variation. A classroom dry-card setup can isolate the readout problem.",
+    "beneficiary": "Students and teams developing low-cost optical systems for metabolic research.",
+    "intendedUse": "Compare calibration and quality checks using dry optical references under teacher supervision.",
+    "innovation": "A fixed detector and sliding printed reference share the same optical path. Compare a single read against a matched white- and dark-normalized read.",
+    "feasibility": "High for a functional dry-card reader. One detector, one zone and one white reference limit the number of mechanical and electrical dependencies.",
+    "limitations": "A reflectance match on printed cards cannot establish performance on a glucose assay. Sample matrix, enzyme response, interference and long-term drift require independent validation.",
+    "explanations": {
+      "beginner": "Certain enzymes can help turn glucose into a color signal. This reader uses dry printed cards to show how a reference measurement helps the electronics tell a real optical change from a lighting change.",
+      "technical": "In a published biological pathway, glucose oxidase recognizes glucose and its product drives a peroxidase-linked color change. The dry demonstration moves known printed levels and white under a single detector.",
+      "research": "The proposed reader tests fixed geometry, dark subtraction and same-path white correction against a conventional calibration. Evaluation should use independent print batches and acquisition sessions. Recognition kinetics, oxygen dependence, matrix effects and analytical sensitivity belong to separate assay validation."
+    },
+    "pathway": [
+      {
+        "title": "Biomarker",
+        "text": "Glucose is monitored in diabetes care. A reading needs validated context, timing and a suitable sample format."
+      },
+      {
+        "title": "Enzyme recognition",
+        "text": "Glucose oxidase catalyzes conversion of glucose, creating a reaction product that can support optical reporting."
+      },
+      {
+        "title": "Color signal",
+        "text": "A coupled peroxidase reaction changes a reporter’s optical response. The classroom reader substitutes matte printed tones."
+      },
+      {
+        "title": "Acquire counts",
+        "text": "The Pico reads red, green, blue and clear counts from one detector, first in dark and then with illumination."
+      },
+      {
+        "title": "Correct and estimate",
+        "text": "Subtract ambient signal, reference the white zone and compare the result against a dry-card calibration."
+      },
+      {
+        "title": "Quality and interpretation",
+        "text": "Withhold when the modeled or physical optical envelope fails. Report dry reference response and uncertainty."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Blank standard",
+        "text": "0 mM water blank on every card to detect background color and paper variation."
+      },
+      {
+        "title": "Reference patches",
+        "text": "Printed gray and color patches in every photo to normalize exposure and white balance."
+      },
+      {
+        "title": "Timed read",
+        "text": "Fixed development time with phone timer; late reads overdevelop and bias high."
+      },
+      {
+        "title": "Replicate dots",
+        "text": "Triplicate dots per level; discard cards with uneven wetting or shadows."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "Accu-Chek Active",
+        "comparison": "A commercial electrochemical glucose system uses an established clinical form factor. The studio explores an optical dry-reference readout and its calibration trade-offs.",
+        "url": "https://www.roche.com/"
+      },
+      {
+        "name": "FreeStyle Libre 3",
+        "comparison": "Abbott continuous sensor is a worn prescription device; GlucoTrace is a benchtop educational spot reader with no skin contact.",
+        "url": "https://www.freestyle.abbott/us-en/home.html"
+      },
+      {
+        "name": "Dexcom G7",
+        "comparison": "Dexcom is a regulated CGM with app alerts; GlucoTrace reports only an educational color estimate from sugar-water standards.",
+        "url": "https://www.dexcom.com/"
+      }
+    ],
+    "demo": {
+      "materials": [
+        "Printed matte dry optical cards",
+        "Indexed reader with Pico and Adafruit TCS34725",
+        "Notebook and exported bench capture"
+      ],
+      "steps": [
+        "Insert a numbered dark-to-light card and capture the signal zone and white zone sequentially.",
+        "Repeat on an independent print sheet and compare raw count drift with the normalized optical index.",
+        "Show how a clipped or ambient-contaminated reading can be withheld."
+      ],
+      "backup": "Open the clearly labeled GlucoTrace simulated replay or compare the printed levels by eye.",
+      "unproven": [
+        "Biological glucose response",
+        "Assay sensitivity and selectivity",
+        "Accuracy in a biological matrix",
+        "Performance across time and temperatures"
+      ]
+    },
+    "references": [
+      {
+        "title": "Paper-based glucose biosensing system utilizing a smartphone as a signal reader",
+        "authors": "Hyeong Jin Chun, Hyun C. Yoon, Yoo Min Park, Yong Duk Han and Yo Han Jang",
+        "date": "2014-09",
+        "doi": "10.1007/s13206-014-8308-7",
+        "url": "https://doi.org/10.1007/s13206-014-8308-7",
+        "note": "BioChip J 2014;8(3):218-226. Phone-coupled paper glucose system; comparator only - our build uses Pico + TCS34725."
+      },
+      {
+        "title": "Patterned paper as a platform for inexpensive, low-volume, portable bioassays",
+        "authors": "Martinez AW, Phillips ST, Butte MJ, Whitesides GM",
+        "date": "2007-02-26",
+        "doi": "10.1002/anie.200603817",
+        "url": "https://doi.org/10.1002/anie.200603817",
+        "note": "Angew Chem Int Ed 2007;46(8):1318-1320; PMID 17211899. Foundational patterned-paper platform including glucose demo."
+      },
+      {
+        "title": "Electrochemical detection for paper-based microfluidics",
+        "authors": "Dungchai W, Chailapakul O, Henry CS",
+        "date": "2009-07-15",
+        "doi": "10.1021/ac9007573",
+        "url": "https://doi.org/10.1021/ac9007573",
+        "note": "Anal Chem 2009;81(14):5821-5826; PMID 19485415. Paper microfluidic glucose model analyte."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "Pima Indians Diabetes Database (UCI)",
+        "url": "https://archive.ics.uci.edu/dataset/34/diabetes",
+        "license": "UCI ML Repository terms; check before redistribution",
+        "access": "Public download, 768 records",
+        "observations": 768,
+        "features": "8 clinical fields including glucose, BMI, age",
+        "target": "Binary diabetes outcome",
+        "method": "Serum measurements, not strip images",
+        "relevance": "Provides realistic glucose value ranges for setting educational thresholds; not used as device training labels",
+        "limitations": "No paired paper-strip images; demographic bias; serum values do not equal paper readout"
+      },
+      {
+        "name": "NHANES glucose and diabetes questionnaire data",
+        "url": "https://wwwn.cdc.gov/nchs/nhanes/",
+        "license": "U.S. public domain",
+        "access": "Public download by cycle",
+        "observations": "Thousands per cycle",
+        "features": "Fasting glucose, HbA1c, demographics",
+        "target": "Population glucose distributions",
+        "method": "Laboratory assays and survey",
+        "relevance": "Range priors for normal versus elevated glucose in educational materials",
+        "limitations": "No strip images; not a substitute for analytical validation"
+      }
+    ],
+    "safety": "Dry optical references only in this build. No blood, sharps, liquids or assay reagents.",
+    "surrogate": "Matte grayscale strip, unprinted white and printed ambient challenge reference.",
+    "readout": "Pico + TCS34725 RGB in fixed hood with reference-patch normalization; visual bands as backup; phone images are comparators only",
+    "readerHardware": {
+      "platform": "Raspberry Pi Pico",
+      "sensor": "TCS34725 colour sensor",
+      "geometry": "fixed-geometry light-sealed hood with LED",
+      "phoneRole": "Published phone-camera systems are comparators only; never our build"
+    }
+  },
+  {
+    "id": "ferriscope",
+    "name": "FerriScope",
+    "tagline": "Ferritin strip concept with inert color-ladder demo",
+    "application": "Iron-deficiency screening education and low-cost reader research",
+    "marker": "ferritin (iron stores)",
+    "method": "Concept device is a sandwich lateral-flow immunoassay with gold-nanoparticle labels read by Pico + TCS34725; classroom demo uses an inert dry dye-dot ladder, no antibodies or blood; published phone systems are comparators",
+    "problem": "Iron deficiency affects large populations but lab ferritin testing is centralized; students and screening programs need a safe way to study how quantitative strip readers work.",
+    "beneficiary": "School health programs and learners studying anemia screening workflows",
+    "intendedUse": "Educational prototype concept only; no diagnosis and no human-sample testing in this dossier",
+    "innovation": "Fixed-distance indexed strip reading checks the control zone before interpreting a change in test contrast. The proposed novelty is repeatable readout and quality handling.",
+    "feasibility": "High for dry strips with readable test and control patterns. Cartridge alignment and the detector footprint become the principal risks.",
+    "limitations": "A dry strip cannot model binding specificity, inflammation effects, collection variability or assay aging.",
+    "explanations": {
+      "beginner": "FerriScope reads a printed test band and a separate control band. A missing control is a reason to repeat a measurement.",
+      "technical": "In a real sandwich assay antibodies bind ferritin at two sites, and labeled particles create an optical line. The reader uses dry patterns to compare line and background contrast under fixed illumination.",
+      "research": "Test zone measurement independently of assay chemistry. Evaluate registration, dark current and spot footprint. Separate a no-control gate from low target contrast and compare a conventional control threshold with a grouped synthetic quality study."
+    },
+    "pathway": [
+      {
+        "title": "Biomarker",
+        "text": "Ferritin indicates iron stores and can also rise with inflammation."
+      },
+      {
+        "title": "Antibody recognition",
+        "text": "A sandwich assay uses distinct antibodies to capture and report a bound protein."
+      },
+      {
+        "title": "Optical transduction",
+        "text": "Labels at the test line change visible reflectance. An independent control line checks assay development."
+      },
+      {
+        "title": "Acquire zones",
+        "text": "Index the printed test, control and white zones through the fixed detector."
+      },
+      {
+        "title": "Correct both zones",
+        "text": "Reference line responses consistently and apply the control gate before estimating contrast."
+      },
+      {
+        "title": "Interpret scope",
+        "text": "Report dry optical contrast and invalid-control conditions. Interpretation of ferritin and iron status requires clinical context."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Blank lane",
+        "text": "Dye-free lane in every image to measure paper background."
+      },
+      {
+        "title": "Reference patches",
+        "text": "Gray and color patches for exposure normalization across phones."
+      },
+      {
+        "title": "Fixed timing",
+        "text": "Read dye dots dry at a fixed time; wet versus dry color differs."
+      },
+      {
+        "title": "Hook-effect card",
+        "text": "Include an over-range dot to teach that very high levels can misread without dilution logic."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "Bloom Diagnostics Ferritin Test",
+        "comparison": "Bloom offers a regulated capillary ferritin system; FerriScope attempts no blood measurement and teaches only the reader layer.",
+        "url": "https://www.bloomdiagnostics.com/"
+      },
+      {
+        "name": "AnemiaCheck Sanguina",
+        "comparison": "Sanguina estimates hemoglobin from nail images; FerriScope targets ferritin education with an inert ladder, not a hemoglobin estimate.",
+        "url": "https://www.sanguina.com/"
+      },
+      {
+        "name": "Siemens Atellica Ferritin assay",
+        "comparison": "Central-lab immunoassay with full validation; FerriScope is a classroom optical-quantification model with no clinical claims.",
+        "url": "https://www.siemens-healthineers.com/"
+      }
+    ],
+    "demo": {
+      "materials": [
+        "Printed matte dry optical cards",
+        "Indexed reader with Pico and Adafruit TCS34725",
+        "Notebook and exported bench capture"
+      ],
+      "steps": [
+        "Measure dry test/control patterns at fixed positions.",
+        "Repeat with a missing-control card and deliberate small offset.",
+        "Report test versus control contrast and which reads are invalid."
+      ],
+      "backup": "Use the ferritin card pattern legend or a labeled optical replay.",
+      "unproven": [
+        "Ferritin binding",
+        "Performance on real samples",
+        "Interpretation in inflammatory conditions"
+      ]
+    },
+    "references": [
+      {
+        "title": "ironPhone: Mobile device-coupled point-of-care diagnostics for assessment of iron status by quantification of serum ferritin",
+        "authors": "Balaji Srinivasan, Dakota O’Dell, Julia L. Finkelstein, Seoho Lee, David Erickson and Saurabh Mehta",
+        "date": "2018-01-15",
+        "doi": "10.1016/j.bios.2017.07.038",
+        "url": "https://doi.org/10.1016/j.bios.2017.07.038",
+        "note": "Biosens Bioelectron 2018;99:115-121; PMID 28750335. Phone-quantified serum ferritin; comparator only - our build uses Pico + TCS34725."
+      },
+      {
+        "title": "Rapid diagnostic testing platform for iron and vitamin A deficiency",
+        "authors": "Lu Z, ODell D, Srinivasan B, Rey E, Wang R, Vemulapati S, Mehta S, Erickson D",
+        "date": "2017-12-04",
+        "doi": "10.1073/pnas.1711464114",
+        "url": "https://doi.org/10.1073/pnas.1711464114",
+        "note": "Proc Natl Acad Sci USA 2017;114(51):13513-13518; PMID 29203653 (TIDBIT). Multiplex ferritin/CRP platform; paired-interpretation rationale."
+      },
+      {
+        "title": "Using Capillary Whole Blood to Quantitatively Measure Ferritin: A Validation Trial of a Point-of-Care System",
+        "authors": "Fiddler JL, McBurney MI, Haas JD",
+        "date": "2023-03-07",
+        "doi": "10.3390/nu15061305",
+        "url": "https://doi.org/10.3390/nu15061305",
+        "note": "Nutrients 2023;15(6):1305; PMID 36986035 (IronScan). Primary capillary-blood ferritin validation; replaces review with primary work."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "NHANES iron and ferritin laboratory data",
+        "url": "https://wwwn.cdc.gov/nchs/nhanes/",
+        "license": "U.S. public domain",
+        "access": "Public download by cycle",
+        "observations": "Thousands per cycle",
+        "features": "Ferritin, hemoglobin, transferrin saturation, CRP, demographics",
+        "target": "Population iron-status distributions",
+        "method": "Laboratory assays and survey",
+        "relevance": "Range priors for educational thresholds and CRP-confounding lessons",
+        "limitations": "No strip images; laboratory values only"
+      }
+    ],
+    "safety": "Dry printed stripes only. No serum, blood, clinical strips or reagents.",
+    "surrogate": "Matte stripe cards with present, absent and shifted control patterns.",
+    "readout": "Pico + TCS34725 line-intensity with blank subtraction and reference-patch normalization; by-eye banding as backup; phone quantification is a comparator only",
+    "readerHardware": {
+      "platform": "Raspberry Pi Pico",
+      "sensor": "TCS34725 colour sensor",
+      "geometry": "fixed-geometry light-sealed hood with LED",
+      "phoneRole": "Published phone-camera systems are comparators only; never our build"
+    }
+  },
+  {
+    "id": "nephroratio",
+    "name": "NephroRatio",
+    "tagline": "Paired albumin-creatinine optical ratio reader with Pico sensor",
+    "application": "Kidney-risk education using albumin-to-creatinine ratio logic",
+    "marker": "urine albumin and creatinine ratio (ACR)",
+    "method": "Albumin affinity capture plus enzymatic creatinine recognition, with sequential optical channels",
+    "problem": "Single-analyte urine dipsticks miss dilution effects; ratio logic matters for kidney screening but is hard to teach without human urine.",
+    "beneficiary": "Learners and community screening-education programs studying kidney health workflows",
+    "intendedUse": "Educational ratio-reader model only; not for diagnosis or monitoring",
+    "innovation": "Index two independent read zones and quantify the influence of a weak denominator before displaying a paired index. Both measurements share one detector and white reference.",
+    "feasibility": "Moderate. The two indexed zones and calibration order can be built with the common detector. Assay transfer remains a separate research gap.",
+    "limitations": "Albumin and creatinine optical responses need separate calibration; ratios amplify denominator errors. A printed reference ratio has no clinical unit.",
+    "explanations": {
+      "beginner": "Kidney screening can compare albumin with creatinine to account for dilution. NephroRatio teaches why the ratio is less trustworthy when either reading is weak.",
+      "technical": "An albumin-binding reporter can create the first optical signal. An independent creatinine enzyme cascade can drive a second reporter. The teacher-supervised bench measures two printed spots instead.",
+      "research": "Evaluate independent response curves and the impact of common-mode optical perturbations. Propagate uncertainty, guard against a small denominator, and preserve separate per-channel outputs. Quantitative clinical translation would require matrix and independent reference validation."
+    },
+    "pathway": [
+      {
+        "title": "Paired markers",
+        "text": "Urinary albumin and creatinine are used together to represent albumin relative to urine concentration."
+      },
+      {
+        "title": "Independent recognition",
+        "text": "An affinity reagent binds albumin in one zone. Creatinine recognition starts with an appropriate enzyme cascade in the other."
+      },
+      {
+        "title": "Separate optical reporters",
+        "text": "The two zones each produce an optical response. Filled spots in the dry holder represent each zone independently."
+      },
+      {
+        "title": "Index sequentially",
+        "text": "Record the albumin-equivalent dry zone, creatinine-equivalent zone and white with one detector."
+      },
+      {
+        "title": "Estimate a paired index",
+        "text": "Calibrate each output independently and propagate uncertainty through the ratio."
+      },
+      {
+        "title": "Withhold weak-denominator ratios",
+        "text": "A very weak denominator can make the reported ratio unstable. Show the individual channels and guard status."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Dilution pair",
+        "text": "Every drill includes a concentrated and dilute pairing of the same albumin level."
+      },
+      {
+        "title": "Reference patches",
+        "text": "Gray and color patches in-frame for white-balance correction."
+      },
+      {
+        "title": "Timed imaging",
+        "text": "Fixed development and imaging time because Jaffe-type color keeps evolving."
+      },
+      {
+        "title": "Blank pads",
+        "text": "Unspotted pads to track paper and lighting background."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "Siemens Clinitek Status",
+        "comparison": "Regulated urine analyzer with ACR strips; NephroRatio is an educational paired-imaging model with no urine measurement.",
+        "url": "https://www.siemens-healthineers.com/"
+      },
+      {
+        "name": "Healthy.io Minuteful Kidney",
+        "comparison": "FDA-cleared home ACR kit with phone guidance; NephroRatio teaches ratio logic with surrogates and makes no clinical result.",
+        "url": "https://www.healthy.io/"
+      },
+      {
+        "name": "Roche Urisys 1100",
+        "comparison": "Clinic reflectance meter for urine strips; NephroRatio is a benchtop phone-imaging lesson without analyzers or samples.",
+        "url": "https://www.roche.com/"
+      }
+    ],
+    "demo": {
+      "materials": [
+        "Printed matte dry optical cards",
+        "Indexed reader with Pico and Adafruit TCS34725",
+        "Notebook and exported bench capture"
+      ],
+      "steps": [
+        "Use independent printed levels for each of the two zones.",
+        "Capture albumin-equivalent, creatinine-equivalent and white sequentially.",
+        "Compare paired values and show the twin’s weak-denominator guard."
+      ],
+      "backup": "Replay a labeled pair and compare its ratio with the printed ratio wheel.",
+      "unproven": [
+        "Clinical ACR calibration",
+        "Assay specificity and cross-reactivity",
+        "Independent optical linearity",
+        "Physical error propagation"
+      ]
+    },
+    "references": [
+      {
+        "title": "MyACR: A Point-of-Care Medical Device for Determination of Albumin–Creatinine Ratio (uACR) in Random Urine Samples as a Marker of Nephropathy",
+        "authors": "Muhamad N, Youngvises N, Plengsuriyakarn T, Meesiri W, Chaijaroenkul W, Na-Bangchang K",
+        "date": "2024-08-06",
+        "doi": "10.3390/diagnostics14161702",
+        "url": "https://doi.org/10.3390/diagnostics14161702",
+        "note": "MyACR is a portable spectrophotometric comparator. It used TBPB dye binding for albumin and Jaffé colorimetry for creatinine. The lab comparator used an immune-based assay."
+      },
+      {
+        "title": "Smartphone-Assisted Protein to Creatinine Ratio Determination on a Single Paper-Based Analytical Device",
+        "authors": "Izabela Lewińska, Karolina Kurdziałek and Łukasz Tymecki",
+        "date": "2021-10-17",
+        "doi": "10.3390/molecules26206282",
+        "url": "https://doi.org/10.3390/molecules26206282",
+        "note": "Molecules 2021;26:6282; PMID 34684863. Paired TBPB albumin-affinity with creatinine readout on paper; design background for albumin-affinity choice."
+      },
+      {
+        "title": "A Microfluidic Paper-based Analytical Device for Simultaneous Measurement of Albumin, Creatinine and Uric Acid in Urine based on Standard Addition Method",
+        "authors": "Wisaichon W, Choengchan N, Praditweangkum W",
+        "date": "2023-11-10",
+        "doi": "10.55003/cast.2023.259364",
+        "url": "https://doi.org/10.55003/cast.2023.259364",
+        "note": "Curr Appl Sci Technol 2023. Concurrent albumin/creatinine/uric-acid paper device; multianalyte ratio background."
+      },
+      {
+        "title": "A facile low-cost enzymatic paper-based assay for the determination of urine creatinine",
+        "authors": "Talalak K, Noiphung J, Songjaroen T, Chailapakul O, Laiwattanapaisal W",
+        "date": "2015-11-01",
+        "doi": "10.1016/j.talanta.2015.07.040",
+        "url": "https://doi.org/10.1016/j.talanta.2015.07.040",
+        "note": "Talanta 2015;144:915-921; PMID 26452908. Direct primary for enzymatic creatinine (creatininase/creatinase/sarcosine oxidase/HRP) supporting our chosen build chemistry."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "NHANES kidney and albumin-creatinine data",
+        "url": "https://wwwn.cdc.gov/nchs/nhanes/",
+        "license": "U.S. public domain",
+        "access": "Public download by cycle",
+        "observations": "Thousands per cycle",
+        "features": "Urine albumin, urine creatinine, ACR, eGFR, demographics",
+        "target": "Population ACR distributions",
+        "method": "Laboratory assays and survey",
+        "relevance": "Range priors for teaching dilution correction; no device labels",
+        "limitations": "No paired strip images; lab values only"
+      }
+    ],
+    "safety": "Dry optical pairs and white card only. No urine, biological samples or reagents.",
+    "surrogate": "Two independent matte pigment levels and an unprinted white zone.",
+    "readout": "Pico + TCS34725 single-frame paired-pad readout with reference normalization and hand-computed ratio index; phone imaging is a comparator only",
+    "readerHardware": {
+      "platform": "Raspberry Pi Pico",
+      "sensor": "TCS34725 colour sensor",
+      "geometry": "fixed-geometry light-sealed hood with LED",
+      "phoneRole": "Published phone-camera systems are comparators only; never our build"
+    }
+  },
+  {
+    "id": "lactapatch",
+    "name": "LactaPatch",
+    "tagline": "Benchtop sweat-lactate wearable form, no skin contact",
+    "application": "Athletic and exertion education with a wearable-shaped benchtop reader",
+    "marker": "lactate",
+    "method": "Lactate oxidase-linked optical sensing concept, modeled on a fixed bench fixture",
+    "problem": "Sweat lactate reflects exertion but wearables need sweat-rate, evaporation, and calibration handling; learners need a safe way to study the signal chain without wearing sensors or collecting sweat.",
+    "beneficiary": "Students and coaches learning how wearable sweat signals depend on fluid handling and calibration",
+    "intendedUse": "Benchtop educational model only; never worn on skin and not for training or medical decisions",
+    "innovation": "A fixture-mounted wearable form uses indexed cards to examine timing, response lag and motion sensitivity before considering a wearable research study.",
+    "feasibility": "Moderate on a bench. A fitted base and a fixed card path control geometry. The sensor uses dry timestamps and reference colors.",
+    "limitations": "Sweat lactate is affected by metabolism and collection dynamics. A direct relationship to blood lactate or disease outcomes cannot be assumed.",
+    "explanations": {
+      "beginner": "A wearable-shaped reader stays on the bench. Switch dry cards and see how the timing of a changing signal affects the result.",
+      "technical": "Lactate oxidase recognizes lactate, producing a reaction product that an optical reporter can read. We use timed dry card changes to study signal lag and noise safely.",
+      "research": "Compare delayed, transport-limited toy response against simple fixed-delay and kinetic estimators. Vary position while keeping the underlying dry reference fixed. On-body transport, sweat rate and biological validity remain external."
+    },
+    "pathway": [
+      {
+        "title": "Biomarker rationale",
+        "text": "Sweat lactate is investigated as a noninvasive metabolic signal. Its relationship to disease state is exploratory."
+      },
+      {
+        "title": "Enzyme recognition",
+        "text": "Lactate oxidase recognizes lactate. Transport through a sampling layer can affect how quickly substrate reaches recognition."
+      },
+      {
+        "title": "Report the optical change",
+        "text": "A proposed optical label reports enzyme activity over time. Numbered dry cards model the trajectory without fluids."
+      },
+      {
+        "title": "Capture bench sequence",
+        "text": "The fixed Pico assembly captures optical signals at the card timepoints, with no person wearing the instrument."
+      },
+      {
+        "title": "Estimate timing behavior",
+        "text": "Compare endpoint and slope or lag estimates with the known order of the dry references."
+      },
+      {
+        "title": "Scope and quality",
+        "text": "Report optical response lag and relative variance. The bench setup supports no interpretation of physiological lactate."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Unworn rule",
+        "text": "Patch never contacts skin; tested flat on the bench with gloves."
+      },
+      {
+        "title": "Metered drops",
+        "text": "Fixed micropipette or dropper volume per test; volume changes are logged as variables."
+      },
+      {
+        "title": "Reference patches",
+        "text": "Color and gray patches in every frame for lighting normalization."
+      },
+      {
+        "title": "Evaporation timer",
+        "text": "Fixed imaging time after dosing; re-image to show drift rather than reporting drifting values."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "Abbott Lingo",
+        "comparison": "Consumer continuous glucose/ketone wearable worn on body; LactaPatch is never worn and estimates nothing physiological.",
+        "url": "https://www.hellolingo.com/"
+      },
+      {
+        "name": "Nix Biosensors sweat patch",
+        "comparison": "Single-use sweat-rate and electrolyte patch for athletes; LactaPatch models only benchtop dose response with surrogates.",
+        "url": "https://www.nixbiosensors.com/"
+      },
+      {
+        "name": "Eccrine Systems sweat sensing",
+        "comparison": "Commercial sweat-sensing development platform; LactaPatch is a classroom form-and-reader lesson with no sweat collection.",
+        "url": "https://www.eccrinesystems.com/"
+      }
+    ],
+    "demo": {
+      "materials": [
+        "Printed matte dry optical cards",
+        "Indexed reader with Pico and Adafruit TCS34725",
+        "Notebook and exported bench capture"
+      ],
+      "steps": [
+        "Attach the device to its fixture and place all references on the bench.",
+        "Capture premarked timepoints using numbered dry cards.",
+        "Compare a stable reference with a deliberately shifted card."
+      ],
+      "backup": "Use the saved dry optical sequence labeled as simulated, with printed timestamps.",
+      "unproven": [
+        "On-body operation",
+        "Sweat transport and analytical selectivity",
+        "Relationship to blood measurements"
+      ]
+    },
+    "references": [
+      {
+        "title": "Lactate Biosensing for Reliable On-Body Sweat Analysis",
+        "authors": "Xing Xuan, Clara Pérez-Ràfols, Chen Chen, Maria Cuartero and Gastón A. Crespo",
+        "date": "2021-07-06",
+        "doi": "10.1021/acssensors.1c01009",
+        "url": "https://doi.org/10.1021/acssensors.1c01009",
+        "note": "ACS Sens 2021; PMID 34228919. Lactate biosensing for on-body sweat analysis; comparator - our work is benchtop dry-form only with Pico readout."
+      },
+      {
+        "title": "Fully integrated wearable sensor arrays for multiplexed in situ perspiration analysis",
+        "authors": "Gao W, Emaminejad S, Nyein HYY, Challa S, Chen Q, Peck A, Fahad HM, Ota H, Shiraki H, Kiriya D, Lien DH, Brooks GA, Davis RW, Javey A",
+        "date": "2016-01-27",
+        "doi": "10.1038/nature16521",
+        "url": "https://doi.org/10.1038/nature16521",
+        "note": "Nature 2016;529:509-514; PMID 26819044. Multiplexed perspiration sensor arrays; wearable comparator, never worn in this dossier."
+      },
+      {
+        "title": "Organic electrochemical transistor incorporating an ionogel as a solid state electrolyte for lactate sensing",
+        "authors": "Dion Khodagholy, Vincenzo F. Curto, Kevin J. Fraser, Moshe Gurfinkel, Robert Byrne, Dermot Diamond, George G. Malliaras, Fernando Benito-Lopez and Roisin M. Owens",
+        "date": "2012",
+        "doi": "10.1039/C2JM15716K",
+        "url": "https://doi.org/10.1039/C2JM15716K",
+        "note": "J Mater Chem 2012. Ionogel OECT lactate sensing mechanism background; not replicated here."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "Sweat-sensor benchtop calibration set (to be collected in-lab)",
+        "url": "https://www.physionet.org/",
+        "license": "In-lab synthetic surrogate data; no human subjects",
+        "access": "Local collection: metered surrogate drops with phone images",
+        "observations": "Planned 100+ images across volumes and times",
+        "features": "Drop volume, wait time, lighting, phone model, patch ID",
+        "target": "Ladder level from preparation record",
+        "method": "Bench photography of surrogate drops",
+        "relevance": "Teaches calibration and fluid-handling effects without sweat",
+        "limitations": "Surrogate only; no physiological inference"
+      },
+      {
+        "name": "PhysioNet wearable and exertion reference data",
+        "url": "https://www.physionet.org/",
+        "license": "PhysioBank terms per dataset",
+        "access": "Public download",
+        "observations": "Varies by dataset",
+        "features": "Heart rate, activity, timing",
+        "target": "Exertion context only",
+        "method": "Wearable recordings",
+        "relevance": "Context for exertion lessons; not lactate labels",
+        "limitations": "No paired sweat-lactate strip images"
+      }
+    ],
+    "safety": "Bench fixture only. No body contact or biological materials.",
+    "surrogate": "Numbered dry optical ramps on a fixed, unworn fixture.",
+    "readout": "Pico + TCS34725 image of sensing window versus printed ladder with volume and timing logged; by-eye bands as backup; phone/wearable readouts are comparators only",
+    "readerHardware": {
+      "platform": "Raspberry Pi Pico",
+      "sensor": "TCS34725 colour sensor",
+      "geometry": "fixed-geometry light-sealed hood with LED",
+      "phoneRole": "Published phone-camera systems are comparators only; never our build"
+    }
+  }
+]

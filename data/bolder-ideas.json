@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ratiolock",
+    "name": "RatioLock",
+    "base": "nephroratio",
+    "verdict": "My pick to pursue",
+    "title": "Make the judge break the ratio",
+    "look": "A vertical cartridge has two visible tracks and a mechanical result window. Two oversized signal bars rise beside it. When a reference fails, the window closes and shows the reason.",
+    "moment": "Give the judge a matching pair, a fainter clean pair, and a pair with a nearly missing denominator. The first two cards should retain a similar dry ratio. The third can make a basic calculator produce a dramatic number. RatioLock shows the two underlying readings and withholds that result.",
+    "build": "Prototype the interaction on the existing two-zone Pico reader with independently printed dry cards. Give the result window a manual paper version as a backup. Add an electronic indicator or physical shutter after the optical test passes.",
+    "prove": "Compare a plain ratio with a ratio plus a reliability check. Blind the cards across two independent print batches. Count ordinary pairs retained, weak pairs rejected and good pairs accidentally withheld. Show channel repeatability and one failure.",
+    "trap": "Comparable printed ratios are design targets until measured. A dry ratio supports a reader-engineering demonstration. It has no clinical units or diagnostic interpretation.",
+    "defense": "Why does the second measurement change whether you trust the first? Can your system reject weak results without rejecting useful ones?"
+  },
+  {
+    "id": "false-twins",
+    "name": "False Twins",
+    "base": "tearprism",
+    "verdict": "Best visual reveal",
+    "title": "Two cards that fool the same reader",
+    "look": "A backlit cutaway shows a three-position scan. A clean center mark and two edge artifacts are hidden beneath identical covers. The display reveals their three traces side by side.",
+    "moment": "Two dry cards produce approximately the same single summary reading. The judge slides both through an indexed tray. One has a centered pattern and one has damage-like marks at the edges. Only the spatial trace tells them apart.",
+    "build": "Use TearPrism's indexed tray and one detector. Print centered and edge-marked patterns, then characterize which pairs actually overlap under a plain one-number read. Add a large, tactile positioning indicator.",
+    "prove": "Blind which card is which, including deliberately shifted cards. Compare a one-number rule against the three-position rule and publish errors for both. Include cards that fool both methods.",
+    "trap": "The big reveal depends on stable alignment and demonstrably overlapping summary readings. Printed patterns cannot verify MMP-9 binding.",
+    "defense": "What information does one optical number throw away? How do you know the difference came from the pattern rather than the tray?"
+  },
+  {
+    "id": "nightshift",
+    "name": "Night Shift",
+    "base": "glucotrace",
+    "verdict": "Best lower-risk entry",
+    "title": "Make the room the opponent",
+    "look": "A small rail carries the same card through an adjustable tabletop hood. Two vertical traces show the uncorrected and corrected readings in real time. A physical dial lets the judge introduce light leakage from a low-voltage lamp.",
+    "moment": "Ask which line they expect to move. The judge changes the light while the card stays in place, then flips to an unseen dry card. The corrected read should move less for a lighting change and still tell the new card apart.",
+    "build": "Use the GlucoTrace reader, a matte strip, its white reference and a teacher-supervised dry tabletop lighting setup. Use a marked cover position if a lamp is impractical or venue power is unavailable.",
+    "prove": "Repeat under multiple predefined lighting conditions and separately printed cards. Compare amplitude of lighting-induced changes and separation between cards. Show a condition where correction fails, such as glare, with its label.",
+    "trap": "Light correction is familiar. An eye-catching display only helps if the team shows its correction works under disturbances the calibration never saw.",
+    "defense": "Would your reference suppress a real change too? What evidence shows that useful signal survives the correction?"
+  },
+  {
+    "id": "strip-detective",
+    "name": "Strip Detective",
+    "base": "ferriscope",
+    "verdict": "Best simple hands-on game",
+    "title": "A stronger line can still be the wrong answer",
+    "look": "A slim strip reader has two labeled windows and three mystery cards on stands. Oversized test and control indicators light up beside a transparent strip diagram.",
+    "moment": "The judge picks which card looks strongest, then runs all three. A dark printed test line with no control fails. A faint one with a good control remains interpretable. A third card has a shifted control the reader has to distinguish from a missing one.",
+    "build": "Use the dry FerriScope tray with printed strip patterns and an enlarged test/control diagram. Keep all test materials dry and label the striped cards as references.",
+    "prove": "Compare a test-intensity rule against a rule that first checks the control region. Repeat across stripe widths and two print batches. Report valid reads withheld and invalid reads accepted.",
+    "trap": "Learning that control lines matter is established. Your contribution is a clear experiment showing whether the reader reliably identifies representative faults.",
+    "defense": "What does a control line verify, and what can still go wrong when that control passes?"
+  },
+  {
+    "id": "conflicting-evidence",
+    "name": "Conflicting Evidence",
+    "base": "triagearray",
+    "verdict": "Best scientific discussion",
+    "title": "Show the clue a single score hides",
+    "look": "The display presents two independently readable zones and a removable control panel. A window flips between a single score and both original readings.",
+    "moment": "Give the judge two dry cards that appear similar under a single combined score. One card has two moderate zones. The other has one strong and one weak zone. Make the judge decide which displays preserve enough information to interpret what happened.",
+    "build": "Use the existing sequential tray with independent printed zones and a control. Keep the interface limited to independent signal readings and an optical quality check. Present the proposed role of inflammatory markers with a literature diagram.",
+    "prove": "Blind balanced, discordant, shifted and missing-control cards. Compare a one-number summary against a per-zone display plus a quality check. Track whether each method preserves the known condition label.",
+    "trap": "People can confuse the inflammation use case with an infection classifier. The demonstrator shows optical agreement and disagreement.",
+    "defense": "Why keep both original readings visible? Can a strong first zone make the second zone appear stronger just because of optical spillover?"
+  }
+]

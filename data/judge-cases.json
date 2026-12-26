@@ -1,0 +1,86 @@
+{
+  "glucotrace": {
+    "position": "Strongest first build",
+    "pitch": "Can a low-cost optical reader tell the difference between a changed signal and changed lighting?",
+    "experience": "A compact reader sits between a glucose-enzyme diagram and a two-column results chart. The judge checks a dry card twice, then compares the raw read with the reference-corrected read after the lighting changes. The chart can do the same job when the display is unpowered.",
+    "edge": "Diabetes monitoring gives the project an immediate purpose. The simplest build in the studio supports a controlled comparison the team can collect, explain and replay. The design contribution is the optical reference and quality check.",
+    "display": "One marked card slot and one before-and-after chart make the interaction clear. Explain how a failed read could lead to a misleading result, and compare reusable-reader cost and material use with disposable references.",
+    "portfolio": "Show the proposed recognition-to-color pathway, a commercial comparator, a student-drawn optical geometry, and paired raw/corrected readings from a print batch held out of calibration.",
+    "interview": "Explain why the reference helps with lighting and why it cannot fix enzyme or sample interference. Be ready to explain one trial in which the correction failed.",
+    "risk": "Glucose meters are familiar. A strip and sensor alone make a weak originality case, and a dry card only tests the reader.",
+    "gate": "Try the same cards in normal and changed lighting. Advance this concept if the correction reduces the optical error on held-out cards and the benefit is still visible after reseating.",
+    "figure": "Paired plot of raw versus corrected optical error by lighting condition, with failures and repeats visible."
+  },
+  "ferriscope": {
+    "position": "Clearest invalid-test interaction",
+    "pitch": "Can a reader tell a faint test stripe from a test that failed to run?",
+    "experience": "A slim reader and a large strip cross-section show the test, control and white zones. The judge compares a faint printed stripe with a visible control against a stronger stripe whose control is missing. The missing control produces a repeat message.",
+    "edge": "The interaction teaches an important diagnostic principle in seconds. The project can earn its differentiation by quantifying control-line rejection instead of relying on a subjective visual reading.",
+    "display": "Set two cards side by side with a one-sentence lesson about valid and invalid results. Explain how a readable quality warning helps different users and who bears the cost of a repeat.",
+    "portfolio": "Document antibody capture as the proposed mechanism, cite a ferritin comparator, and report valid, missing and shifted control cases from blinded printed strips across batches.",
+    "interview": "Explain what the control line verifies, what it leaves unknown, and why inflammation complicates interpretation of clinical ferritin.",
+    "risk": "An RGB reading alone resembles existing strip readers. Reading narrow bands may also be harder than the digital model suggests.",
+    "gate": "Advance if the reader distinguishes genuinely faint dry test patterns with valid controls from missing-control patterns across printed batches. Log every wrong call.",
+    "figure": "A table of known strip states against the reader’s valid, repeat and withheld outcomes."
+  },
+  "nephroratio": {
+    "position": "Highest competitive upside",
+    "pitch": "When should a kidney screening reader refuse to calculate a ratio?",
+    "experience": "A paired-zone cartridge and a small ratio wheel sit next to the kidney-marker diagram. The judge compares a normal dry card with a card whose creatinine-equivalent zone is weak. The display shows both signals, then shows why the second ratio is withheld.",
+    "edge": "A direct disease link, two recognition mechanisms and a visible failure state make a strong story. The team can defend an engineering decision with data and math. This is the entry I would take if both channels prove repeatable.",
+    "display": "Give the judge two cards and one rule for interpreting the ratio. Explain the consequences of false reassurance, how one reader can be reused, and what a limited screening tool could and could not establish.",
+    "portfolio": "Keep calibration and error plots for the two dry channels separate. Show a known-pair table, the rationale for the denominator guard, and held-out results for both ordinary and deliberately weak pairs.",
+    "interview": "Explain why the denominator helps account for dilution, why small denominators amplify error, and why this dry reference index carries no clinical units.",
+    "risk": "If either channel varies enough between repeats to change the result, the ratio becomes a presentation trick instead of a supported design decision.",
+    "gate": "Advance ahead of GlucoTrace only if both channels reproduce across separate card batches and the guard catches weak-denominator cards without routinely withholding good pairs.",
+    "figure": "Two calibration plots and a small comparison of expected versus observed dry ratio, including withheld cases."
+  },
+  "lactapatch": {
+    "position": "Best time-response demonstration",
+    "pitch": "How much of a changing optical signal comes from timing or motion?",
+    "experience": "A wearable-shaped enclosure stays bolted to a benchtop fixture. The judge advances a numbered dry card sequence, then compares a prompt response with a delayed or displaced one. A short trace marks when the card changed and when the reader recognized the change.",
+    "edge": "It makes response lag and position noise easy to see. The physical form draws attention, while the comparison between stable and disturbed reads supplies the engineering substance.",
+    "display": "Use a big time axis and two marked events. Explain the wearability trade-offs and why reporting a misleading health measurement would matter.",
+    "portfolio": "Record known card-change times, same-card controls and deliberate offsets. Compare a simple endpoint with a timing estimate across separate runs. Cite research on sweat lactate and explain its limitations.",
+    "interview": "Distinguish a moving card, optical lag and biological sensing lag. Explain why sweat lactate does not establish blood lactate or a disease state.",
+    "risk": "The theme connection is weaker than the kinetic demonstration. An attractive wearable will not supply missing evidence about disease monitoring.",
+    "gate": "Advance only if repeatable bench traces distinguish the timing effect from shifting the card and the judge-facing disease application is grounded in credible sources.",
+    "figure": "Repeated traces aligned to a known change event, with the observed timing spread and a motion-only comparison."
+  },
+  "triagearray": {
+    "position": "Strongest independent-channel story",
+    "pitch": "What should a two-marker reader do when its channels disagree?",
+    "experience": "A wider cartridge indexes two proxy marker spots, a blank and a white reference. The judge tries one clean card and one deliberately discordant card. The display keeps both readings visible and asks for a repeat when a control is missing.",
+    "edge": "The display shows why a single summary score can hide disagreement. It offers a credible opportunity to compare a transparent rule with a more complex method and to defend whichever is simpler and reliable.",
+    "display": "Lay out the two channels side by side and use a separate control indicator. Tie the value to clarity and the cost of mistakes in interpreting a future result.",
+    "portfolio": "Use blinded single-zone, two-zone, discordant and missing-control dry cards. Account for spillover and compare the model with a fixed rule on held-out cards.",
+    "interview": "Explain why research uses distinct immune markers, why disagreement is informative, and why this demonstrator provides no infection classification or triage advice.",
+    "risk": "A complex dashboard can obscure the scientific question. One optical detector indexes multiple positions, so misalignment can make the channel disagreement artificial.",
+    "gate": "Advance only once an isolated stripe can be detected without moving the other reading and the system reliably identifies a missing control.",
+    "figure": "A blinded per-zone outcome matrix with erroneous calls, missing-control flags and any measured spillover."
+  },
+  "histaguard": {
+    "position": "Strongest prevention story",
+    "pitch": "Can a simple optical reader distinguish a real pattern from a misleading background?",
+    "experience": "Numbered dry cards show a clean sequence, then a second sequence with a background shift. The judge compares an endpoint number with the change along the sequence. A small panel connects the readout idea to research on preventing scombroid illness.",
+    "edge": "A practical prevention question and affordable hardware can make a compelling community-impact narrative. Showing where an endpoint rule breaks gives the display a concrete scientific comparison.",
+    "display": "Use two numbered sequences with a plain-language risk statement. Explain supply-chain and waste trade-offs and why a misleading result could cause false reassurance or unnecessary disposal.",
+    "portfolio": "Describe the published recognition mechanism and clearly separate it from the dry printed sequence. Use fixed and shifted background cards to compare endpoint and sequence-based optical behavior.",
+    "interview": "Explain what an interference control proves about the reader and why it cannot establish the safety of food.",
+    "risk": "The device is framed around hazard detection and prevention. That fits the theme less directly than monitoring a biomarker linked to disease.",
+    "gate": "Advance only if the chapter advisor agrees the prevention framing fits and the dry comparison produces a clear, repeatable outcome.",
+    "figure": "A side-by-side endpoint versus sequence comparison for normal and shifted-background dry cards."
+  },
+  "tearprism": {
+    "position": "Most visually distinctive",
+    "pitch": "Can a reader distinguish a centered signal from a scratch or stray glare?",
+    "experience": "A sliding tray exposes three marked optical positions under a cutaway window. The judge compares a centered dry pattern with a similar-looking card marked off to one side. Three bars explain why the reader trusts one pattern and withholds the other.",
+    "edge": "The moment of discovery is memorable. Spatial comparison gives the design a visible reason to exist and makes an excellent creativity and interactivity case when the mechanics work reliably.",
+    "display": "Align the cutaway, three-position indicator and side-by-side dry patterns. Explain how avoiding an artifact could matter in a future eye-health device and what the present proxy actually represents.",
+    "portfolio": "Compare center-only and center-plus-edge rules using blinded centered, shifted and edge-marked cards. Preserve the CAD tolerances, index errors and failed trials.",
+    "interview": "Explain why a center-only read can be fooled and how optical pattern rejection differs from capturing the proposed MMP-9 biomarker.",
+    "risk": "Mechanical tolerance and software integration are the hardest of the seven. If one sensor averages the center and edge together, the standout interaction disappears.",
+    "gate": "Advance only if repeated scans resolve the three positions consistently and a position-aware rule improves on one centered reading on held-out patterns.",
+    "figure": "Three-position scans of centered and edge-marked dry cards, with error rates for the center-only and spatial rules."
+  }
+}

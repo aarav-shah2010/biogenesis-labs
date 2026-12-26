@@ -1,0 +1,83 @@
+[
+  {
+    "id": "aerobranch",
+    "name": "AeroBranch",
+    "tagline": "A dry bifurcating airway phantom that shows why flow rate changes where inhaled particles go",
+    "category": "benchtop airway phantom",
+    "user": "Students learning inhaled-therapy physics and sensor fusion",
+    "problem": "Inhaler technique strongly changes lung deposition, yet flow, obstruction, and deposition are invisible during teaching. Typical classroom demos use a single flow number and cannot show branching asymmetry.",
+    "mechanism": "Sealed transparent Y-branch phantom with fan-driven dry room air, interchangeable constriction inserts, differential pressure taps at each branch, MEMS microphone for flow acoustics, and LED plus photodiode transmission across sealed mesh filter discs of known optical density. Three modalities are logged together: branch pressures, acoustic flow band energy, and optical obscuration shift when a disc grade is changed. No aerosols are released, no powders are puffed, no breath is blown into the device, and all discs remain sealed inside the chamber.",
+    "impact": "Makes inertial impaction versus flow-rate intuition tangible. Learners can hear and measure fast versus slow dry flow, then see asymmetric branch pressures and optical change when one branch is narrowed, motivating why technique coaching and spacer or chamber design are studied in respiratory care literature. Educational signal-physics demonstrator only; no diagnostic or therapeutic claim.",
+    "prior": "Newman 1985 review of aerosol deposition: typically about 10 percent of a metered-dose inhaler dose reaches the lungs, governed by impaction and sedimentation, inhalation mode, particle size, and obstruction; correct slow deep inhalation with breath-hold improves deposition and many patients have poor technique.",
+    "difference": "Prior work reports in vivo radiotracer deposition. This exhibit inverts the approach: a fully dry sealed bifurcation with no drug, no tracer, and no human airway, combining pressure, acoustic, and optical channels to teach flow-distribution reasoning rather than measuring deposition.",
+    "exhibit": "Judge selects a constriction insert and a fan speed. Twin manometer-style bars show branch pressure split, a live spectrogram strip shows acoustic flow energy, and two sealed filter windows show transmission change. A mis-set insert produces an obviously asymmetric pressure split with unchanged fan speed, inviting discussion of technique versus device effects.",
+    "school": "Safe for classroom tables: sealed plastics, low-voltage fan and sensors, dry printed meshes, teacher-supervised assembly. No chemicals, no aerosols, no mouth contact.",
+    "test": "Blind insert grade across two independently built phantoms and three fan speeds. Compare single-pressure rule versus fused pressure plus acoustic rule for identifying the narrowed branch. Report branch-identification accuracy, repeatability across builds, and one condition where acoustic noise from the room defeats the classifier, with that failure labeled.",
+    "limit": "Dry air plus printed meshes cannot validate drug deposition, particle aerodynamics, humidity, airway compliance, or clinical technique. Pressure and optical changes are phantom signal analogues, not lung doses.",
+    "verdict": "Strong pick for physical multi-modal storytelling with clear classroom controls",
+    "sources": [
+      {
+        "label": "Newman 1985 - Aerosol deposition considerations in inhalation therapy (Chest review)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3893925/"
+      },
+      {
+        "label": "Newman et al. - Improvement of pressurised aerosol deposition with Nebuhaler spacer device (Thorax radiotracer study)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC459957/"
+      }
+    ]
+  },
+  {
+    "id": "saltgrid",
+    "name": "SaltGrid",
+    "tagline": "A sealed sweat-physics patch that shows why sweat rate confounds electrolyte readings",
+    "category": "textile patch on sealed standards",
+    "user": "Students learning wearable electrochemical sensing and data-integrity checks",
+    "problem": "Sweat sodium and total ionic readings depend on sweat rate and sample handling, so a single ion number can mislead. Classroom demos rarely show rate-concentration coupling or cross-verification.",
+    "mechanism": "Flexible textile patch with interdigitated admittance fingers, impedimetric total-ionic electrodes, and a temperature sensor, read over sealed agar-salt standards of known NaCl concentration in closed pouches. The patch never touches skin and never collects body fluid; standards are prepared once by the teacher, sealed, and labeled with nominal values. Three modalities are logged together: stepwise admittance jumps as sealed standard volume advances in a closed microchannel card, impedance magnitude as total-ionic analogue, and temperature for compensation drift. No iontophoresis, no skin contact, no sweat collection, no human testing.",
+    "impact": "Teaches the core wearable-sweat lesson that rate modulates concentration and that redundant channels can flag suspect readings. Learners swap sealed low versus high salt cards at matched versus mismatched fill rates and watch a single-channel estimate fail while a cross-checked display withholds. Educational measurement-integrity demonstrator only; no hydration, electrolyte, or health claim.",
+    "prior": "Yuan et al. 2019 multi-modal sweat patch: interdigitated admittance fingers count sweat-rate steps while integrated impedimetric and Na+ sensors cross-verify fluid and electrolyte secretion, using low diffusion to corroborate total-ionic measurements in real time during exercise.",
+    "difference": "Prior work measures real sweat on body during exercise. This exhibit removes the body entirely and studies only sealed salt-gel standards, reframing multi-modality as a classroom data-integrity puzzle about rate-concentration coupling and sensor agreement rather than physiological monitoring.",
+    "exhibit": "Judge picks two sealed cards with hidden labels and two fill speeds on a closed gravity slider. Bars show admittance step count, impedance level, and temperature. Matched-rate cards preserve rank order; a fast dilute versus slow concentrated pair produces the same single-channel number but divergent multi-modal traces, prompting the withhold indicator.",
+    "school": "Safe for desks: sealed food-safe gel pouches, low-voltage impedance electronics, textile carrier, no liquids opened by students. Teacher prepares and seals all standards; students handle only closed pouches.",
+    "test": "Blind card identity across two independently mixed standard batches and three temperatures. Compare single-impedance ranking versus fused admittance plus impedance plus temperature rule for recovering nominal card order. Report rank accuracy, repeatability, and one warm-temperature condition where drift defeats compensation, with that failure labeled.",
+    "limit": "Sealed salt gels cannot validate sweat physiology, partitioning, evaporation, contamination, or wearable on-body performance. Impedance agreement on standards is not electrolyte accuracy and carries no health interpretation.",
+    "verdict": "Best data-integrity story with a clearly safe sealed-standard design",
+    "sources": [
+      {
+        "label": "Yuan et al. 2019 - Multi-modal sweat sensing patch for cross-verification (Lab on a Chip, OSTI record)",
+        "url": "https://www.osti.gov/servlets/purl/1638996"
+      },
+      {
+        "label": "Bariya Nyein Javey 2018 - Wearable sweat sensors review (Nature Electronics, eScholarship)",
+        "url": "https://escholarship.org/uc/item/4q9585s0"
+      }
+    ]
+  },
+  {
+    "id": "pulsemotion",
+    "name": "PulseMotion",
+    "tagline": "A sealed pulsatile flow loop that shows why motion defeats wrist optical pulse sensing",
+    "category": "wristband-style clip on flow loop",
+    "user": "Students learning wearable optical sensing and motion-reference fusion",
+    "problem": "Wrist optical pulse signals look clean at rest but collapse during motion, and a single green-channel number cannot tell pulse from footstep. Classrooms lack a safe pulsatile phantom that isolates motion artifact from physiology.",
+    "mechanism": "Sealed silicone-tube loop driven by a peristaltic pump with plain water plus sealed inert scattering beads fully enclosed, pulsed at known rates by motor control. A clip housing holds green and infrared reflectance sensors over the tube, a line-pressure sensor downstream, and a 3-axis accelerometer on the clip as a pure motion reference. Shaking the table or clip adds measured motion without changing pump rate. Modalities logged together: dual-wavelength reflectance waveforms, pressure pulse timing, and accelerometer energy for gating and spectral comparison. No blood, no finger, no wrist, no human recording; the loop stays sealed and water never leaves the tubing.",
+    "impact": "Makes motion-artifact reasoning physical: learners see pressure timing hold steady while optical periodicity splits during shaking, then see an accelerometer-gated estimate recover the known pump rate while an ungated estimate locks onto shake frequency. Educational signal-processing demonstrator only; no heart-rate, arrhythmia, or fitness claim.",
+    "prior": "Reiss et al. 2019 Deep PPG: PPG-DaLiA dataset with synchronized PPG and accelerometer signals across daily activities shows motion artifact dominates wrist heart-rate estimation and motivates spectrum plus accelerometer fusion; evaluation uses ECG ground truth with public time-frequency methods.",
+    "difference": "Prior work records humans with ECG ground truth during real activities. This exhibit replaces the human with a sealed water pulse loop whose ground truth is the motor set rate plus a pressure tap, isolating optical versus motion periodicity as a bench-top fusion puzzle with no biometric data.",
+    "exhibit": "Judge sets pump rate and shake level. Twin spectra show optical versus accelerometer periodicity side by side, with pressure ticks marking true pulse timing. At rest both estimators agree; during shaking the ungated peak follows the hand while the gated display holds near the pressure tick rate or declares low confidence.",
+    "school": "Safe benchtop loop: sealed water tubing, enclosed pump, low-voltage optics and IMU, drip tray, teacher-primed loop. Students adjust only motor dial and clip position; no fluids are opened or exchanged.",
+    "test": "Blind pump rate across two tube builds, three pulse rates, and still versus gentle versus vigorous shake. Compare ungated optical peak versus accelerometer-gated peak for recovering set rate. Report mean absolute error per condition, build repeatability, and one vigorous-shake condition where gating still fails, with that failure labeled.",
+    "limit": "Water plus beads in silicone cannot validate blood perfusion, skin optics, contact pressure, pigmentation, or heart-rate accuracy. Spectral agreement with pump rate demonstrates motion-reference logic, not physiological monitoring.",
+    "verdict": "Most impressive moving exhibit with honest failure mode and known ground truth",
+    "sources": [
+      {
+        "label": "Reiss et al. 2019 - Deep PPG large-scale heart rate estimation with CNNs (PPG-DaLiA paper)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6679242/"
+      },
+      {
+        "label": "PPG-DaLiA dataset record - multimodal PPG plus accelerometer with ECG ground truth (UCI ML Repository)",
+        "url": "https://archive.ics.uci.edu/dataset/495/ppg-dalia"
+      }
+    ]
+  }
+]

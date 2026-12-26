@@ -1,0 +1,52 @@
+{
+  "id": "lactapatch",
+  "title": "LactaPatch benchtop sweat-lactate wearable form (benchtop only, synthetic)",
+  "task": "regression",
+  "target_name": "synthetic_lactate_surrogate",
+  "feature_names": [
+    "kinetic_slope",
+    "plateau",
+    "temperature_c",
+    "ph_surrogate"
+  ],
+  "feature_ranges": {
+    "kinetic_slope": [
+      0.0,
+      2.5
+    ],
+    "plateau": [
+      0.05,
+      1.0
+    ],
+    "temperature_c": [
+      18.0,
+      30.0
+    ],
+    "ph_surrogate": [
+      4.0,
+      8.0
+    ]
+  },
+  "coefs": [
+    1.8,
+    1.2,
+    0.03,
+    0.05
+  ],
+  "intercept": -0.5,
+  "noise_std": 0.14,
+  "group_std": 0.09,
+  "n_groups": 10,
+  "n_per_group": 40,
+  "seed": 404,
+  "l2": 1.0,
+  "shift_delta": 0.12,
+  "surrogate": "Benchtop dye kinetics on the bench; no on-body wear and no sweat collection.",
+  "notes": "Form-factor study only. Benchtop synthetic starter, no physiology claim.",
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "kinetic_slope",
+    "formula": "y = a*kinetic_slope + b",
+    "desc": "Kinetic-slope sensitivity line; uses only the reaction-rate feature, ignoring plateau, temperature and pH surrogate."
+  }
+}

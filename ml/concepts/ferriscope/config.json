@@ -1,0 +1,52 @@
+{
+  "id": "ferriscope",
+  "title": "FerriScope ferritin optical strip (synthetic surrogate)",
+  "task": "regression",
+  "target_name": "synthetic_ferritin_surrogate_log",
+  "feature_names": [
+    "spot_intensity",
+    "background",
+    "control_spot",
+    "develop_time_s"
+  ],
+  "feature_ranges": {
+    "spot_intensity": [
+      0.05,
+      1.0
+    ],
+    "background": [
+      0.02,
+      0.3
+    ],
+    "control_spot": [
+      0.4,
+      1.0
+    ],
+    "develop_time_s": [
+      60.0,
+      600.0
+    ]
+  },
+  "coefs": [
+    3.1,
+    -1.2,
+    0.5,
+    0.0012
+  ],
+  "intercept": -0.3,
+  "noise_std": 0.15,
+  "group_std": 0.1,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 202,
+  "l2": 1.0,
+  "shift_delta": 0.1,
+  "surrogate": "Printed spot card + dye blank; no blood or ferritin reagents.",
+  "notes": "Exploratory synthetic regression starter. No iron-status claim.",
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "(spot_intensity - background) / control_spot",
+    "formula": "s = (spot - bg)/control; y = a*s + b",
+    "desc": "Background-corrected, control-spot normalised ratiometric calibration; control spot absorbs illumination drift."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "glucotrace": {"name":"GlucoTrace","length":106,"depth":64,"height":39,"radius":11,"cardWidth":25,"cardLength":69,"stations":["signal","white"],"lid":"#c3e9df","accent":"#54dabb","profile":"Reference-normalized reaction reader"},
+  "ferriscope": {"name":"FerriScope","length":122,"depth":57,"height":36,"radius":10,"cardWidth":22,"cardLength":84,"stations":["test","control","white"],"lid":"#eadccf","accent":"#e5a264","profile":"Test and control line reader"},
+  "nephroratio": {"name":"NephroRatio","length":132,"depth":74,"height":41,"radius":13,"cardWidth":30,"cardLength":94,"stations":["albumin","creatinine","white"],"lid":"#c9d2ec","accent":"#859ce4","profile":"Paired channel ratio reader"},
+  "lactapatch": {"name":"LactaPatch","length":96,"depth":58,"height":35,"radius":18,"cardWidth":25,"cardLength":61,"stations":["kinetics","white"],"lid":"#bde0e9","accent":"#55b6d4","profile":"Fixture-mounted kinetics reader"},
+  "triagearray": {"name":"TriageArray","length":144,"depth":78,"height":40,"radius":15,"cardWidth":32,"cardLength":104,"stations":["crp","pct","blank","white"],"lid":"#e0d4db","accent":"#df958c","profile":"Independent inflammation read zones"},
+  "histaguard": {"name":"HistaGuard","length":112,"depth":65,"height":41,"radius":10,"cardWidth":27,"cardLength":76,"stations":["kinetics","white"],"lid":"#dfdfbd","accent":"#e5c668","profile":"Inert kinetic-reference reader"},
+  "tearprism": {"name":"TearPrism","length":124,"depth":69,"height":41,"radius":17,"cardWidth":28,"cardLength":91,"stations":["left","center","right","white"],"lid":"#d6cce8","accent":"#af92e5","profile":"Indexed spatial pattern reader"}
+}

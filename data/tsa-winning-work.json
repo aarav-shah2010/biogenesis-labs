@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "award": "2021 National TSA Conference, 3rd Place (rank as listed on Washington TSA host page)",
+      "title": "Public Wix-hosted Biotechnology Design portfolio and display site (Team 1557-1)",
+      "observation": "Evidence: Washington TSA Biotechnology Design page lists this Wix URL under 2021 Nationals 3rd Place. Link resolved to a live public Wix site during this review. Root view showed navigation labels Home, Meet the Team, Display, Portfolio, Interview, Bibliography. Full portfolio bodies and display photos were not text-extracted, so mechanism, measurements and scores remain unknown.",
+      "lesson": "Inference, not judges stated reason: mirror the event-guide order across labeled tabs so a reviewer can check sequence without the team present. Demonstrate readout with dry inert printed references and fixtures, with disease relevance cited separately from general literature.",
+      "url": "https://1117711.wixsite.com/biotechdesign-1557-1"
+    },
+    {
+      "award": "2024 Washington State, 1st Place (rank as listed on Washington TSA host page, contents not verified)",
+      "title": "Linked Drive-hosted portfolio file listed for 2024 State 1st Place",
+      "observation": "Evidence: Washington TSA page lists this Drive file URL under the 2024 STATE 1st Place heading. Link resolved to an existing Drive file page during this review. File body text was not extractable, so topic, layout and results remain unknown. Availability only, no content claim.",
+      "lesson": "Inference, not judges stated reason: keep the submitted PDF self-contained in guide order Research, Design Process, Testing Analysis, Project Evaluation, References, because a linked file may be reviewed without the display. Label every figure as dry inert model data, simulation, or literature.",
+      "url": "https://drive.google.com/file/d/1upB9YXVbgQ1Po3_8djTm6t2Xml6xJXVO/view?usp=sharing"
+    },
+    {
+      "award": "2026 Washington State, file listed under 2026 STATE heading (exact rank wording unconfirmed in extracted text)",
+      "title": "Linked Drive-hosted portfolio file listed for 2026 Washington State",
+      "observation": "Evidence: Washington TSA page lists this Drive file URL in the 2026 STATE section. Link resolved to an existing Drive file page with download prompt during this review. Body text was not extractable, so topic, rank and contents remain unknown. Availability only.",
+      "lesson": "Inference, not judges stated reason: publish the portfolio as a downloadable file plus a viewable summary so access does not depend on one viewer. Keep dry inert model scenarios and general literature separate from any performance claim.",
+      "url": "https://drive.google.com/file/d/14R_8NwgUz12_KVH6P69pTgBgVLrozLbr/view?usp=sharing"
+    },
+    {
+      "award": "Washington TSA host page, presentation link in State section (rank not confirmed in extracted text)",
+      "title": "Linked Google Slides presentation listed alongside Washington State portfolio files",
+      "observation": "Evidence: Washington TSA page lists Google Slides presentation links in the State section. One Slides URL resolved to an existing Slides page during this review. Slide bodies and cover title were not text-extracted, so topic and results remain unknown. Confirms only that some placed teams also posted a slide-format summary.",
+      "lesson": "Inference, not judges stated reason: keep one slide summary with the same section order as the PDF portfolio for quick navigation, with all measured claims traceable to dated dry inert reference runs.",
+      "url": "https://docs.google.com/presentation/d/1R5Td2Z-WNu3_mm4cz24xX_ojmEUVfNdb0jHOvNDfKDw/edit?usp=sharing"
+    }
+  ],
+  "practices": [
+    {
+      "title": "One disease-linked use framed through general literature",
+      "description": "Name a single detection or monitoring use and cite general biomedical literature for relevance. Demonstrate only the optical readout with dry inert printed references and fixtures. No biological procedures, body sampling, human testing, pathogen work, or clinical-use claims. Inference from rubric Research criterion."
+    },
+    {
+      "title": "Distinct recognition plus transduction shown side by side",
+      "description": "Diagram biomarker to recognition to optical response to interpretation, and mark which block is literature and which block is the student-built dry optical stage. Keep each biosensor concept distinct in recognition mechanism while reusing safe readout methods. Inference from Design Process criterion."
+    },
+    {
+      "title": "Display readable without the team, with zero-power fallback",
+      "description": "Label the problem, readout steps, dry reference cards, and limitations on the board itself, plus a printed result strip. Follows Tier 1 display emphasis where application and instructions must be clear without a member present. Inference from display rubric."
+    },
+    {
+      "title": "Testing table with controls, repeats, and failures kept visible",
+      "description": "Log card, print batch, device, run, and condition for each dry inert run. Keep repeats together, hold out separate batches or sessions for checks, and retain failed runs. State counts and variability in the same optical units. Inference from Testing Analysis criterion."
+    },
+    {
+      "title": "Impacts and limits with checkable numbers or stated assumptions",
+      "description": "Address environmental material use, economic cost, social accessibility, and ethical consequences of an incorrect result, each with a cited observation, measured dry-model number, or clearly labeled assumption. No unverified end-user endorsements. Inference from Project Evaluation criterion."
+    },
+    {
+      "title": "References across required types with AI and source log",
+      "description": "Include at least three resource types plus the required Resources and AI Reflection form, with a dated revision log and figure labels by evidence type such as dry model, simulation, or literature. Inference from References and portfolio rules."
+    }
+  ],
+  "limitation": "Close audit 2026-11-28: verified live existence of Washington TSA Biotechnology Design host page, the public 2021 Nationals 3rd Place Wix site structure with nav labels only, existence of the 2024 State 1st Place Drive file link, existence of the 2026 State Drive file and Slides links, and the PCA-hosted Biotechnology Design rating PDF with Tier 1, Tier 2, Tier 3 criteria and portfolio order. Drive and Slides bodies were not text-extractable in this review, so their topics, data, and layouts are unknown. Broader national placed portfolios beyond the Washington host list were not located in this search. Ranks above repeat host-page labels only. Availability is not a quality ranking. No scoring sheets or judge notes were reviewed, and no claim is made about judges reasons.",
+  "rubric": {
+    "summary": "National high-school Biotechnology Design rating totals 200 points: Tier 1 display 80 points, Tier 2 portfolio 60 points, semifinal presentation and interview 60 points. Portfolio order is Research, Design Process, Testing Analysis, Project Evaluation, and References. Display Project Evaluation on environmental, economic, social, ethical impacts is double-weighted. Semifinal Knowledge is double-weighted. Semifinal format is up to two representatives with student-provided laptop, about 1 minute setup, 7 minutes presentation, 2 minutes questions. Prototype optional.",
+    "url": "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf"
+  },
+  "sources": [
+    "https://www.washingtontsa.org/high-school-events/biotechnology-design",
+    "https://www.pca-tsa.org/HS/HS%20-%20Biotechnology%20Design.pdf",
+    "https://tsaweb.org/competitions/themes-and-problems"
+  ]
+}

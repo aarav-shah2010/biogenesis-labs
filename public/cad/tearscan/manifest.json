@@ -1,0 +1,293 @@
+{
+  "name": "TearScan",
+  "description": "Upright camera tower with a sliding tear test cassette under a visible optical hood",
+  "revision": "BioGenesis CAD rev A",
+  "units": "mm",
+  "glbUnits": "m",
+  "dimensionsMm": [
+    96.0,
+    70.01,
+    97.05
+  ],
+  "parts": [
+    {
+      "id": "tower-base",
+      "name": "Tower base",
+      "hue": "#273841",
+      "dimensionsMm": [
+        90.007,
+        70.007,
+        12.007
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Tower footing with an electronics pocket and the slide stage footprint.",
+      "costUsd": 1.01,
+      "explode": [
+        0,
+        0.4,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 892,
+        "stlBoundsMm": [
+          90.0,
+          70.0,
+          12.0
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 38.9
+    },
+    {
+      "id": "tower-column",
+      "name": "Tower column",
+      "hue": "#526972",
+      "dimensionsMm": [
+        20.0,
+        14.0,
+        49.9
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "Upright column that carries the camera head over the sliding cassette.",
+      "costUsd": 0.22,
+      "explode": [
+        0,
+        0.7,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 12,
+        "stlBoundsMm": [
+          20.0,
+          14.0,
+          49.9
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 8.3
+    },
+    {
+      "id": "slide-stage",
+      "name": "Slide stage",
+      "hue": "#6b8a94",
+      "dimensionsMm": [
+        76.0,
+        38.0,
+        2.5
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "U-shaped guide stage that registers the sliding test cassette.",
+      "costUsd": 0.02,
+      "explode": [
+        0,
+        0.55,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 28,
+        "stlBoundsMm": [
+          76.0,
+          38.0,
+          2.5
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 0.7
+    },
+    {
+      "id": "slide-cassette",
+      "name": "Sliding test cassette",
+      "hue": "#af92e5",
+      "dimensionsMm": [
+        86.001,
+        30.001,
+        5.301
+      ],
+      "layer": "Cartridge",
+      "material": "PLA",
+      "function": "Sliding tear test cassette with two read lanes and a finger grip.",
+      "costUsd": 0.11,
+      "explode": [
+        1.1,
+        0.5,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 928,
+        "stlBoundsMm": [
+          86.0,
+          30.0,
+          5.3
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 4.4
+    },
+    {
+      "id": "camera-head",
+      "name": "Camera head and hood",
+      "hue": "#d6cce8",
+      "dimensionsMm": [
+        57.0,
+        42.0,
+        35.05
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Overhanging camera head forming the visible open-bottom optical hood.",
+      "costUsd": 0.31,
+      "explode": [
+        0,
+        1.4,
+        0
+      ],
+      "printable": true,
+      "orientation": "Roof on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 52,
+        "stlBoundsMm": [
+          57.0,
+          42.0,
+          35.05
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 11.9
+    },
+    {
+      "id": "camera-module",
+      "name": "Camera module",
+      "hue": "#3b8299",
+      "dimensionsMm": [
+        14.0,
+        14.0,
+        4.502
+      ],
+      "layer": "Optics",
+      "material": "FR-4",
+      "function": "Camera board and lens model mounted inside the hood above the cassette.",
+      "costUsd": 9.5,
+      "explode": [
+        0,
+        1.0,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "pico",
+      "name": "Controller board",
+      "hue": "#2b986c",
+      "dimensionsMm": [
+        46.0,
+        18.0,
+        1.0
+      ],
+      "layer": "Electronics",
+      "material": "FR-4",
+      "function": "Controller that reads the camera module and reports records over USB.",
+      "costUsd": 4,
+      "explode": [
+        -0.6,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "usb-port",
+      "name": "USB receptacle",
+      "hue": "#aab9bd",
+      "dimensionsMm": [
+        6.0,
+        4.0,
+        2.4
+      ],
+      "layer": "Electronics",
+      "material": "Steel and polymer",
+      "function": "Low-voltage power and serial transport connector model.",
+      "costUsd": 0,
+      "explode": [
+        -0.6,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    }
+  ],
+  "stationOrder": [
+    "lane-a",
+    "lane-b",
+    "white"
+  ],
+  "pairwisePositiveVolumeCollisions": [],
+  "pairwisePairsChecked": 28,
+  "status": "Digitally checked \u00b7 physically untested",
+  "printBedMm": [
+    180,
+    180,
+    180
+  ],
+  "limits": "Under-0.02 mm\u00b3 overlaps are treated as numerical contact. B-rep validity and self-interference, STL manifold/orientation, print scale and modeled-part overlap are checked. An independent tessellated triangle self-intersection audit and cable installation paths need follow-up. Printer and material tolerances need a fit print.",
+  "cardPitchMm": 13,
+  "opticsGapMm": 63.0,
+  "signalRoute": [
+    "slide-cassette",
+    "camera-module",
+    "pico",
+    "usb-port"
+  ],
+  "coverParts": [
+    "camera-head"
+  ]
+}

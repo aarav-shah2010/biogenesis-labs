@@ -1,0 +1,31 @@
+{
+  "id": "lactapatch",
+  "task": "regression",
+  "weights": [
+    -0.524650880138517,
+    1.8130737800089478,
+    1.1338220894759512,
+    0.030909602471928078,
+    0.04944421881845629
+  ],
+  "dummy": 3.4049676857541358,
+  "feature_names": [
+    "kinetic_slope",
+    "plateau",
+    "temperature_c",
+    "ph_surrogate"
+  ],
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "kinetic_slope",
+    "formula": "y = a*kinetic_slope + b",
+    "desc": "Kinetic-slope sensitivity line; uses only the reaction-rate feature, ignoring plateau, temperature and pH surrogate.",
+    "params": {
+      "a": 1.8185812710187705,
+      "b": 1.08980283168182
+    }
+  },
+  "target": "synthetic_lactate_surrogate",
+  "seed": 404,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

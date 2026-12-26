@@ -1,0 +1,113 @@
+{
+  "id": "ferriscope",
+  "task": "regression",
+  "seed": 202,
+  "groups": {
+    "train": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11
+    ],
+    "val": [
+      3,
+      10
+    ],
+    "test": [
+      0,
+      1,
+      7
+    ]
+  },
+  "baselines": [
+    "dummy",
+    "physics",
+    "linear"
+  ],
+  "physics_spec": {
+    "kind": "linear_1d",
+    "signal": "(spot_intensity - background) / control_spot",
+    "formula": "s = (spot - bg)/control; y = a*s + b",
+    "desc": "Background-corrected, control-spot normalised ratiometric calibration; control spot absorbs illumination drift."
+  },
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim.",
+  "metrics": {
+    "dummy_test": {
+      "n": 120,
+      "mae": 0.7397317427397261,
+      "rmse": 0.8649004899943076,
+      "r2": -1.0093565353086476e-05
+    },
+    "physics_test": {
+      "n": 120,
+      "mae": 0.3966835763372003,
+      "rmse": 0.507283719330553,
+      "r2": 0.655987719675839
+    },
+    "physics_val": {
+      "n": 80,
+      "mae": 0.38236413437929306,
+      "rmse": 0.4654626957324028,
+      "r2": 0.6340876191379015
+    },
+    "physics_shift": {
+      "n": 120,
+      "mae": 0.43017865328996785,
+      "rmse": 0.5424407022537808,
+      "r2": 0.6577840745744388
+    },
+    "linear_test": {
+      "n": 120,
+      "mae": 0.12911021069461073,
+      "rmse": 0.1664517511254179,
+      "r2": 0.962961888554126
+    },
+    "linear_val": {
+      "n": 80,
+      "mae": 0.12886776648144188,
+      "rmse": 0.15592250027236532,
+      "r2": 0.9589394347201223
+    },
+    "linear_shift": {
+      "n": 120,
+      "mae": 0.1676624041774892,
+      "rmse": 0.2092718830787557,
+      "r2": 0.949064867361078
+    }
+  },
+  "model": {
+    "weights": [
+      -0.31769872115764386,
+      2.94056258468842,
+      -0.7476843009707717,
+      0.5163727285066708,
+      0.0011563855970428197
+    ],
+    "dummy": 1.939288561110381,
+    "feature_names": [
+      "spot_intensity",
+      "background",
+      "control_spot",
+      "develop_time_s"
+    ],
+    "physics": {
+      "kind": "linear_1d",
+      "signal": "(spot_intensity - background) / control_spot",
+      "formula": "s = (spot - bg)/control; y = a*s + b",
+      "desc": "Background-corrected, control-spot normalised ratiometric calibration; control spot absorbs illumination drift.",
+      "params": {
+        "a": 1.4930050120055818,
+        "b": 1.0334712862887483
+      }
+    }
+  },
+  "counts": {
+    "n_train": 280,
+    "n_val": 80,
+    "n_test": 120,
+    "n_shift": 120
+  }
+}

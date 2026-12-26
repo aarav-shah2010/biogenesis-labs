@@ -1,0 +1,58 @@
+{
+  "id": "glucotrace",
+  "title": "GlucoTrace enzyme glucose optical reader (synthetic surrogate)",
+  "task": "regression",
+  "target_name": "synthetic_glucose_surrogate",
+  "feature_names": [
+    "abs_630nm",
+    "abs_540nm",
+    "kinetic_slope",
+    "temperature_c",
+    "lot_gain"
+  ],
+  "feature_ranges": {
+    "abs_630nm": [
+      0.05,
+      1.2
+    ],
+    "abs_540nm": [
+      0.02,
+      0.6
+    ],
+    "kinetic_slope": [
+      0.0,
+      2.0
+    ],
+    "temperature_c": [
+      18.0,
+      28.0
+    ],
+    "lot_gain": [
+      0.9,
+      1.1
+    ]
+  },
+  "coefs": [
+    2.4,
+    -0.9,
+    1.5,
+    0.02,
+    0.8
+  ],
+  "intercept": 0.4,
+  "noise_std": 0.12,
+  "group_std": 0.08,
+  "n_groups": 12,
+  "n_per_group": 40,
+  "seed": 101,
+  "l2": 1.0,
+  "shift_delta": 0.15,
+  "surrogate": "Aqueous food-dye blank + printed grayscale card; no blood or glucose reagents.",
+  "notes": "Exploratory synthetic regression starter. Not a glucose measurement claim.",
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "abs_630nm",
+    "formula": "y = a*abs_630nm + b",
+    "desc": "Single-wavelength Beer-Lambert style calibration on the 630 nm channel; slope a is sensitivity, intercept b is the blank."
+  }
+}

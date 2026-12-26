@@ -1,0 +1,75 @@
+.studio-archive { margin-top: 1.4rem; border-top: 1px solid var(--edge); padding-top: .9rem }
+.studio-archive summary { color: var(--muted); cursor: pointer; padding: .45rem .6rem; font-size: .88rem }
+.studio-archive nav { margin-top: .8rem }
+.needle-free { --idea-accent: var(--mint); margin-bottom: 2.5rem }
+.needle-free h1, .needle-free h2, .needle-free h3 { text-wrap: balance }
+.needle-free h1 { font-size: clamp(2.7rem, 5.6vw, 5.4rem); line-height: 1.02; letter-spacing: -.07em; margin: .55rem 0 1rem }
+.needle-free h2 { font-size: clamp(1.32rem, 2.45vw, 2.05rem); margin-bottom: .65rem; letter-spacing: -.03em }
+.needle-free .eyebrow { color: var(--idea-accent); margin: 0 }
+.needle-lead { font-size: clamp(1.05rem, 2vw, 1.3rem); max-width: 55ch; margin-bottom: 1.35rem }
+.needle-hero { display: grid; align-items: center; grid-template-columns: 1fr minmax(0, 1fr); gap: 1.5rem; padding: clamp(1.1rem, 5vw, 4rem); background: #132125; border: 1px solid var(--edge); border-radius: 18px }
+.needle-hero-visual { position: relative; min-width: 0; text-align: center }
+.needle-hero-visual img { display: block; width: 100%; max-height: 390px; object-fit: contain }
+.needle-hero-visual p { margin: 0; font-size: .87rem }
+.needle-section, .needle-flow { margin-top: clamp(1.3rem, 4vw, 2.7rem) }
+.needle-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem }
+.needle-card { overflow: hidden; display: block; color: var(--text); transition: border-color .2s }
+.needle-card:hover, .needle-card:focus-visible { border-color: var(--idea-accent); text-decoration: none }
+.needle-card-image { background: #142326; aspect-ratio: 16 / 9 }
+.needle-card-image img { display: block; width: 100%; height: 100%; object-fit: contain }
+.needle-card-copy { padding: 1rem 1.2rem 1.1rem }
+.needle-card-copy h3 { margin: .4rem 0 .2rem; font-size: 1.45rem }
+.needle-card-copy p:last-child { margin-bottom: 0 }
+.needle-summary { margin-top: 1.5rem }
+.needle-detail { padding: 2rem 0 1rem }
+.needle-detail h1 { max-width: 900px }
+.needle-flow > section + section, .needle-flow > div + section { margin-top: 1.65rem }
+.needle-flow .dossier-grid .button { margin-top: .65rem }
+.needle-bars { margin: 1.1rem 0; display: grid; gap: .65rem }
+.needle-bars > div > div:first-child { display: flex; justify-content: space-between; gap: 1rem; font-size: .9rem; margin-bottom: .25rem }
+.needle-track { height: .55rem; border-radius: 1rem; background: #293a40; overflow: hidden }
+.needle-track span { display: block; height: 100%; background: var(--idea-accent); border-radius: inherit }
+.needle-demo .status-band { margin: .75rem 0 0 }
+@media(max-width: 1060px) { .needle-hero { padding: 1.5rem; } .needle-grid { gap: .75rem } }
+@media(max-width: 680px) { .needle-hero, .needle-grid { grid-template-columns: 1fr } .needle-hero-visual img { max-height: 250px } .needle-card-image { aspect-ratio: 2 / 1 } .needle-detail { padding-top: .9rem } }
+
+.needle-hero-afterdark { background: linear-gradient(120deg, #181927 0%, #1d1a2e 56%, #28213d 100%); border-color: #4a3f65; --idea-accent:#cdb7ff }
+.needle-hero-afterdark .needle-hero-visual img { border:1px solid #514469; border-radius: .9rem }
+.needle-hero-afterdark .needle-hero-visual p { margin-top:.65rem }
+.needle-card-copy > svg { color:var(--idea-accent); margin-bottom:.5rem }
+.afterdark-station { position:relative; width:10rem; height:10rem; margin:1.15rem auto }
+.afterdark-dial { position:absolute; inset:.45rem; border:1px solid #8291b6; border-radius:50%; background:radial-gradient(circle at 47% 40%,#403864,#25283f 63%,#192237 65%); box-shadow:0 .55rem 1.1rem #090c14; transform:rotate(var(--turn)); transition:transform .38s ease }
+.afterdark-dial span { position:absolute; left:50%; top:50%; width:1.55rem; height:1.55rem; margin:-.775rem; border:2px solid #e1dbee80; border-radius:50%; background:var(--well); transform:rotate(var(--angle)) translateY(-2.85rem) }
+.afterdark-pointer { position:absolute; width:.22rem; height:1.5rem; top:0; left:calc(50% - .11rem); border-radius:1rem; background:#d2bafe }
+.afterdark-read { margin:.65rem 0; min-height:1.4em }
+@media(prefers-reduced-motion:reduce) { .afterdark-dial { transition:none } }
+
+.sipsense-viewer .viewer-head { padding:1rem 1.25rem }
+.sipsense-viewer .viewer-grid { grid-template-columns:minmax(0,1fr) minmax(225px,27%) }
+.sipsense-viewer .viewer-viewport { min-height:clamp(440px,55vw,710px); background:radial-gradient(ellipse at 47% 55%,#25474b,#122729 63%,#0d191b) }
+.sipsense-viewer .viewer-viewport:before { inset:-25%; transform:rotate(33deg); background:repeating-linear-gradient(0deg,transparent 0 33px,#91cfc52d 33px 34px),repeating-linear-gradient(90deg,transparent 0 33px,#91cfc52d 33px 34px) }
+.sipsense-viewer .viewer-presets { padding:.65rem 1rem; border-top:1px solid var(--edge); background:#102124 }
+.sipsense-viewer .viewer-status { justify-content:space-between }
+.viewer-cameras { position:absolute; left:.65rem; top:.65rem; z-index:2; max-width:calc(100% - 1.3rem) }
+.viewer-cameras button { background:#0e1e22ed; padding:.42rem .55rem; font-size:.8rem }
+.viewer-parts { max-height:11rem; overflow:auto; margin-top:.45rem; border:1px solid var(--edge); border-radius:8px; background:#101f22 }
+.viewer-parts button { display:flex; align-items:center; gap:.55rem; width:100%; padding:.52rem .65rem; color:var(--muted); text-align:left; border:0; background:transparent; font-size:.87rem }
+.viewer-parts button:hover,.viewer-parts button[aria-pressed=true] { background:#254047; color:var(--text) }
+.viewer-parts i { width:.58rem; height:.58rem; border-radius:.18rem; flex:none }
+.viewer-channels { margin-top:.85rem }
+.viewer-channels p { margin:.35rem 0 }
+.viewer-channels p span:first-child { color:#ff9bb2 }
+.viewer-channels p span:nth-child(2) { color:#86e5f2 }
+@media(max-width:760px) {
+  .sipsense-viewer .viewer-grid { grid-template-columns:1fr }
+  .sipsense-viewer .viewer-controls { border-left:0; border-top:1px solid var(--edge) }
+  .sipsense-viewer .viewer-viewport { min-height:390px }
+}
+@media(max-width:420px) {.sipsense-viewer .viewer-viewport {min-height:320px}}
+
+.sipsense-checks { display:grid; gap:.55rem }
+.sipsense-checks label { display:flex; gap:.65rem; align-items:flex-start; color:var(--muted) }
+.sipsense-checks input { accent-color:var(--mint); margin-top:.28rem; flex:none }
+.sipsense-viewer .viewer-head .eyebrow { letter-spacing:.14em; text-transform:uppercase }
+.viewer-layer-badge { margin-left:auto; font-size:.72rem; color:var(--muted); border:1px solid var(--edge); border-radius:6px; padding:.05rem .4rem; flex:none }
+.viewer-parts button[aria-pressed=true] .viewer-layer-badge { color:var(--text); border-color:var(--idea-accent) }

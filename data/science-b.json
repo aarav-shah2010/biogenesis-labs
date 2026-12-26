@@ -1,0 +1,461 @@
+[
+  {
+    "id": "triagearray",
+    "name": "TriageArray",
+    "tagline": "Two-spot optical CRP plus PCT array as an inert educational triage model",
+    "application": "Respiratory-infection triage education: paired inflammation markers on one dry optical strip reader",
+    "marker": "Human C-reactive protein (CRP) plus procalcitonin (PCT), modeled with inert dry printed calibrators only",
+    "method": "Paired dry paper-array optical model with Raspberry Pi Pico plus TCS34725 RGBC color-sensor breakout readout of two sealed color spots in a fixed-geometry white-LED reflection hood",
+    "problem": "Respiratory complaints are hard to triage by symptoms alone, and unnecessary antibiotics carry harms, so learners need a concrete model of how paired protein thresholds are combined with clinical judgment",
+    "beneficiary": "High-school biology learners, science-fair audiences, and community antibiotic-stewardship education",
+    "intendedUse": "EDUCATIONAL MODEL ONLY. Classroom demonstration of multiplex threshold logic using numbered dry printed/sealed gradient cards. No human blood, serum, saliva, or clinical samples. No dye baths and no liquids in the default demonstrator. No diagnostic, screening, triage, or antibiotic-decision use.",
+    "innovation": "Two-plex CRP plus PCT on one low-cost dry paper array with Pico plus TCS34725 ratiometric reflection readout and an explicit indeterminate zone, so students see why one marker alone is insufficient",
+    "feasibility": "High as an inert dry demo: Pico, TCS34725 breakout, printed/sealed gradient cards, fixed-geometry LED hood, and indexed card swaps can be built on a bench in days. Clinical translation is explicitly out of scope for this school project.",
+    "limitations": "Dry printed colors do not replicate antibody kinetics or matrix effects; sensor readings vary with card gloss, alignment, and LED aging; published CRP/PCT cutoffs vary by assay, population, and guideline; CRP rises in non-infectious inflammation and PCT kinetics depend on time since onset. Papers listed below use wet serum or plasma methods in regulated labs and are research context only. No clinical claim is made.",
+    "explanations": {
+      "beginner": "When the body fights germs, two blood proteins often rise by different amounts. This demo uses two dry color dots that darken across a numbered card set to show how doctors combine two clues instead of one, and why a middle zone means wait and recheck rather than guess.",
+      "technical": "CRP is an acute-phase pentraxin that can rise into tens to hundreds of mg per L in bacterial inflammation, while PCT, the calcitonin propeptide, rises earlier and more selectively in bacterial infection. The array models two sandwich spots with distinct capture zones and a ratiometric TCS34725 reflection readout of test-to-control intensity under fixed white-LED illumination, mapped to low, indeterminate, and high bands on sealed dry cards.",
+      "research": "Paired CRP plus PCT multiplexing has been shown on duplex lateral flow with limits near 0.34 mg per L for CRP and 0.03 ng per mL for PCT (Cao et al., eBioMedicine 2022), and on laser-patterned paper multiplex devices for semi-quantitative inflammatory-marker panels (Iles et al., Talanta 2022). Those papers used wet serum/plasma immunoassays in regulated laboratories and are background feasibility context only. The educational contribution is threshold-combination pedagogy with an explicit indeterminate band and a dry Pico plus TCS34725 reflection readout, not a new antibody pair."
+    },
+    "pathway": [
+      {
+        "title": "Host-response biomarkers",
+        "text": "CRP reflects inflammation and PCT may increase with bacterial infection. Both can vary with timing and noninfectious conditions."
+      },
+      {
+        "title": "Affinity recognition",
+        "text": "In the proposed assay, different capture antibodies recognize CRP and PCT in separated lanes. Cross-reactivity and unequal antibody affinity require separate validation."
+      },
+      {
+        "title": "Optical transduction",
+        "text": "Reporting labels accumulate at bound sites and change optical intensity. The prototype replaces each label with a dry printed reference of known pattern."
+      },
+      {
+        "title": "Indexed optical acquisition",
+        "text": "Slide the carrier through CRP, PCT, blank and white positions. One broad-band RGBC detector reads each zone under fixed white illumination."
+      },
+      {
+        "title": "Estimate channel-specific response",
+        "text": "Apply dark and white correction independently, compare each zone against its own controls and evaluate whether a simple fusion model recognizes weak or discordant reads."
+      },
+      {
+        "title": "Interpret with abstention",
+        "text": "Display both optical reads and flag a missing control or discordance. Disease classification would require independent clinical evidence and is outside the build."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Blank dry card",
+        "text": "A printed dye-free dry card must read below the low band on both spots."
+      },
+      {
+        "title": "Control spot",
+        "text": "Every card carries a printed control dot; any card with a failed or uneven control is discarded."
+      },
+      {
+        "title": "Single-analyte cards",
+        "text": "A card printed with color on one spot only must not lift the other spot above low, checking optical crosstalk."
+      },
+      {
+        "title": "Illumination check",
+        "text": "A gray reference tile is read with each batch; batches outside a preset brightness range are repeated."
+      },
+      {
+        "title": "Repeat indexing",
+        "text": "Each gradient level is read on at least two indexed insertions to document alignment spread."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "QuidelOrtho Triage system and Afinion CRP (manufacturer pages, non-peer-reviewed)",
+        "comparison": "Commercial quantitative CRP and panel readers use certified analyzers and regulated reagents; TriageArray is an inert dry classroom array with no human samples and no diagnostic claim, differing in purpose, chemistry, and setting.",
+        "url": "https://www.quidelortho.com/"
+      },
+      {
+        "name": "LumiraDx and other point-of-care PCT assays (manufacturer pages, non-peer-reviewed)",
+        "comparison": "Regulated PCT assays report venous-blood concentrations on calibrated instruments; TriageArray models paired threshold logic with dry printed cards and a Pico plus TCS34725 reflection readout, and adds an explicit indeterminate-zone lesson for students.",
+        "url": "https://www.lumiradx.com/"
+      },
+      {
+        "name": "Paper multiplex lateral-flow literature (peer-reviewed)",
+        "comparison": "Published duplex CRP plus PCT strips (Cao et al. 2022) and laser-patterned multiplex devices (Iles et al. 2022) demonstrate real wet immunoassay feasibility in regulated labs; TriageArray does not replicate their antibodies and instead teaches readout and combination logic with dry safe surrogates.",
+        "url": "https://doi.org/10.1016/j.talanta.2021.122944"
+      }
+    ],
+    "demo": {
+      "materials": "Raspberry Pi Pico, TCS34725 RGBC breakout, white-LED fixed-geometry hood, numbered dry printed/sealed two-spot gradient cards, gray reference tile, transparent overlays, rulers, log sheets. No blood, serum, antibodies, microbes, dye baths, or liquids in the default demonstrator.",
+      "steps": "Index dry cards 1 to 6 under the fixed TCS34725 in order; log RGBC and test-to-control ratios per card; map to low, indeterminate, high; run discordant cards to show why pairs beat singles; repeat the indexed sequence a second time to show alignment spread.",
+      "backup": "If the Pico or sensor fails, score the same numbered dry cards by eye against a printed scale under classroom lighting, or project archived card photos and have students score against the scale.",
+      "unproven": "Any mapping from dry-card intensity to mg per L or ng per mL; any antibiotic recommendation; any claim of clinical sensitivity or specificity. A phone camera is not part of the default demo and is only a possible future research alternative."
+    },
+    "references": [
+      {
+        "title": "A diagnostic platform for rapid, simultaneous quantification of procalcitonin and C-reactive protein in human serum",
+        "authors": "Xiangkun Elvis Cao, Serge Y. Ongagna-Yhombi, Ruisheng Wang, Yue Ren, Balaji Srinivasan, Joshua A. Hayden, Zhen Zhao, David Erickson and Saurabh Mehta",
+        "date": "2022-02-08",
+        "doi": "10.1016/j.ebiom.2022.103867",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35149284/",
+        "note": "Fluorescence immunoassay and independent CRP and PCT channels provide a paired-assay precedent. The dry reader is a separate engineering proposal."
+      },
+      {
+        "title": "Semi-quantitative detection of inflammatory biomarkers using a laser-patterned multiplexed lateral flow device",
+        "authors": "Alice H. Iles, Peijun J. W. He, Ioannis N. Katis, Panagiotis P. Galanis, Anto J. U. K. John, Paul Elkington, Robert W. Eason and Collin L. Sones",
+        "date": "2022-01-15",
+        "doi": "10.1016/j.talanta.2021.122944",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34736671/",
+        "note": "Parallel flow lanes were studied for independent analyte responses. A different assay design and reader cannot inherit those results."
+      },
+      {
+        "title": "High serum procalcitonin concentrations in patients with sepsis and infection",
+        "authors": "M. Assicot, D. Gendrel, H. Carsin, J. Raymond, J. Guilbaud and C. Bohuon",
+        "date": "1993-02-27",
+        "doi": "10.1016/0140-6736(93)90277-N",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8094770/",
+        "note": "Foundational association study supporting the rationale for PCT as one host-response marker. The student system examines only optical readout quality."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "University of Southampton multiplex lateral-flow research data",
+        "url": "https://doi.org/10.5258/SOTON/D1560",
+        "license": "Check repository terms before redistribution",
+        "access": "Repository DOI records the study data",
+        "observations": "Count must be inventoried from downloaded files",
+        "features": "Research data underlying the CRP/PCT lateral-flow paper",
+        "target": "Published assay response",
+        "method": "Study-specific multiplex flow assay",
+        "relevance": "Relevant analytical context for two-zone validation",
+        "limitations": "Different optical system, units and sample matrix. Never train a deployed card model using these measurements alone."
+      },
+      {
+        "name": "PhysioNet 2019 Challenge - early prediction of sepsis from clinical data",
+        "url": "https://physionet.org/content/challenge-2019/1.0.0/",
+        "license": "PhysioNet Credentialed Health Data License",
+        "access": "Credentialed download; not used in the school bench demo",
+        "observations": "Hourly ICU records with vitals and labs across tens of thousands of encounters",
+        "features": "Vital signs, laboratory values, demographics",
+        "target": "Sepsis onset labels",
+        "method": "Retrospective EHR cohort",
+        "relevance": "Background distributions for vital-sign and lab ranges in stewardship lessons; no strip images and no school-model training",
+        "limitations": "No paired CRP plus PCT strip images; ICU population does not generalize to school demo; credentialed access required"
+      },
+      {
+        "name": "TriageArray dry-card reflection set (team-generated, future)",
+        "url": null,
+        "license": "Internal educational",
+        "access": "uncollected",
+        "observations": 0,
+        "features": "TCS34725 R, G, B, clear per spot, test-to-control ratio, reference tile value, card number",
+        "target": "Card level ordinal",
+        "method": "Pico plus TCS34725 fixed-geometry reflection reads of numbered dry cards",
+        "relevance": "Direct calibration of the dry classroom readout and indexed-insertion variation lesson; no human samples",
+        "limitations": "Uncollected as of writing; will be synthetic dry-card data with no antibodies, no human samples, and no clinical mapping"
+      }
+    ],
+    "safety": "Inert only. No human specimens, no antibodies, no pathogens, no antibiotic advice. Dry cards only in the default demonstrator.",
+    "regulatory": "Educational model only; not a medical device and not for diagnostic use."
+  },
+  {
+    "id": "histaguard",
+    "name": "HistaGuard",
+    "tagline": "Fish-spoilage amine lesson as an inert dry enzyme-optical model with no fish",
+    "application": "Seafood-safety education: how enzymatic color change tracks spoilage amines over time and temperature",
+    "marker": "Histamine as scombrotoxin indicator, modeled with inert dry printed kinetics only",
+    "method": "Enzyme-inspired dry optical kinetic model: diamine-oxidase concept coupled to peroxidase dye formation, read as numbered dry printed/sealed gradient cards on a Raspberry Pi Pico plus TCS34725 reflection hood",
+    "problem": "Scombroid poisoning comes from histamine that cooking does not destroy, yet students rarely see why cold chain and time matter; a safe dry visual kinetic model fills that gap",
+    "beneficiary": "Food-safety classes, anglers and market audiences, and science-fair visitors learning cold-chain reasoning",
+    "intendedUse": "EDUCATIONAL MODEL ONLY. Bench demonstration of amine-oxidase color kinetics using dry histamine-free printed cards. No fish, no fish extract, no allergens, no tasting, no dye baths, no liquids in the default demonstrator, no safety certification of any food.",
+    "innovation": "Kinetic slope readout from a dry printed time series rather than a single endpoint color, with cool-chain versus abused printed card pairs that let students estimate a storage-contrast lesson from dry rates alone, read on Pico plus TCS34725",
+    "feasibility": "High as an inert dry demo: Pico, TCS34725 breakout, numbered sealed kinetic card sets, transparent overlays, and printed time-series cards can be built cheaply. Real histamine chemistry is explicitly out of scope.",
+    "limitations": "Dry printed rates do not equal enzyme kinetics in fish matrix; real fish contain interfering amines and variable bacterial loads; regulatory levels require certified labs. Papers below that used wet fish extracts or solution chemistry in laboratories are research context only. The demo certifies nothing.",
+    "explanations": {
+      "beginner": "Old fish can build up a natural chemical that heat does not remove. This demo uses numbered dry color cards that step darker across a printed time series, with cool-chain cards darkening slowly and abused cards darkening fast, showing why keeping fish cold and checking time matters.",
+      "technical": "Bacterial histidine decarboxylase converts histidine to histamine during temperature abuse; diamine oxidase plus peroxidase can generate a colorimetric signal from amine oxidation. The classroom model replaces the amine with a dry printed color ramp and replaces the enzyme curve with an indexed dry card sequence read at fixed geometry on a TCS34725 to teach rate, endpoint, and threshold concepts.",
+      "research": "Published enzyme and nanozyme sensors report histamine detection in tuna and mackerel matrices, including magnetic diamine-oxidase nanorod sensors (Xu et al., Biosensors 2022) and rapid fish screening tests (Lerke et al., 1983). Those studies used wet fish or solution chemistry in laboratories and are background only. The educational contribution is a fish-free dry kinetic-slope pedagogy with temperature-contrast printed cards and a Pico plus TCS34725 reflection readout, not a new food assay."
+    },
+    "pathway": [
+      {
+        "title": "Hazard of interest",
+        "text": "Preformed histamine in certain seafood can cause scombrotoxin illness. An analytical signal would need a validated relationship to histamine in the food matrix."
+      },
+      {
+        "title": "Enzymatic recognition",
+        "text": "Diamine oxidase reacts with histamine and can also process other amines. A second reaction can turn a reaction product into an optical response."
+      },
+      {
+        "title": "Color signal",
+        "text": "Published assays record optical intensity from a coupled color reaction. HistaGuard’s demonstration uses numbered dry color cards to represent an evolving trajectory."
+      },
+      {
+        "title": "Read and reference",
+        "text": "Capture each card at its labeled time step with the Pico and one RGBC detector. Dark and dry-white measurements support comparison across reads."
+      },
+      {
+        "title": "Separate change from background",
+        "text": "Compare a fixed endpoint with a slope or background-adjusted model. Printed offset controls test the robustness of optical processing."
+      },
+      {
+        "title": "Report the surrogate result",
+        "text": "Report a card response and optical quality state. The device makes no food-safety decision."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Histamine-free attestation",
+        "text": "All cards are dry printed/sealed media with no amine analyte; labels state inert demo."
+      },
+      {
+        "title": "Blank kinetics",
+        "text": "Blank dry cards must show a flat sequence within noise across the indexed series."
+      },
+      {
+        "title": "Reference tile",
+        "text": "Gray tile read with every card; batches outside brightness bounds are repeated."
+      },
+      {
+        "title": "Duplicate indexing",
+        "text": "Each card sequence is indexed in duplicate to show slope spread."
+      },
+      {
+        "title": "No-food rule",
+        "text": "No fish, seafood water, or tasting at any step; dry sealed cards only."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "Enzyme/gold nanorod optically read assay",
+        "comparison": "Studies enzyme-derived color in a food matrix. HistaGuard adds a numbered dry time-series fixture for comparative readout research.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35200395/"
+      },
+      {
+        "name": "Smartphone colorimetric biogenic amine device",
+        "comparison": "Uses a phone camera and enzymatic supports. The proposal uses fixed distance, independent white references and an explicit slope versus endpoint comparison on inert standards.",
+        "url": "https://link.springer.com/article/10.1007/s00216-023-04583-0"
+      },
+      {
+        "name": "Coupled-enzyme screening method",
+        "comparison": "Validates the recognition principle in a specific matrix. The studio exposes timing, background and placement effects in an inexpensive optical test bench.",
+        "url": "https://doi.org/10.1111/j.1365-2621.1983.tb14812.x"
+      }
+    ],
+    "demo": {
+      "materials": "Raspberry Pi Pico, TCS34725 RGBC breakout, white-LED fixed-geometry hood, numbered dry printed/sealed kinetic card sets, cool-chain versus abused printed time-series pairs, transparent overlays, log sheets. No fish, no allergens, no dye baths, no liquids.",
+      "steps": "Lay out the six-level dry ramp; index cards 1 to 6 under the fixed TCS34725 and log RGBC; then index the cool-chain printed series and the abused printed series in order; plot intensity versus sequence step and compare slopes.",
+      "backup": "If the Pico or sensor fails, score the same numbered dry cards by eye against a printed scale, or project a slideshow of the card sequence with the same slope worksheet.",
+      "unproven": "Any histamine concentration estimate; any fish safety verdict; any enzyme rate constant. Wet dye baths and liquid buffers are not part of the default demo."
+    },
+    "references": [
+      {
+        "title": "Colorimetric Biosensor Based on Magnetic Enzyme and Gold Nanorods for Visual Detection of Fish Freshness",
+        "authors": "Xia Xu, Xiaotian Wu, Shunqian Zhuang, Yucong Zhang, Yuting Ding and Xuxia Zhou",
+        "date": "2022-02-21",
+        "doi": "10.3390/bios12020135",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35200395/",
+        "note": "Primary diamine-oxidase optical sensing precedent for histamine. The dry card measures optical change only."
+      },
+      {
+        "title": "Screening Test for Histamine in Fish",
+        "authors": "Peter A. Lerke, Martina N. Porcuna and Henry B. Chin",
+        "date": "1983-01",
+        "doi": "10.1111/j.1365-2621.1983.tb14812.x",
+        "url": "https://doi.org/10.1111/j.1365-2621.1983.tb14812.x",
+        "note": "Foundational coupled-enzyme colorimetric precedent. It is cited for mechanism, with no use of the study reagents or samples in the demonstration."
+      },
+      {
+        "title": "Portable colorimetric enzymatic disposable biosensor for histamine and simultaneous histamine/tyramine determination using a smartphone",
+        "authors": "Isabel Sanz-Vicente, Irina Rivero, Lucía Marcuello, María Pilar Montano, Susana de Marcos and Javier Galbán",
+        "date": "2023-02-15",
+        "doi": "10.1007/s00216-023-04583-0",
+        "url": "https://link.springer.com/article/10.1007/s00216-023-04583-0",
+        "note": "Primary proof of a portable optical assay and explicit investigation of competing biogenic amines. Useful for evaluating the limits of inferring selectivity from color."
+      }
+    ],
+    "datasets": [
+      {
+        "name": "Biosensors 2022 histamine sensor article and supplements (solution calibration)",
+        "url": "https://doi.org/10.3390/bios12020135",
+        "license": "MDPI open access CC BY",
+        "access": "Open article and supplements",
+        "observations": "Solution-phase calibration points and selectivity panel from the published sensor paper",
+        "features": "Absorbance and RGB endpoints at stated histamine spikes in buffer",
+        "target": "Spiked histamine in buffer",
+        "method": "Laboratory spectrometer and phone readout",
+        "relevance": "Reference curve shapes for classroom slope worksheets; no fish tested by students",
+        "limitations": "Buffer matrix only in the relevant figures; not transferable to fish; school demo uses dry printed cards, not histamine"
+      },
+      {
+        "name": "HistaGuard dry kinetic-card set (team-generated, future)",
+        "url": null,
+        "license": "Internal educational",
+        "access": "uncollected",
+        "observations": 0,
+        "features": "Card number, series label, TCS34725 RGBC, reference tile value",
+        "target": "Card level and series label",
+        "method": "Pico plus TCS34725 indexed reads of dry printed cards",
+        "relevance": "Direct slope-versus-endpoint lesson without any analyte",
+        "limitations": "Uncollected as of writing; will be synthetic dry-card data with no enzymes, no fish, and no safety inference"
+      }
+    ],
+    "safety": "Inert only. No fish, no fish water, no histamine standards, no allergens, no tasting. Dry cards only in the default demonstrator.",
+    "regulatory": "Educational model only; not a food-safety assay and not for consumption decisions."
+  },
+  {
+    "id": "tearprism",
+    "name": "TearPrism",
+    "tagline": "Spatial readout for an ocular-inflammation marker pathway",
+    "application": "Tear MMP-9 optical readout research for ocular surface inflammation",
+    "marker": "Matrix metalloproteinase 9 (MMP-9)",
+    "method": "Spatial antibody optics",
+    "problem": "A dark spot can look like a strong line even when it comes from a scratch, alignment error or uneven background. Single-point readers cannot distinguish those patterns.",
+    "beneficiary": "Researchers studying field-readable ocular surface inflammation assays and students learning spatial measurement.",
+    "intendedUse": "An inert benchtop reader to compare center and edge contrast on registered dry patterns. The corresponding affinity assay remains a research proposal.",
+    "innovation": "A single sensor samples three known locations through a hand-indexed slide. Center, edge and white observations create an explicit asymmetry and abstention check at a lower hardware cost than an imaging array.",
+    "feasibility": "The Pico sensor and print geometry can demonstrate spatial registration and a detectable contrast using printed strips. Scan pitch, aperture, and detector standoff must be measured on a physical build.",
+    "limitations": "Three points cannot reconstruct a continuous image. MMP-9 varies with ocular inflammation and collection conditions. No tear assay, diagnostic performance, or independence from volume has been established for this design.",
+    "explanations": {
+      "beginner": "TearPrism reads the middle and edges of a printed test pattern. It can show why a dirt spot or shifted card should make the reader ask for another scan.",
+      "technical": "A future immunoassay would bind MMP-9 at a test zone and use a label to create optical contrast. The demo instead compares known dry patterns after dark and white correction.",
+      "research": "Compare center contrast, left–right asymmetry and registration repeatability against a center-only endpoint. Recorded perturbation families should include deliberate offset and edge glare, with card sheets and shifts held out as groups. Analytical quantitation would require independent standards and controls for volume, form of the protein and cross-reactivity."
+    },
+    "pathway": [
+      {
+        "title": "Ocular marker",
+        "text": "MMP-9 in tears can reflect inflammation. Volume and other ocular conditions can affect an assay response."
+      },
+      {
+        "title": "Antibody recognition",
+        "text": "A candidate affinity format uses binding reagents for MMP-9 and independent control capture to evaluate assay development."
+      },
+      {
+        "title": "Spatial transduction",
+        "text": "An optical label makes the test region contrast with neighboring background. Printed combinations of center line, edge mark and blank represent outcomes for a dry demo."
+      },
+      {
+        "title": "Indexed acquisition",
+        "text": "The cartridge registers left, center, right and white under the same RGBC detector in order."
+      },
+      {
+        "title": "Artifact checks",
+        "text": "Calculate center minus local background, and compare the edges for asymmetry. Repeated shifts provide a simple baseline and synthetic ML test."
+      },
+      {
+        "title": "Scope and reporting",
+        "text": "Report reference contrast plus an invalid or repeat decision. Clinical concentration and ocular disease interpretation remain untested."
+      }
+    ],
+    "controls": [
+      {
+        "title": "Blank and white",
+        "text": "Use matte references with the hood shut. Verify linear range and ambient rejection."
+      },
+      {
+        "title": "Defined scratch and shift",
+        "text": "Compare known lateral offsets and asymmetric marks with centered control patterns."
+      },
+      {
+        "title": "Spatial resolution",
+        "text": "Estimate the spot size and the view overlap in the three positions. The mounting distance controls the observed contrast."
+      },
+      {
+        "title": "Same-card repeats",
+        "text": "Reseat the same dry card and record spread. Group related prints by sheet when testing the model."
+      },
+      {
+        "title": "Assay limitations",
+        "text": "Tear volume and antigen form can change a lateral-flow readout. Separate those assay limitations from optical measurement error."
+      }
+    ],
+    "demo": {
+      "materials": [
+        "Matte opaque printed pattern card and white strip",
+        "Centered, shifted and edge-marked dry cards",
+        "TCS34725 reader and optional separate printed cutaway"
+      ],
+      "steps": [
+        "Insert the centered card and index it across left, center, right and white.",
+        "Repeat using the edge-marked card and compare center contrast with asymmetry.",
+        "Show which simulated case would be withheld if an edge artifact obscured the read."
+      ],
+      "backup": "Replay the clearly labeled TearPrism dry-card synthetic example in the Live Sensor Lab.",
+      "unproven": "Optical spot size, registration repeatability, biological binding response and correlation with an independently validated measurement."
+    },
+    "safety": "Dry reference cards only. Keep the fixture away from eyes. No eye contact, tear collection, biological reagents or samples.",
+    "datasets": [
+      {
+        "name": "Lu et al. published MMP-9 silicon nanowire study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35779410/",
+        "license": "Publisher terms",
+        "access": "Public abstract; study data as available through publisher/author",
+        "observations": "Study count should be read from the full paper; no device-matched data imported",
+        "features": "SiNW transistor response and ELISA comparison",
+        "target": "Tear MMP-9 in published study",
+        "method": "Electrical SiNW FET and ELISA references",
+        "relevance": "Shows comparison targets for analytical translation",
+        "limitations": "Different physical signal and clinical study context; not used for optical training"
+      },
+      {
+        "name": "TearPrism optical scan dataset (proposed)",
+        "url": null,
+        "license": "To be assigned by the team",
+        "access": "Uncollected",
+        "observations": "0 physical captures in the project",
+        "features": "Position, dark/illuminated RGBC, white-normalized signal, print sheet, alignment shift",
+        "target": "Known printed defect and position label",
+        "method": "Three indexed dry observation zones",
+        "relevance": "Direct match to demonstrator",
+        "limitations": "Would support a spatial-artifact experiment on printed patterns only"
+      }
+    ],
+    "references": [
+      {
+        "title": "Prospective, multicenter, clinical evaluation of point-of-care matrix metalloproteinase-9 test for confirming dry eye disease",
+        "authors": "Robert Sambursky, William F. Davitt III, Murray Friedberg and Shachar Tauber",
+        "date": "2014-08",
+        "doi": "10.1097/ICO.0000000000000175",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24977985/",
+        "note": "Primary clinical comparison of the commercial assay with clinical assessment. Its agreement figures are device- and cohort-specific."
+      },
+      {
+        "title": "In vitro validation of the tear matrix metalloproteinase 9 in-situ immunoassay",
+        "authors": "Seung Pil Bang, Myeong Jin Son, Harim Kim, You Hyun Lee and Jong Hwa Jun",
+        "date": "2020-09-15",
+        "doi": "10.1038/s41598-020-71977-w",
+        "url": "https://www.nature.com/articles/s41598-020-71977-w",
+        "note": "Identifies volume dependence and limitations of converting optical band density into quantitative MMP-9 from real tears."
+      },
+      {
+        "title": "Rapid and quantitative detection of tear MMP-9 for dry eye patients using a novel silicon nanowire-based biosensor",
+        "authors": "Zicheng Lu, Tingting Liu, Xujiao Zhou, Yi Yang, Yanxiang Liu, Hong Zhou, Shanhong Wei, Zimeng Zhai, Yuqing Wu, Fan Sun, Zifei Wang, Tie Li and Jiaxu Hong",
+        "date": "2022-06-26",
+        "doi": "10.1016/j.bios.2022.114498",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35779410/",
+        "note": "Electrical quantitative assay and independent comparison with ELISA. Its results provide a research comparator and do not transfer to the dry optical reader."
+      },
+      {
+        "title": "InflammaDry 510(k) Summary of Safety and Effectiveness",
+        "authors": "Rapid Pathogen Screening, Inc.",
+        "date": "2013-11-20",
+        "doi": null,
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/K132066.pdf",
+        "note": "Official device context for a commercial qualitative MMP-9 result in the scope stated in the clearance record."
+      }
+    ],
+    "novelty": [
+      {
+        "name": "InflammaDry lateral-flow immunoassay",
+        "comparison": "Provides a qualitative MMP-9 assessment with a commercial control. TearPrism's bench proposal mechanically indexes multiple locations to test artifact detection.",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/K132066.pdf"
+      },
+      {
+        "name": "Optical density validation of InflammaDry",
+        "comparison": "Measures band density under controlled experimental conditions and shows volume dependence. TearPrism compares central and neighboring optical positions in a dry fixture.",
+        "url": "https://www.nature.com/articles/s41598-020-71977-w"
+      },
+      {
+        "name": "Silicon nanowire biosensor",
+        "comparison": "Offers quantitative electrical detection with more complex instrumentation. TearPrism's proposed contribution is low-cost spatial readout and a repeatability protocol.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35779410/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260' role='img'>
+<title>lactapatch: rmse linear vs physics, test vs shift</title>
+<rect x='0' y='0' width='420' height='260' fill='white'/>
+<text x='210' y='20' text-anchor='middle' font-size='13' font-family='sans-serif'>lactapatch: rmse linear vs physics, test vs shift</text>
+<rect x='52.0' y='151.5' width='67.0' height='68.5' fill='#0d9488'/>
+<text x='85.5' y='236' text-anchor='middle' font-size='10' font-family='sans-serif'>lin_test</text>
+<text x='85.5' y='147.5' text-anchor='middle' font-size='10' font-family='sans-serif'>0.163</text>
+<rect x='135.0' y='145.8' width='67.0' height='74.2' fill='#0d9488'/>
+<text x='168.5' y='236' text-anchor='middle' font-size='10' font-family='sans-serif'>lin_shift</text>
+<text x='168.5' y='141.8' text-anchor='middle' font-size='10' font-family='sans-serif'>0.177</text>
+<rect x='218.0' y='52.3' width='67.0' height='167.7' fill='#0d9488'/>
+<text x='251.5' y='236' text-anchor='middle' font-size='10' font-family='sans-serif'>phy_test</text>
+<text x='251.5' y='48.3' text-anchor='middle' font-size='10' font-family='sans-serif'>0.399</text>
+<rect x='301.0' y='50.0' width='67.0' height='170.0' fill='#0d9488'/>
+<text x='334.5' y='236' text-anchor='middle' font-size='10' font-family='sans-serif'>phy_shift</text>
+<text x='334.5' y='46.0' text-anchor='middle' font-size='10' font-family='sans-serif'>0.405</text>
+</svg>

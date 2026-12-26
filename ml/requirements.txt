@@ -1,0 +1,1 @@
+# stdlib only; python >= 3.10. No third-party dependencies.

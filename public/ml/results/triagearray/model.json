@@ -1,0 +1,57 @@
+{
+  "id": "triagearray",
+  "task": "multi",
+  "weights": [
+    [
+      0.17355673157828594,
+      2.0806433927110053,
+      0.5903623765440652,
+      -0.32990154321343546,
+      0.3662111614873035,
+      -0.5165287942168635
+    ],
+    [
+      0.06696987398925483,
+      0.39621212165382397,
+      1.7615379163587634,
+      0.6916395571638129,
+      -0.3310468712885073,
+      -0.3386945364798156
+    ]
+  ],
+  "dummy": [
+    1.4614325862226443,
+    1.3039722967171024
+  ],
+  "feature_names": [
+    "spot_a",
+    "spot_b",
+    "spot_c",
+    "spot_d",
+    "background"
+  ],
+  "physics": {
+    "kind": "multi_1d",
+    "signal": "s0 = spot_a - background; s1 = spot_b - background",
+    "formula": "yk = ak*sk + bk per output",
+    "desc": "Per-output background-subtracted spot lines: output 0 from spot A, output 1 from spot B.",
+    "params": {
+      "outputs": [
+        {
+          "a": 2.122443830824466,
+          "b": 0.7223618566888257
+        },
+        {
+          "a": 1.7628668861799697,
+          "b": 0.6965446070327056
+        }
+      ]
+    }
+  },
+  "target": [
+    "synthetic_crp_surrogate",
+    "synthetic_pct_surrogate"
+  ],
+  "seed": 505,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

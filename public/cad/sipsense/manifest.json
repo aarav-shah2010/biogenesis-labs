@@ -1,0 +1,376 @@
+{
+  "name": "SipSense",
+  "description": "Dual-path glucose biosensor with an enzyme well and a matched reference well",
+  "revision": "BioGenesis CAD rev A",
+  "units": "mm",
+  "glbUnits": "m",
+  "dimensionsMm": [
+    116.0,
+    64.01,
+    40.91
+  ],
+  "parts": [
+    {
+      "id": "dock-base",
+      "name": "Dock base",
+      "hue": "#2e4a57",
+      "dimensionsMm": [
+        112.01,
+        64.014,
+        16.014
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Lower dock with carrier ledges, baffle pockets, bridge pin sockets, corner gussets and a USB window.",
+      "costUsd": 0.77,
+      "explode": [
+        0,
+        0.4,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 6470,
+        "stlBoundsMm": [
+          112.0,
+          64.0,
+          16.0
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 29.8
+    },
+    {
+      "id": "dock-bridge",
+      "name": "Rounded sensor bridge",
+      "hue": "#9db8c2",
+      "dimensionsMm": [
+        51.002,
+        63.002,
+        26.702
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Pinned bridge with a triple-tick enzyme aperture, single-bar reference aperture and rear cable notch. Detector mounting and light sealing need a fit check.",
+      "costUsd": 0.49,
+      "explode": [
+        0,
+        1.2,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 4340,
+        "stlBoundsMm": [
+          51.0,
+          63.0,
+          26.7
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 18.8
+    },
+    {
+      "id": "paddle",
+      "name": "Paired-well carrier",
+      "hue": "#e8d9b0",
+      "dimensionsMm": [
+        92.001,
+        14.002,
+        2.502
+      ],
+      "layer": "Cartridge",
+      "material": "PLA",
+      "function": "Dry holder with enzyme and reference pockets plus a center finger scoop. Mates with the removable ribbed grip.",
+      "costUsd": 0.04,
+      "explode": [
+        1.1,
+        0.5,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 708,
+        "stlBoundsMm": [
+          92.0,
+          14.0,
+          2.5
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 1.7
+    },
+    {
+      "id": "carrier-grip",
+      "name": "Ribbed carrier grip",
+      "hue": "#d9c48f",
+      "dimensionsMm": [
+        20.801,
+        18.001,
+        4.101
+      ],
+      "layer": "Cartridge",
+      "material": "PLA",
+      "function": "Removable pull with five ribs, a pull hole, and a locating tongue. Check pull retention on a fit print.",
+      "costUsd": 0.01,
+      "explode": [
+        1.4,
+        0.5,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 1004,
+        "stlBoundsMm": [
+          20.8,
+          18.0,
+          4.1
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 0.5
+    },
+    {
+      "id": "light-baffle",
+      "name": "Inter-path light baffle",
+      "hue": "#7d97a1",
+      "dimensionsMm": [
+        2.0,
+        44.0,
+        22.9
+      ],
+      "layer": "Structure",
+      "material": "PLA",
+      "function": "Tab-located partition between the enzyme and reference paths. Check seating, light leakage and crosstalk on the bench.",
+      "costUsd": 0.03,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 476,
+        "stlBoundsMm": [
+          2.0,
+          44.0,
+          22.9
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 1.0
+    },
+    {
+      "id": "pico",
+      "name": "Controller board",
+      "hue": "#2b986c",
+      "dimensionsMm": [
+        51.0,
+        21.0,
+        1.0
+      ],
+      "layer": "Electronics",
+      "material": "FR-4",
+      "function": "Controller that reads the sensor and reports records over USB.",
+      "costUsd": 4,
+      "explode": [
+        -0.6,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "usb-port",
+      "name": "USB receptacle",
+      "hue": "#aab9bd",
+      "dimensionsMm": [
+        11.0,
+        8.0,
+        2.4
+      ],
+      "layer": "Electronics",
+      "material": "Steel and polymer",
+      "function": "Low-voltage power and serial transport connector model.",
+      "costUsd": 0,
+      "explode": [
+        -0.6,
+        0.3,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "enzyme-well",
+      "name": "Enzyme well insert",
+      "hue": "#71d9ae",
+      "dimensionsMm": [
+        20.0,
+        7.0,
+        0.5
+      ],
+      "layer": "Cartridge",
+      "material": "Assay well envelope",
+      "function": "Glucose oxidase and the color reporter generate the active signal.",
+      "costUsd": 0.0,
+      "explode": [
+        1.1,
+        0.7,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "enzyme-optics",
+      "name": "Enzyme optical module",
+      "hue": "#71d9ae",
+      "dimensionsMm": [
+        8.0,
+        12.0,
+        4.501
+      ],
+      "layer": "Optics",
+      "material": "Electronics envelope",
+      "function": "Detector envelope with lens barrel centered above the enzyme aperture and well. The readout measures optical change over time.",
+      "costUsd": 0.0,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "reference-well",
+      "name": "Reference well insert",
+      "hue": "#c2a3f0",
+      "dimensionsMm": [
+        20.0,
+        7.0,
+        0.5
+      ],
+      "layer": "Cartridge",
+      "material": "Assay well envelope",
+      "function": "The same sample and reporter without glucose oxidase track background change.",
+      "costUsd": 0.0,
+      "explode": [
+        1.1,
+        0.7,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "reference-optics",
+      "name": "Reference optical module",
+      "hue": "#c2a3f0",
+      "dimensionsMm": [
+        8.0,
+        12.0,
+        4.501
+      ],
+      "layer": "Optics",
+      "material": "Electronics envelope",
+      "function": "Detector envelope with lens barrel centered above the reference aperture and well. The readout measures optical change over time.",
+      "costUsd": 0.0,
+      "explode": [
+        0,
+        0.9,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    }
+  ],
+  "stationOrder": [
+    "active",
+    "blank"
+  ],
+  "pairwisePositiveVolumeCollisions": [],
+  "pairwisePairsChecked": 55,
+  "status": "Digitally checked \u00b7 physically untested",
+  "printBedMm": [
+    180,
+    180,
+    180
+  ],
+  "limits": "Under-0.02 mm\u00b3 overlaps are treated as numerical contact. B-rep validity and self-interference, STL manifold/orientation, print scale and modeled-part overlap are checked. An independent tessellated triangle self-intersection audit and cable installation paths need follow-up. Printer and material tolerances need a fit print.",
+  "cardPitchMm": 13,
+  "opticsGapMm": 16.45,
+  "signalRoute": [
+    "enzyme-well",
+    "enzyme-optics",
+    "pico",
+    "usb-port"
+  ],
+  "coverParts": [
+    "dock-bridge"
+  ],
+  "designRevision": "C",
+  "signalRoutes": {
+    "enzyme": [
+      "enzyme-well",
+      "enzyme-optics",
+      "pico",
+      "usb-port"
+    ],
+    "reference": [
+      "reference-well",
+      "reference-optics",
+      "pico",
+      "usb-port"
+    ]
+  }
+}

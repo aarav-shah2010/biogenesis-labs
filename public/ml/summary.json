@@ -1,0 +1,593 @@
+{
+  "glucotrace": {
+    "id": "glucotrace",
+    "title": "GlucoTrace enzyme glucose optical reader (synthetic surrogate)",
+    "task": "regression",
+    "target": "synthetic_glucose_surrogate",
+    "features": [
+      "abs_630nm",
+      "abs_540nm",
+      "kinetic_slope",
+      "temperature_c",
+      "lot_gain"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "mae": 0.17010074916243625,
+      "rmse": 0.2011193185527789,
+      "r2": 0.9733280950326229
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "mae": 0.11510995716961135,
+      "rmse": 0.1418974236859617,
+      "r2": 0.9823573626423951
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "mae": 0.7156243756177817,
+      "rmse": 0.8397384447835321,
+      "r2": 0.5350197246770878
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "mae": 0.7284424523371988,
+      "rmse": 0.8769400224368562,
+      "r2": 0.32616390807300755
+    },
+    "headline": {
+      "rmse": 0.2011193185527789,
+      "mae": 0.17010074916243625,
+      "r2": 0.9733280950326229
+    },
+    "headline_physics": {
+      "rmse": 0.8397384447835321,
+      "mae": 0.7156243756177817,
+      "r2": 0.5350197246770878
+    },
+    "physics_spec": {
+      "kind": "linear_1d",
+      "signal": "abs_630nm",
+      "formula": "y = a*abs_630nm + b",
+      "desc": "Single-wavelength Beer-Lambert style calibration on the 630 nm channel; slope a is sensitivity, intercept b is the blank.",
+      "params": {
+        "a": 2.3763063009172236,
+        "b": 2.9869805769255198
+      }
+    },
+    "seed": 101,
+    "surrogate": "Aqueous food-dye blank + printed grayscale card; no blood or glucose reagents.",
+    "artifacts": {
+      "model": "../ml/outputs/glucotrace/model.json",
+      "metrics": "../ml/outputs/glucotrace/metrics.json",
+      "parity": "../ml/outputs/glucotrace/parity.svg",
+      "shift": "../ml/outputs/glucotrace/shift.svg",
+      "csv": "./glucotrace.csv",
+      "zip": "./glucotrace.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "ferriscope": {
+    "id": "ferriscope",
+    "title": "FerriScope ferritin optical strip (synthetic surrogate)",
+    "task": "regression",
+    "target": "synthetic_ferritin_surrogate_log",
+    "features": [
+      "spot_intensity",
+      "background",
+      "control_spot",
+      "develop_time_s"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "mae": 0.12911021069461073,
+      "rmse": 0.1664517511254179,
+      "r2": 0.962961888554126
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "mae": 0.1676624041774892,
+      "rmse": 0.2092718830787557,
+      "r2": 0.949064867361078
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "mae": 0.3966835763372003,
+      "rmse": 0.507283719330553,
+      "r2": 0.655987719675839
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "mae": 0.43017865328996785,
+      "rmse": 0.5424407022537808,
+      "r2": 0.6577840745744388
+    },
+    "headline": {
+      "rmse": 0.1664517511254179,
+      "mae": 0.12911021069461073,
+      "r2": 0.962961888554126
+    },
+    "headline_physics": {
+      "rmse": 0.507283719330553,
+      "mae": 0.3966835763372003,
+      "r2": 0.655987719675839
+    },
+    "physics_spec": {
+      "kind": "linear_1d",
+      "signal": "(spot_intensity - background) / control_spot",
+      "formula": "s = (spot - bg)/control; y = a*s + b",
+      "desc": "Background-corrected, control-spot normalised ratiometric calibration; control spot absorbs illumination drift.",
+      "params": {
+        "a": 1.4930050120055818,
+        "b": 1.0334712862887483
+      }
+    },
+    "seed": 202,
+    "surrogate": "Printed spot card + dye blank; no blood or ferritin reagents.",
+    "artifacts": {
+      "model": "../ml/outputs/ferriscope/model.json",
+      "metrics": "../ml/outputs/ferriscope/metrics.json",
+      "parity": "../ml/outputs/ferriscope/parity.svg",
+      "shift": "../ml/outputs/ferriscope/shift.svg",
+      "csv": "./ferriscope.csv",
+      "zip": "./ferriscope.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "nephroratio": {
+    "id": "nephroratio",
+    "title": "NephroRatio albumin-creatinine paired optical (synthetic ratio surrogate)",
+    "task": "regression",
+    "target": "synthetic_log_ratio_surrogate",
+    "features": [
+      "albumin_spot",
+      "creatinine_spot",
+      "albumin_bg",
+      "creatinine_bg"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "mae": 0.1557178321610754,
+      "rmse": 0.1860109528236899,
+      "r2": 0.9348843436430757
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "mae": 0.11758854829046513,
+      "rmse": 0.15139163758919094,
+      "r2": 0.96529800576624
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "mae": 0.5258228026704136,
+      "rmse": 0.627968682901416,
+      "r2": 0.257862530003649
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "mae": 0.5446458825488795,
+      "rmse": 0.6633301290498725,
+      "r2": 0.33379159516834944
+    },
+    "headline": {
+      "rmse": 0.1860109528236899,
+      "mae": 0.1557178321610754,
+      "r2": 0.9348843436430757
+    },
+    "headline_physics": {
+      "rmse": 0.627968682901416,
+      "mae": 0.5258228026704136,
+      "r2": 0.257862530003649
+    },
+    "physics_spec": {
+      "kind": "linear_1d",
+      "signal": "ln((albumin_spot - albumin_bg) / (creatinine_spot - creatinine_bg))",
+      "formula": "s = ln((alb-alb_bg)/(cre-cre_bg)); y = a*s + b",
+      "desc": "Log-ratio of background-corrected pair spots; the classic ratiometric normalisation for paired-spot readouts.",
+      "params": {
+        "a": 0.10043733867892372,
+        "b": 0.08561793388878966
+      }
+    },
+    "seed": 303,
+    "surrogate": "Two-spot printed card + dye blanks; no urine or protein reagents.",
+    "artifacts": {
+      "model": "../ml/outputs/nephroratio/model.json",
+      "metrics": "../ml/outputs/nephroratio/metrics.json",
+      "parity": "../ml/outputs/nephroratio/parity.svg",
+      "shift": "../ml/outputs/nephroratio/shift.svg",
+      "csv": "./nephroratio.csv",
+      "zip": "./nephroratio.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "lactapatch": {
+    "id": "lactapatch",
+    "title": "LactaPatch benchtop sweat-lactate wearable form (benchtop only, synthetic)",
+    "task": "regression",
+    "target": "synthetic_lactate_surrogate",
+    "features": [
+      "kinetic_slope",
+      "plateau",
+      "temperature_c",
+      "ph_surrogate"
+    ],
+    "counts": {
+      "n_train": 240,
+      "n_val": 80,
+      "n_test": 80,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 80,
+      "mae": 0.13831737192242152,
+      "rmse": 0.16297747308115731,
+      "r2": 0.9842745119988028
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "mae": 0.1390326580592336,
+      "rmse": 0.1765249391240489,
+      "r2": 0.9803415105522385
+    },
+    "test_metrics_physics": {
+      "n": 80,
+      "mae": 0.3270611843297114,
+      "rmse": 0.3991522265841478,
+      "r2": 0.9056751584754568
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "mae": 0.3351480683491481,
+      "rmse": 0.40462601166994555,
+      "r2": 0.8967130152090258
+    },
+    "headline": {
+      "rmse": 0.16297747308115731,
+      "mae": 0.13831737192242152,
+      "r2": 0.9842745119988028
+    },
+    "headline_physics": {
+      "rmse": 0.3991522265841478,
+      "mae": 0.3270611843297114,
+      "r2": 0.9056751584754568
+    },
+    "physics_spec": {
+      "kind": "linear_1d",
+      "signal": "kinetic_slope",
+      "formula": "y = a*kinetic_slope + b",
+      "desc": "Kinetic-slope sensitivity line; uses only the reaction-rate feature, ignoring plateau, temperature and pH surrogate.",
+      "params": {
+        "a": 1.8185812710187705,
+        "b": 1.08980283168182
+      }
+    },
+    "seed": 404,
+    "surrogate": "Benchtop dye kinetics on the bench; no on-body wear and no sweat collection.",
+    "artifacts": {
+      "model": "../ml/outputs/lactapatch/model.json",
+      "metrics": "../ml/outputs/lactapatch/metrics.json",
+      "parity": "../ml/outputs/lactapatch/parity.svg",
+      "shift": "../ml/outputs/lactapatch/shift.svg",
+      "csv": "./lactapatch.csv",
+      "zip": "./lactapatch.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "triagearray": {
+    "id": "triagearray",
+    "title": "TriageArray CRP+PCT optical array (synthetic dual-output)",
+    "task": "multi",
+    "target": [
+      "synthetic_crp_surrogate",
+      "synthetic_pct_surrogate"
+    ],
+    "features": [
+      "spot_a",
+      "spot_b",
+      "spot_c",
+      "spot_d",
+      "background"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "outputs": [
+        {
+          "n": 120,
+          "mae": 0.13690329485158362,
+          "rmse": 0.16557501539410996,
+          "r2": 0.937480715525887
+        },
+        {
+          "n": 120,
+          "mae": 0.16103803935237135,
+          "rmse": 0.21622753010056936,
+          "r2": 0.868510011489894
+        }
+      ],
+      "mae_mean": 0.14897066710197748,
+      "rmse_mean": 0.19090127274733965
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "outputs": [
+        {
+          "n": 120,
+          "mae": 0.12663995236940873,
+          "rmse": 0.15944397481947176,
+          "r2": 0.9534323734023079
+        },
+        {
+          "n": 120,
+          "mae": 0.12528594507855723,
+          "rmse": 0.16049524232975954,
+          "r2": 0.9321829050127561
+        }
+      ],
+      "mae_mean": 0.12596294872398298,
+      "rmse_mean": 0.15996960857461565
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "outputs": [
+        {
+          "n": 120,
+          "mae": 0.2211771650845261,
+          "rmse": 0.27604806631227324,
+          "r2": 0.8262223942627198
+        },
+        {
+          "n": 120,
+          "mae": 0.26756619330584835,
+          "rmse": 0.3243786771205087,
+          "r2": 0.7040793249434623
+        }
+      ],
+      "mae_mean": 0.2443716791951872,
+      "rmse_mean": 0.30021337171639095
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "outputs": [
+        {
+          "n": 120,
+          "mae": 0.2226027771983808,
+          "rmse": 0.283434616463039,
+          "r2": 0.8528454618970482
+        },
+        {
+          "n": 120,
+          "mae": 0.23910812755521021,
+          "rmse": 0.30375430360917466,
+          "r2": 0.7570819779511695
+        }
+      ],
+      "mae_mean": 0.2308554523767955,
+      "rmse_mean": 0.29359446003610684
+    },
+    "headline": {
+      "rmse_mean": 0.19090127274733965,
+      "mae_mean": 0.14897066710197748
+    },
+    "headline_physics": {
+      "rmse_mean": 0.30021337171639095,
+      "mae_mean": 0.2443716791951872
+    },
+    "physics_spec": {
+      "kind": "multi_1d",
+      "signal": "s0 = spot_a - background; s1 = spot_b - background",
+      "formula": "yk = ak*sk + bk per output",
+      "desc": "Per-output background-subtracted spot lines: output 0 from spot A, output 1 from spot B.",
+      "params": {
+        "outputs": [
+          {
+            "a": 2.122443830824466,
+            "b": 0.7223618566888257
+          },
+          {
+            "a": 1.7628668861799697,
+            "b": 0.6965446070327056
+          }
+        ]
+      }
+    },
+    "seed": 505,
+    "surrogate": "Printed multi-spot card + dye blanks; no blood, CRP, PCT, or pathogens.",
+    "artifacts": {
+      "model": "../ml/outputs/triagearray/model.json",
+      "metrics": "../ml/outputs/triagearray/metrics.json",
+      "parity": "../ml/outputs/triagearray/parity.svg",
+      "shift": "../ml/outputs/triagearray/shift.svg",
+      "csv": "./triagearray.csv",
+      "zip": "./triagearray.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "histaguard": {
+    "id": "histaguard",
+    "title": "HistaGuard fish-histamine enzyme optical (inert demo, synthetic)",
+    "task": "binary",
+    "target": "synthetic_high_surrogate_flag",
+    "features": [
+      "enzyme_color",
+      "control_color",
+      "background",
+      "time_s"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.711864406779661,
+      "recall": 0.6461538461538462,
+      "f1": 0.6774193548387097,
+      "tp": 42,
+      "tn": 38,
+      "fp": 17,
+      "fn": 23
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "accuracy": 0.7333333333333333,
+      "precision": 0.717948717948718,
+      "recall": 0.8484848484848485,
+      "f1": 0.7777777777777778,
+      "tp": 56,
+      "tn": 32,
+      "fp": 22,
+      "fn": 10
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.7777777777777778,
+      "recall": 0.5384615384615384,
+      "f1": 0.6363636363636364,
+      "tp": 35,
+      "tn": 45,
+      "fp": 10,
+      "fn": 30
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "accuracy": 0.7083333333333334,
+      "precision": 0.7246376811594203,
+      "recall": 0.7575757575757576,
+      "f1": 0.7407407407407408,
+      "tp": 50,
+      "tn": 35,
+      "fp": 19,
+      "fn": 16
+    },
+    "headline": {
+      "accuracy": 0.6666666666666666,
+      "f1": 0.6774193548387097
+    },
+    "headline_physics": {
+      "accuracy": 0.6666666666666666,
+      "f1": 0.6363636363636364
+    },
+    "physics_spec": {
+      "kind": "threshold",
+      "signal": "enzyme_color - background",
+      "formula": "label = 1 iff t >= thr (thr maximises train accuracy)",
+      "desc": "Signal-quality threshold on background-corrected enzyme colour; the standard pass/fail strip rule.",
+      "params": {
+        "threshold": 0.40581996757729977
+      }
+    },
+    "seed": 606,
+    "surrogate": "Inert food-dye demo card only; no fish, no allergens, no histamine.",
+    "artifacts": {
+      "model": "../ml/outputs/histaguard/model.json",
+      "metrics": "../ml/outputs/histaguard/metrics.json",
+      "parity": "../ml/outputs/histaguard/parity.svg",
+      "shift": "../ml/outputs/histaguard/shift.svg",
+      "csv": "./histaguard.csv",
+      "zip": "./histaguard.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  },
+  "tearprism": {
+    "id": "tearprism",
+    "title": "TearPrism tear MMP-9 spatial/kinetic reader (synthetic surrogate)",
+    "task": "regression",
+    "target": "synthetic_mmp9_surrogate",
+    "features": [
+      "center_intensity",
+      "edge_gradient",
+      "kinetic_rate",
+      "background"
+    ],
+    "counts": {
+      "n_train": 280,
+      "n_val": 80,
+      "n_test": 120,
+      "n_shift": 120
+    },
+    "test_metrics_linear": {
+      "n": 120,
+      "mae": 0.11089333301973646,
+      "rmse": 0.1389568573902192,
+      "r2": 0.9820024400769692
+    },
+    "shift_metrics_linear": {
+      "n": 120,
+      "mae": 0.1275630137641578,
+      "rmse": 0.15575219618617578,
+      "r2": 0.9742687637142103
+    },
+    "test_metrics_physics": {
+      "n": 120,
+      "mae": 0.6970960220038737,
+      "rmse": 0.8323822975436577,
+      "r2": 0.35419808024439003
+    },
+    "shift_metrics_physics": {
+      "n": 120,
+      "mae": 0.6641981551677113,
+      "rmse": 0.7923027488336637,
+      "r2": 0.3341527354085696
+    },
+    "headline": {
+      "rmse": 0.1389568573902192,
+      "mae": 0.11089333301973646,
+      "r2": 0.9820024400769692
+    },
+    "headline_physics": {
+      "rmse": 0.8323822975436577,
+      "mae": 0.6970960220038737,
+      "r2": 0.35419808024439003
+    },
+    "physics_spec": {
+      "kind": "linear_1d",
+      "signal": "center_intensity - background",
+      "formula": "s = center - bg; y = a*s + b",
+      "desc": "Background-subtracted centre-intensity calibration; edge gradient and kinetic rate are ignored by this baseline.",
+      "params": {
+        "a": 2.362126809378726,
+        "b": 2.1814221049719986
+      }
+    },
+    "seed": 707,
+    "surrogate": "Printed gradient card + dye blank; no tears or MMP-9 reagents.",
+    "artifacts": {
+      "model": "../ml/outputs/tearprism/model.json",
+      "metrics": "../ml/outputs/tearprism/metrics.json",
+      "parity": "../ml/outputs/tearprism/parity.svg",
+      "shift": "../ml/outputs/tearprism/shift.svg",
+      "csv": "./tearprism.csv",
+      "zip": "./tearprism.zip"
+    },
+    "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ferriscope",
+  "task": "regression",
+  "weights": [
+    -0.31769872115764386,
+    2.94056258468842,
+    -0.7476843009707717,
+    0.5163727285066708,
+    0.0011563855970428197
+  ],
+  "dummy": 1.939288561110381,
+  "feature_names": [
+    "spot_intensity",
+    "background",
+    "control_spot",
+    "develop_time_s"
+  ],
+  "physics": {
+    "kind": "linear_1d",
+    "signal": "(spot_intensity - background) / control_spot",
+    "formula": "s = (spot - bg)/control; y = a*s + b",
+    "desc": "Background-corrected, control-spot normalised ratiometric calibration; control spot absorbs illumination drift.",
+    "params": {
+      "a": 1.4930050120055818,
+      "b": 1.0334712862887483
+    }
+  },
+  "target": "synthetic_ferritin_surrogate_log",
+  "seed": 202,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}

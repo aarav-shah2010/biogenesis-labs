@@ -1,0 +1,148 @@
+{
+  "id": "histaguard",
+  "task": "binary",
+  "seed": 606,
+  "groups": {
+    "train": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "val": [
+      2,
+      5
+    ],
+    "test": [
+      1,
+      10,
+      11
+    ]
+  },
+  "baselines": [
+    "dummy",
+    "physics",
+    "linear"
+  ],
+  "physics_spec": {
+    "kind": "threshold",
+    "signal": "enzyme_color - background",
+    "formula": "label = 1 iff t >= thr (thr maximises train accuracy)",
+    "desc": "Signal-quality threshold on background-corrected enzyme colour; the standard pass/fail strip rule."
+  },
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim.",
+  "metrics": {
+    "dummy_test": {
+      "n": 120,
+      "accuracy": 0.5416666666666666,
+      "precision": 0.5416666666666666,
+      "recall": 1.0,
+      "f1": 0.7027027027027027,
+      "tp": 65,
+      "tn": 0,
+      "fp": 55,
+      "fn": 0
+    },
+    "physics_test": {
+      "n": 120,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.7777777777777778,
+      "recall": 0.5384615384615384,
+      "f1": 0.6363636363636364,
+      "tp": 35,
+      "tn": 45,
+      "fp": 10,
+      "fn": 30
+    },
+    "physics_val": {
+      "n": 80,
+      "accuracy": 0.775,
+      "precision": 0.8857142857142857,
+      "recall": 0.6888888888888889,
+      "f1": 0.775,
+      "tp": 31,
+      "tn": 31,
+      "fp": 4,
+      "fn": 14
+    },
+    "physics_shift": {
+      "n": 120,
+      "accuracy": 0.7083333333333334,
+      "precision": 0.7246376811594203,
+      "recall": 0.7575757575757576,
+      "f1": 0.7407407407407408,
+      "tp": 50,
+      "tn": 35,
+      "fp": 19,
+      "fn": 16
+    },
+    "linear_test": {
+      "n": 120,
+      "accuracy": 0.6666666666666666,
+      "precision": 0.711864406779661,
+      "recall": 0.6461538461538462,
+      "f1": 0.6774193548387097,
+      "tp": 42,
+      "tn": 38,
+      "fp": 17,
+      "fn": 23
+    },
+    "linear_val": {
+      "n": 80,
+      "accuracy": 0.7875,
+      "precision": 0.85,
+      "recall": 0.7555555555555555,
+      "f1": 0.7999999999999998,
+      "tp": 34,
+      "tn": 29,
+      "fp": 6,
+      "fn": 11
+    },
+    "linear_shift": {
+      "n": 120,
+      "accuracy": 0.7333333333333333,
+      "precision": 0.717948717948718,
+      "recall": 0.8484848484848485,
+      "f1": 0.7777777777777778,
+      "tp": 56,
+      "tn": 32,
+      "fp": 22,
+      "fn": 10
+    }
+  },
+  "model": {
+    "weights": [
+      0.17608514857659596,
+      0.9164079172895265,
+      -0.2475788574071579,
+      -0.008829861972597067,
+      8.392005850514499e-05
+    ],
+    "dummy": 1,
+    "feature_names": [
+      "enzyme_color",
+      "control_color",
+      "background",
+      "time_s"
+    ],
+    "threshold": 0.5,
+    "physics": {
+      "kind": "threshold",
+      "signal": "enzyme_color - background",
+      "formula": "label = 1 iff t >= thr (thr maximises train accuracy)",
+      "desc": "Signal-quality threshold on background-corrected enzyme colour; the standard pass/fail strip rule.",
+      "params": {
+        "threshold": 0.40581996757729977
+      }
+    }
+  },
+  "counts": {
+    "n_train": 280,
+    "n_val": 80,
+    "n_test": 120,
+    "n_shift": 120
+  }
+}

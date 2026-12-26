@@ -1,0 +1,264 @@
+{
+  "name": "AfterDark",
+  "description": "Three-position carousel for completed cortisol assay wells and an optical reference",
+  "revision": "BioGenesis CAD rev A",
+  "units": "mm",
+  "glbUnits": "m",
+  "dimensionsMm": [
+    84.02,
+    84.03,
+    28.52
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "Reader base and axle",
+      "hue": "#384970",
+      "dimensionsMm": [
+        84.019,
+        84.028,
+        12.321
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Supports the rotating carrier and seats the light source at one read station.",
+      "costUsd": 0.52,
+      "explode": [
+        0,
+        -0.4,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 1256,
+        "stlBoundsMm": [
+          83.981,
+          83.991,
+          12.3
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 19.8
+    },
+    {
+      "id": "rotor",
+      "name": "Three-position assay carousel",
+      "hue": "#785ecd",
+      "dimensionsMm": [
+        68.015,
+        68.023,
+        5.03
+      ],
+      "layer": "Cartridge",
+      "material": "PLA",
+      "function": "Three angular positions share the same optical path. Prototype the indexing outside the assay first.",
+      "costUsd": 0.25,
+      "explode": [
+        -0.65,
+        0.45,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 3372,
+        "stlBoundsMm": [
+          67.985,
+          67.992,
+          5.0
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 9.7
+    },
+    {
+      "id": "hood",
+      "name": "Detector bridge",
+      "hue": "#536599",
+      "dimensionsMm": [
+        24.0,
+        16.0,
+        22.45
+      ],
+      "layer": "Enclosure",
+      "material": "PLA",
+      "function": "Holds the detector above the fixed emitter. Final baffling and part fit need a bench check.",
+      "costUsd": 0.05,
+      "explode": [
+        0.65,
+        1.05,
+        0
+      ],
+      "printable": true,
+      "orientation": "Largest flat face on build plate",
+      "checks": {
+        "watertight": true,
+        "windingConsistent": true,
+        "brepSelfInterference": false,
+        "openEdges": 0,
+        "nonManifoldEdges": 0,
+        "triangles": 440,
+        "stlBoundsMm": [
+          24.0,
+          16.0,
+          22.45
+        ],
+        "fits180mmCube": true,
+        "brepValid": true
+      },
+      "massEstimateG": 2.1
+    },
+    {
+      "id": "emitter",
+      "name": "Optical emitter envelope",
+      "hue": "#a1b9ff",
+      "dimensionsMm": [
+        8.802,
+        8.803,
+        2.554
+      ],
+      "layer": "Optics",
+      "material": "Electronics envelope",
+      "function": "Illuminate the selected well from below at the assay's measurement band.",
+      "costUsd": 0.0,
+      "explode": [
+        0.5,
+        0.15,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "detector",
+      "name": "Detector envelope",
+      "hue": "#a1b9ff",
+      "dimensionsMm": [
+        7.002,
+        7.002,
+        2.403
+      ],
+      "layer": "Optics",
+      "material": "Electronics envelope",
+      "function": "Measures light transmitted through the selected well.",
+      "costUsd": 0.0,
+      "explode": [
+        0.65,
+        1.2,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "night-one",
+      "name": "Night one assay insert",
+      "hue": "#f5c55c",
+      "dimensionsMm": [
+        12.503,
+        12.504,
+        4.705
+      ],
+      "layer": "Cartridge",
+      "material": "Assay insert envelope",
+      "function": "Envelope for a compatible commercial well or dry reference.",
+      "costUsd": 0.0,
+      "explode": [
+        -0.65,
+        0.85,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "night-two",
+      "name": "Night two assay insert",
+      "hue": "#dc8c35",
+      "dimensionsMm": [
+        12.503,
+        12.504,
+        4.705
+      ],
+      "layer": "Cartridge",
+      "material": "Assay insert envelope",
+      "function": "Envelope for a compatible commercial well or dry reference.",
+      "costUsd": 0.0,
+      "explode": [
+        -0.65,
+        0.85,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    },
+    {
+      "id": "reference",
+      "name": "Optical reference insert",
+      "hue": "#c8d7ff",
+      "dimensionsMm": [
+        12.503,
+        12.504,
+        4.705
+      ],
+      "layer": "Cartridge",
+      "material": "Assay insert envelope",
+      "function": "Envelope for a compatible commercial well or dry reference.",
+      "costUsd": 0.0,
+      "explode": [
+        -0.65,
+        0.85,
+        0
+      ],
+      "printable": false,
+      "orientation": "Largest flat face on build plate",
+      "checks": null,
+      "massEstimateG": null
+    }
+  ],
+  "stationOrder": [
+    "night-one",
+    "night-two",
+    "reference"
+  ],
+  "pairwisePositiveVolumeCollisions": [],
+  "pairwisePairsChecked": 28,
+  "status": "Digitally checked \u00b7 physically untested",
+  "printBedMm": [
+    180,
+    180,
+    180
+  ],
+  "limits": "Under-0.02 mm\u00b3 overlaps are treated as numerical contact. B-rep validity and self-interference, STL manifold/orientation, print scale and modeled-part overlap are checked. An independent tessellated triangle self-intersection audit and cable installation paths need follow-up. Printer and material tolerances need a fit print.",
+  "cardPitchMm": 13,
+  "opticsGapMm": 10.55,
+  "signalRoute": [
+    "emitter",
+    "night-one",
+    "detector"
+  ],
+  "coverParts": [
+    "hood"
+  ]
+}

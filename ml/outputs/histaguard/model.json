@@ -1,0 +1,31 @@
+{
+  "id": "histaguard",
+  "task": "binary",
+  "weights": [
+    0.17608514857659596,
+    0.9164079172895265,
+    -0.2475788574071579,
+    -0.008829861972597067,
+    8.392005850514499e-05
+  ],
+  "dummy": 1,
+  "feature_names": [
+    "enzyme_color",
+    "control_color",
+    "background",
+    "time_s"
+  ],
+  "threshold": 0.5,
+  "physics": {
+    "kind": "threshold",
+    "signal": "enzyme_color - background",
+    "formula": "label = 1 iff t >= thr (thr maximises train accuracy)",
+    "desc": "Signal-quality threshold on background-corrected enzyme colour; the standard pass/fail strip rule.",
+    "params": {
+      "threshold": 0.40581996757729977
+    }
+  },
+  "target": "synthetic_high_surrogate_flag",
+  "seed": 606,
+  "disclaimer": "Synthetic exploratory starter only. Simulated optical features and surrogate targets; inert educational surrogates, no real samples/pathogens. No clinical, diagnostic, triage, food-safety, or experimental claim."
+}
