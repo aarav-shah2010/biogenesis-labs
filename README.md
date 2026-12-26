@@ -1,4 +1,7 @@
 # BioGenesis Labs
+
+> **Live Demo:** [aarav-biogenesis-labs.vercel.app](https://aarav-biogenesis-labs.vercel.app) — Live interactive 3D biosensor CAD studio
+
 ## Biosensor Innovation Studio
 
 A local research and engineering workspace for the 2026–27 TSA Biotechnology Design theme. The home page features AfterDark, SipSense, and TearScan. Each has an interactive CAD assembly, a plain-language sensing pathway, and a proposed bench comparison. The bench ideas section adds UreaTwin, Ember, and Gumline. SipSense includes a local CSV analysis worksheet. Open Original workspaces for the earlier Pico optical designs and experiments. All sensor performance numbers currently in the studio are explicitly simulated or attributed to literature.
